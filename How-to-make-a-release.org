@@ -5,6 +5,7 @@
 - [[#recheck-sourceforge-credentials][Recheck Sourceforge credentials]]
 - [[#next-version][Next version]]
 - [[#perform-release-build][Perform release build]]
+- [[#update-for-released-version-reference][Update for released version reference]]
 - [[#build-from-a-tag][Build from a tag]]
 - [[#update-artifacts][Update artifacts]]
 - [[#final-checks][Final Checks]]
@@ -92,7 +93,7 @@ ATTENTION: update this file to version that you need to release and previous ver
 - Close previous milestone and create new milestone [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
 
 
-* Update for test project
+* Update for released version reference
 
 update to point to new version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
