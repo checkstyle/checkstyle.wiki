@@ -91,6 +91,16 @@ ATTENTION: update this file to version that you need to release and previous ver
 
 * Update for released version reference
 
+
+ATTENTION: Verify that the artifacts are automatically synchronized to the
+  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. 
+(beware that artifact appearance on maven central could take from 10 min to 2 hours) 
+Syncing to Maven Central could take some time, do not proceed further till artifact appear in [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]].
+```
+curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
+curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
+```
+
 update to point to new version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
@@ -104,7 +114,7 @@ update to point to new version of Checkstyle (WE need to recheck why "RELEASE" a
 
 * Final Checks
 
-- MANDATORY!!: Verify that build statuses are green (beware that artifact appearance on maven central could take from 10 min to 2 hours) 
+- MANDATORY!!: Verify that build statuses are green 
 [[https://github.com/sevntu-checkstyle/checkstyle-samples]] , 
 
 [[https://github.com/sevntu-checkstyle/sevntu.checkstyle]] , 
@@ -113,12 +123,7 @@ update to point to new version of Checkstyle (WE need to recheck why "RELEASE" a
 
 [[https://github.com/checkstyle/checkstyle]]
 
-- Verify that the artifacts are automatically synchronized to the
-  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. Attention: syncing to Maven Central could take some time.
-```
-curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
-curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
-```
+
 
 * Update for HTML reports
 
