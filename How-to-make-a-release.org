@@ -81,7 +81,7 @@ git add pom.xml && git commit -m "update to 6.4.1-SNAPSHOT" && git push
 
 * Perform release build
 
-ATTENTION: update this file to version that you need to release and previous version
+ATTENTION: before providing password for SSH , verify that previous version and next versions are what you expect.
 
 - Run:
   : .../checkstyle [master|✔] $ ./release.sh
