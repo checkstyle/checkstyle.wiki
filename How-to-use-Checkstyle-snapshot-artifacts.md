@@ -1,3 +1,5 @@
+Artefacts are at https://oss.sonatype.org/content/repositories/snapshots/com/puppycrawl/tools/checkstyle
+
 just update your pom.xml with
 
 ```
