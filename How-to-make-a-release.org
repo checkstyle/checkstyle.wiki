@@ -3,7 +3,6 @@
 - [[#before-starting][Before starting]]
 - [[#perform-release-build][Perform release build]]
 - [[#update-for-released-version-reference][Update for released version reference]]
-- [[#build-from-a-tag][Build from a tag]]
 - [[#final-checks][Final Checks]]
 - [[#announcements][Announcements]]
 
