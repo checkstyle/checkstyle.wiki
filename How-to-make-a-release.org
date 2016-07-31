@@ -6,7 +6,6 @@
 - [[#build-from-a-tag][Build from a tag]]
 - [[#final-checks][Final Checks]]
 - [[#announcements][Announcements]]
-- [[hot-fix-old-version][Hot-fix release for old version]]
 
 * Pre-reqs
 [[http://central.sonatype.org/pages/ossrh-guide.html][Follow Sonatype setup]], this includes :
