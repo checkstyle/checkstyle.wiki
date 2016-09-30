@@ -102,16 +102,18 @@ curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
 curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
 ```
 
-update to point to new version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml][checkstyle-samples/ant-project/ivy.xml]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml][checkstyle-samples/maven-project/pom.xml]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L15][checkstyle-samples/gradle-project/build.gradle]]
-- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
+update to point to new strict version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L4]]
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml#L14]]
+- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L15]]
 - [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L9]]
 - [[https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L473]] 
-- [[https://github.com/checkstyle/contribution/edit/master/releasenotes-builder/pom.xml#L25]]
+- [[https://github.com/checkstyle/contribution/edit/master/releasenotes-builder/pom.xml#L27]]
 - [[https://github.com/checkstyle/contribution/edit/master/patch-diff-report-tool/pom.xml#L12]]
-.
+
+update to new snapshot version:
+- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
+
 
 * Final Checks
 
