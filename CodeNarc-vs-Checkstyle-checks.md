@@ -1,14 +1,14 @@
-The page contains comparison of Checks from diffrent tools.<br>
+The page contains comparison of Checks from different tools.<br>
 **Goal**: make a list of checks that can be implemented in Checkstyle.<br>
 **Note**: this document is not final. It describes intentions but cannot be treated as roadmap.<br>
-Feel fre to modify it or create document that compares Checkstyle checks with other tool's checks.
+Feel free to modify it or create document that compares Checkstyle checks with other tool's checks.
 
 ## CodeNarc vs CheckStyle
-CodeNark rules http://codenarc.sourceforge.net/codenarc-rule-index.html <br>
+CodeNarc rules http://codenarc.sourceforge.net/codenarc-rule-index.html <br>
 Checkstyle rules http://checkstyle.sourceforge.net/checks.html <br>
 for additional comments see : [google docs](https://docs.google.com/spreadsheets/d/1-Up1atZ1tz-ntK1Qvnw_oySu-d8JIM1lz5Wbatuqpyc/edit?pli=1#gid=0)
 
-CodeNark **Basic**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Basic**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 AssertWithinFinallyBlock  | Low |Is it needed? Do we use assert in PROD code?  
 AssignmentInConditional	|InnerAssignment	|
@@ -54,14 +54,14 @@ RemoveAllOnSelf	|High|
 ReturnFromFinallyBlock	|High|Exists in sevntu
 ThrowExceptionFromFinallyBlock	|High|
 
-CodeNark **Braces**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Braces**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 ElseBlockBraces	|LeftCurly	|
 ForStatementBraces	|LeftCurly	|
 IfStatementBraces	|LeftCurly	|
 WhileStatementBraces	|LeftCurly	|
 
-CodeNark **Concurrency**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Concurrency**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 BusyWait	|High|
 DoubleCheckedLocking	|High|
@@ -101,11 +101,11 @@ LongLiteralWithLowerCaseL|UpperEll|
 NoDef	|N/A|Groovy specific
 ParameterReassignment	|High|I do believe we have it, need to recheck
 TernaryCouldBeElvis|N/A|Groovy specific
-VectorIsObsolete|High|that could be done by IllegalImport , but I think we needto have checkthat forbid usage of type at all
+VectorIsObsolete|High|that could be done by IllegalImport , but I think we need to have check that forbid usage of type at all
 
-CodeNark **Design**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Design**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
-AbstractClassWithPublicConstructor	|High| 	Oposit to MissingCtor
+AbstractClassWithPublicConstructor	|High| 	Opposite to MissingCtor
 AbstractClassWithoutAbstractMethod	|High|
 BooleanMethodReturnsNull	|High|Exists in sevntu
 BuilderMethodWithSideEffects	|High|
@@ -126,20 +126,20 @@ SimpleDateFormatMissingLocale	|High|
 StatelessSingleton	|High|
 ToStringReturnsNull	|High|:), that is weird, wecan not predict all stupitity of human
 
-CodeNark **Dry**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Dry**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 DuplicateListLiteral	|N/A|Groovy specific	
 DuplicateMapLiteral	|N/A|Groovy specific	
 DuplicateNumberLiteral	|MagicNumber|
 DuplicateStringLiteral	|High|
 
-CodeNark **Enhanced**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Enhanced**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 CloneWithoutCloneable	|High|
 JUnitAssertEqualsConstantActualValue	|High|
 UnsafeImplementationAsMap |N/A|	Groovy specific	
 
-CodeNark **Exceptions**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Exceptions**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 CatchArrayIndexOutOfBoundsException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 CatchError|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
@@ -154,7 +154,7 @@ ExceptionExtendsError	|High|
 ExceptionExtendsThrowable	|High|
 ExceptionNotThrown	|High|
 MissingNewInThrowStatement|N/A|	Groovy specific	
-ReturnNullFromCatchBlock	|High|that is questionalble , as it shouldbe covered by OneReturn check
+ReturnNullFromCatchBlock	|High|that is questionable , as it should be covered by OneReturn check
 SwallowThreadDeath|Not planned|	Strange rule	
 ThrowError|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
@@ -162,7 +162,7 @@ ThrowNullPointerException|IllegalCatch|Can be defined by IllegalCatch. Need to d
 ThrowRuntimeException|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 ThrowThrowable|IllegalCatch|Can be defined by IllegalCatch. Need to describe configuration in docs.
 
-CodeNark **Formatting**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Formatting**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 BlankLineBeforePackage	|EmptyLineSeparator|
 BracesForClass	|LeftCurly, RightCurly|
@@ -193,7 +193,7 @@ SpaceBeforeClosingBrace|\*Whitespace\*|
 SpaceBeforeOpeningBrace|\*Whitespace\*|
 TrailingWhitespace|\*Whitespace\*|
 
-CodeNark **Generic**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Generic**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 IllegalClassMember| Medium|
 IllegalClassReference|High|
@@ -205,7 +205,7 @@ RequiredRegex|Low|
 RequiredString|Low|
 StatelessClass|Low|
 
-CodeNark **Imports**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Imports**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 DuplicateImport	|RedundantImport|
 ImportFromSamePackage|RedundantImport|
@@ -215,14 +215,14 @@ NoWildcardImports|AvoidStarImport|
 UnnecessaryGroovyImport|N/A|Groovy specific	
 UnusedImport|UnusedImports|
 
-CodeNark **Jdbc**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Jdbc**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
-DirectConnectionManagement|Medium|I am not in favor of specific rules, but we could think about illegalMethodCall, and it will skip alot of cases where type is created in one file and getConneciton is called from another file
+DirectConnectionManagement|Medium|I am not in favor of specific rules, but we could think about illegalMethodCall, and it will skip a lot of cases where type is created in one file and getConnection is called from another file
 JdbcConnectionReference|N/A|Groovy specific	
 JdbcResultSetReference|N/A|	Groovy specific	
 JdbcStatementReference|N/A|	Groovy specific	
 
-CodeNark **Junit**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Junit**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 ChainedTest	|High|I have never though abuot that group, as I mostly suppress Checks in Test area, as Tests are hacks and most Checks doe snot work in test classes. But we could think about some useful
 CoupledTestCase	|High|
@@ -249,7 +249,7 @@ UseAssertSameInsteadOfAssertTrue	|High|
 UseAssertTrueInsteadOfAssertEquals	|High|
 UseAssertTrueInsteadOfNegation	|High|
 
-CodeNark **Logging**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Logging**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 LoggerForDifferentClass	|High|that is good group of checks 
 LoggerWithWrongModifiers	|High|
@@ -260,7 +260,7 @@ Println	|N/A|Groovy specific
 SystemErrPrint	|High|[check to detect](http://roman-ivanov.blogspot.com/ 2013/10/checkstyle-check-to-detect.html)
 SystemOutPrint	|High|
 
-CodeNark **Naming**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Naming**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 AbstractClassName|AbstractClassName?|
 ClassName|TypeName|
@@ -277,7 +277,7 @@ ParameterName	|ParameterName|
 PropertyName	|MemberName|
 VariableName	|	LocalVariableName|
 
-CodeNark **Security**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Security**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 FileCreateTempFile	|High|
 InsecureRandom	|High|
@@ -289,14 +289,14 @@ PublicFinalizeMethod	|High|
 SystemExit	|High|
 UnsafeArrayDeclaration	|High|
 
-CodeNark **Serialization**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Serialization**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 EnumCustomSerializationIgnored	|High|
 SerialPersistentFields	|High|
 SerialVersionUID	|High|
 SerializableClassMustDefineSerialVersionUID	|High|
 
-CodeNark **Size**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Size**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 AbcMetric |N/A|(Requires the GMetrics jar)	DEPRECATED	
 ClassSize|Similar to FileLength|
@@ -306,7 +306,7 @@ MethodCount|MethodCount|
 MethodSize|MethodLength|
 NestedBlock Depth|Nested\*|
 
-CodeNark **Unnecessary**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Unnecessary**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 AddEmptyString	|N/A|It's OK in Java
 ConsecutiveLiteralAppends|N/A|It's OK in Java
@@ -327,7 +327,7 @@ UnnecessaryDefInMethodDeclaration|N/A|	Groovy specific
 UnnecessaryDefInVariableDeclaration|N/A| Groovy specific	
 UnnecessaryDotClass|N/A|Groovy specific	
 UnnecessaryDoubleInstantiation	|High|
-UnnecessaryElseStatement	|High|that refacrtoring is weird, as it should keep and return as last statement and keep IF-ELSE
+UnnecessaryElseStatement	|High|that refactoring is weird, as it should keep and return as last statement and keep IF-ELSE
 UnnecessaryFinalOnPrivateMethod	|High|
 UnnecessaryFloatInstantiation	|High|
 UnnecessaryGString|N/A|	Groovy specific	
@@ -355,7 +355,7 @@ UnnecessaryTernaryExpression	|High|
 UnnecessaryToString	|High|
 UnnecessaryTransientModifier	|High|
 
-CodeNark **Unused**|CheckStyle <br> check or <br> implementation <br> priotiry|Comments
+CodeNarc **Unused**|CheckStyle <br> check or <br> implementation <br> priority|Comments
 ---|---|---
 UnusedArray	|High|
 UnusedMethodParameter	|High|
