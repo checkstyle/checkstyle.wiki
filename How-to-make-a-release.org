@@ -94,11 +94,14 @@ if process is hanging on stage of version bump (scm plugin), stop the process, `
 
 * Update for released version reference
 
+update to new snapshot version:
+- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
 
 ATTENTION: Verify that the artifacts are automatically synchronized to the
   [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. 
 (beware that artifact appearance on maven central could take from 10 min to 2 hours) 
-Syncing to Maven Central could take some time, do not proceed further till artifact appear in [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]].
+Syncing to Maven Central could take some time.
+ATTENTION: do not proceed further till artifact appear in [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]].
 ```
 curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
 curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
@@ -113,8 +116,6 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - [[https://github.com/checkstyle/contribution/edit/master/patch-diff-report-tool/pom.xml#L12]]
 - [[https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L473]] 
 
-update to new snapshot version:
-- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
 
 
 * Final Checks
