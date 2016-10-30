@@ -88,6 +88,8 @@ ATTENTION: before providing password for SSH , verify that previous version and 
 - update Description for release [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] , select tag, press "Edit Tag" put a link to release notes.
 TODO: automate by https://developer.github.com/v3/repos/releases/#edit-a-release
 
+Attention:
+if process is hanging on stage of version bump (scm plugin), stop the process, `mvn release:rollback`, `git tag -d checkstyle-7.2` , `git push origin :refs/tags/checkstyle-7.2`, relaunch `./release.sh` . Nuance - there will be some to-and-from commits in git history
 
 
 * Update for released version reference
