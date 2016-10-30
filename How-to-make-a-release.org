@@ -101,6 +101,7 @@ ATTENTION: Verify that the artifacts are automatically synchronized to the
   [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. 
 (beware that artifact appearance on maven central could take from 10 min to 2 hours) 
 Syncing to Maven Central could take some time.
+
 ATTENTION: do not proceed further till artifact appear in [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]].
 ```
 curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
