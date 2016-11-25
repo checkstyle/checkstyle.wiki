@@ -91,6 +91,9 @@ TODO: automate by https://developer.github.com/v3/repos/releases/#edit-a-release
 Attention:
 if process is hanging on stage of version bump (scm plugin), stop the process, `mvn release:rollback`, `git tag -d checkstyle-7.2` , `git push origin :refs/tags/checkstyle-7.2`, relaunch `./release.sh` . Nuance - there will be some to-and-from commits in git history
 
+* Update for HTML reports
+
+- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
 
 * Update for released version reference
 
@@ -132,10 +135,6 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 
 
-* Update for HTML reports
-
-- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
-
 * Announcements
 
 - Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
@@ -146,4 +145,3 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 - put news to [[https://plus.google.com/108692338295483568100][Google+ checkstyle account]] 
 
-- put news in private social networks accounts to spread the news.
