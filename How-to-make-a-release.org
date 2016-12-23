@@ -145,3 +145,6 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 [[https://github.com/checkstyle/checkstyle]]
 
 
+* Release checkstyle-sonar-plugin
+
+[[https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-make-release]]
