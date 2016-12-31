@@ -91,15 +91,6 @@ TODO: automate by https://developer.github.com/v3/repos/releases/#edit-a-release
 Attention:
 if process is hanging on stage of version bump (scm plugin), stop the process, `mvn release:rollback`, `git tag -d checkstyle-7.2` , `git push origin :refs/tags/checkstyle-7.2`, relaunch `./release.sh` . Nuance - there will be some to-and-from commits in git history
 
-* Update for HTML reports
-
-- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
-
-* Update for released version reference
-
-update to new snapshot version:
-- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
-
 ATTENTION: Verify that the artifacts are automatically synchronized to the
   [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. 
 (beware that artifact appearance on maven central could take from 10 min to 2 hours) 
@@ -110,6 +101,16 @@ ATTENTION: do not proceed further till artifact appear in [[http://repo1.maven.o
 curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
 curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
 ```
+
+* Update for HTML reports
+
+- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
+
+* Update for released version reference
+
+update to new snapshot version:
+- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
+
 
 update to point to new strict version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
 - [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L4]]
