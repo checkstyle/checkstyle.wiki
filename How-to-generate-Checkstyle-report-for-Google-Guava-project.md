@@ -46,7 +46,7 @@ wget http://checkstyle.sourceforge.net/reports/google-style/guava/css/maven-them
 
 5) Deploy to http://checkstyle.sourceforge.net/reports/google-style/guava/
 ```
-CS_VERSION="6.12"
+CS_VERSION=$(xmlstarlet sel -N pom=http://maven.apache.org/POM/4.0.0 -t -m "/pom:project/pom:build/pom:pluginManagement/pom:plugins/pom:plugin[pom:artifactId='maven-checkstyle-plugin']/pom:dependencies/pom:dependency[pom:artifactId='checkstyle']" -v pom:version pom.xml)
 echo "VERSION:"$CS_VERSION
 
 tar cfz guava-report-$CS_VERSION.tar.gz target/site/
