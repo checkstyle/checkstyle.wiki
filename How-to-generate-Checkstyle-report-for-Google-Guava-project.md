@@ -31,7 +31,7 @@ git clone https://github.com/google/guava.git
 ```
 if config already there , update version:
 ```
-CS_VERSION='7.5' && xmlstarlet ed -N pom=http://maven.apache.org/POM/4.0.0 -u "/pom:project/pom:build/pom:pluginManagement/pom:plugins/pom:plugin[pom:artifactId='maven-checkstyle-plugin']/pom:dependencies/pom:dependency[pom:artifactId='checkstyle']/pom:version" -v "$CS_VERSION" pom.xml > new_pom.xml
+CS_VERSION='7.5' && xmlstarlet ed --ps -N pom=http://maven.apache.org/POM/4.0.0 -u "/pom:project/pom:build/pom:pluginManagement/pom:plugins/pom:plugin[pom:artifactId='maven-checkstyle-plugin']/pom:dependencies/pom:dependency[pom:artifactId='checkstyle']/pom:version" -v "$CS_VERSION" pom.xml > new_pom.xml
 mv new_pom.xml pom.xml
 ```
 
