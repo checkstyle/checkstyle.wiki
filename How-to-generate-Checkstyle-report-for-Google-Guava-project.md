@@ -16,7 +16,7 @@ git clone https://github.com/google/guava.git
             <dependency>
               <groupId>com.puppycrawl.tools</groupId>
               <artifactId>checkstyle</artifactId>
-              <version>RELEASE</version>
+              <version>6.12</version>
             </dependency>
           </dependencies>
 		  <configuration>
