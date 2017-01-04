@@ -8,6 +8,8 @@ Extension to Checkstyle: https://github.com/sschaef/checkstyle-teaching
 
 Extension to Checkstyle: https://github.com/sevntu-checkstyle/sevntu.checkstyle
 
+Extension to Checkstyle: https://github.com/startupheroes/startupheroes-checkstyle
+
 Design Wizzard: https://sites.google.com/site/designwizardhomepage/description
 
 Open JavaDoc Check: https://github.com/egonw/ojdcheck
