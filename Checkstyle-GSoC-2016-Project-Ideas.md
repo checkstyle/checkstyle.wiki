@@ -25,6 +25,8 @@
 
 **Project goal**: to improve performance of validation by introducing special multi-threading mode for Java file processing.
 
+**Mentors**: Roman Ivanov
+
 **Description**:
 
 Validation of source code in big projects can take a lot of time, which can force users to stop using Checkstyle during on-commit builds or stop using it in [IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment) as it can slow down IDE significantly.
@@ -51,6 +53,8 @@ Tasks to be done during project:
 **Project type**: new feature implementation.
 
 **Project goal**: to ease user experience in introducing Checkstyle to a project.
+
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -82,6 +86,8 @@ In scope of the project it is required to create Suppression file generator to e
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
+**Mentors**: Roman Ivanov
+
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
 This task is very difficult but it is critical for Checkstyle as [ANTLR2 library](http://www.antlr2.org/)  is not supported (from 2006) and is far less efficient. Old version has a bunch of syntax analysis limitations that have already been resolved in ANTLR4.
@@ -107,6 +113,8 @@ New features of ANTLR4 that we need:
 
 **Project goal**: to enforce quality and ease new Rule implementation to project.
 
+**Mentors**: Roman Ivanov
+
 **Description**:
 
 Checkstyle needs a tool that will do regression testing based on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems and unexpected behaviours are not introduced. It is required to parse git changes and find changed modules. Based on the list of changed modules, it should generate testing configurations(checkstyle configuration files) and run them with binaries based on code before change and with proposed change. Diff report(differences of violations) need to be generated and ready to be shared in web.
@@ -129,6 +137,8 @@ But full automation is highly desirable.
 
 **Project goal**: to ensure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
 
+**Mentors**: Roman Ivanov
+
 **Description**:
 The main principle to ensure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tool that enforces quality of source code. We need to reuse well known static analysis tool to check our code automatically for each PullRequest. Tools: [Findbug](http://checkstyle.sourceforge.net/findbugs.html), [PMD](http://checkstyle.sourceforge.net/pmd.html), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://www.jetbrains.com/idea/help/code-inspection.html), [Codacy](https://www.codacy.com/app/checkstyle/checkstyle/issues).
 
@@ -150,6 +160,8 @@ In scope of this project we need to use all (as much as reasonable) rules and re
 **Project type**: new feature implementation.
 
 **Project goal**: to make well-known quality practices publicly available.
+
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -175,6 +187,8 @@ Second part of the project is to do performance optimization of javadoc parsing 
 **Project type**: new feature implementation.
 
 **Project goal**: to make quality practices automated and publicly available.
+
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -203,6 +217,8 @@ Results of the project:
 **Project type**: new feature implementation, analysis of existing IDE features.
 
 **Project goal**: to make well-known quality practices publicly available.
+
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -233,6 +249,8 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
+**Mentors**: Roman Ivanov
+
 **Description**:
 
 [Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) was one of the first guidelines on how to write Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to the final version and most likely will be successor of Sun Code Convention. But there is a number of projects in Apache that still follow Sun rules, so both configurations are in need by community.
@@ -257,6 +275,8 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
+**Mentors**: Roman Ivanov
+
 **Description**:
 
 The correct spelling of words in code is very important, since a typo in the name of method that is part of API could result in serious problem.
@@ -278,6 +298,8 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 **Project type**: new feature implementation.
 
 **Project goal**: simplification of Checkstyle development process .
+
+**Mentors**: Roman Ivanov
 
 **Description**:
 
