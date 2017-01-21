@@ -196,15 +196,15 @@ This tasks is ambitious attempt to improve code read-ability by minimizing user 
 
 It is required to analyse a lot of code and find a model to minimize distance between methods first usage and method declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods together. Some other preferences may appear during investigation of open-source projects.
 
-As a first step distance needs to be analysed manually to see layout patterns that people do right now and how to change code layout to improve readability. It will be useful to draw pictures of distance graph ([DOT](https://en.wikipedia.org/wiki/DOT_%28graph_description_language%29) file format could be used and as it is supported by a number of tools to render graph pretty-view picture)
+As a first step is already done by our team, we created a web service that already calculate distances between methods and make [DSM](https://en.wikipedia.org/wiki/Design_structure_matrix) matrix to ease analysis - [methods-distance](https://github.com/sevntu-checkstyle/methods-distance).
 
-As a second step it is required to make a matrix of distances between methods and optimize it by some empiric algorithm that is to be defined in the first step.
+As a second step it is required to use a matrix of distances between methods and optimize it by some empiric algorithm to allow user define expected model by arguments. This will allow to use this algorithm as a Check to enforce code structure automatically during build time.
 
 Results of the project:
 - article with all details of analysis and algorithm details;
 - new Checkstyle's Check with optimization algorithm to share the algorithm with whole java community.
 
-**Prove of necessity**: we have a number of PRs where contributors put new methods at any possible place in a class. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
+**Prove of necessity**: we have a number of PRs where contributors put new methods at any possible place in a class but better place is close to first usage. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
 
 
 ***
