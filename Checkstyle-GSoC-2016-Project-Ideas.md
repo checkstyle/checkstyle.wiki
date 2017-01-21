@@ -312,4 +312,4 @@ It is required to create:
 - tool that do generation of xdoc files from javadoc comments of modules.
 - tool needs to become part of Chekstyle build system to generate site content during "site" phase of build.
 
-**Prove of necessity**: [discussion #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/xdoc/sevntu-checkstyle/2Ga4TRCZE8k/JM4Q29mTVAsJ), in all commits author need to update javadoc and then do the same update in xdoc manually. [discussion #2 with real mock of how it should be done](https://groups.google.com/d/msg/checkstyle-devel/lsNF6Dj90lo/_pNxcCmUEAAJ)
+**Prove of necessity**: [discussion #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/xdoc/sevntu-checkstyle/2Ga4TRCZE8k/JM4Q29mTVAsJ), in all commits author need to update javadoc and then do the same update in xdoc manually.
