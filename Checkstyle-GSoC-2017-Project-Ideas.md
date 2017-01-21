@@ -40,7 +40,7 @@ Tasks to be done during project:
 - provide report on how performance can improve after rewriting Rule to multi-thread compliant algorithm;
 - extensive testing on a variety of open-source projects.
 
-**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/).
+**Prove of necessity**: [issue138](https://github.com/checkstyle/checkstyle/issues/138); [issue600](https://sourceforge.net/p/checkstyle/feature-requests/600/); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/); [thoughts of maintainers](https://groups.google.com/d/msg/checkstyle-devel/ay2CxvaKeQo/fjAUpJEfAgAJ).
 
 
 ***
