@@ -196,9 +196,9 @@ This tasks is ambitious attempt to improve code read-ability by minimizing user 
 
 It is required to analyse a lot of code and find a model to minimize distance between methods first usage and method declaration in the same file and respect users preferences to keep grouped overloaded and overridden methods together. Some other preferences may appear during investigation of open-source projects.
 
-As a first step is already done by our team, we created a web service that already calculate distances between methods and make [DSM](https://en.wikipedia.org/wiki/Design_structure_matrix) matrix to ease analysis - [methods-distance](https://github.com/sevntu-checkstyle/methods-distance).
+First step is already done by our team, we created a web service that already calculate distances between methods and make [DSM](https://en.wikipedia.org/wiki/Design_structure_matrix) matrix to ease analysis - [methods-distance](https://github.com/sevntu-checkstyle/methods-distance). We already practice it in our project.
 
-As a second step it is required to use a matrix of distances between methods and optimize it by some empiric algorithm to allow user define expected model by arguments. This will allow to use this algorithm as a Check to enforce code structure automatically during build time.
+As a second step it is required to use a matrix of distances between methods and optimize it by some empiric algorithm to allow user define expected model of class by arguments. This will allow to use this algorithm as a Check to enforce code structure automatically during build time.
 
 Results of the project:
 - article with all details of analysis and algorithm details;
