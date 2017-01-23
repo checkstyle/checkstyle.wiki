@@ -25,7 +25,7 @@
 
 **Project goal**: to improve performance of validation by introducing special multi-threading mode for Java file processing.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin
+**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach
 
 **Description**:
 
@@ -54,7 +54,7 @@ Tasks to be done during project:
 
 **Project goal**: to ease user experience in introducing Checkstyle to a project.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
@@ -86,7 +86,7 @@ In scope of the project it is required to create Suppression file generator to e
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin
+**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -113,7 +113,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: to enforce quality and ease new Rule implementation to project.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
@@ -249,7 +249,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
@@ -299,7 +299,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplification of Checkstyle development process .
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
