@@ -25,7 +25,7 @@
 
 **Project goal**: to improve performance of validation by introducing special multi-threading mode for Java file processing.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Ilja Dubinin
 
 **Description**:
 
@@ -86,7 +86,7 @@ In scope of the project it is required to create Suppression file generator to e
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Ilja Dubinin
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -275,7 +275,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Ilja Dubinin
 
 **Description**:
 
