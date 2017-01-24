@@ -12,5 +12,15 @@ https://github.com/checkstyle/checkstyle/issues/3701
 
 https://github.com/checkstyle/checkstyle/issues/3700
 
+https://github.com/checkstyle/checkstyle/issues/3755
+
+https://github.com/checkstyle/checkstyle/issues/3753
+
+https://github.com/checkstyle/checkstyle/issues/3752
+
+https://github.com/checkstyle/checkstyle/issues/3749
+
+https://github.com/checkstyle/checkstyle/issues/3748
+
 it would be good to fix too:
 https://github.com/checkstyle/checkstyle/issues/3507
