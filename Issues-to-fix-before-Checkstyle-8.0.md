@@ -2,7 +2,7 @@ Before 8.0:
 
 https://github.com/checkstyle/checkstyle/issues/3546
 
-https://github.com/checkstyle/checkstyle/issues/3551
+https://github.com/checkstyle/checkstyle/issues/3551 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3675
 
@@ -23,4 +23,4 @@ https://github.com/checkstyle/checkstyle/issues/3749
 https://github.com/checkstyle/checkstyle/issues/3748
 
 it would be good to fix too:
-https://github.com/checkstyle/checkstyle/issues/3507
+https://github.com/checkstyle/checkstyle/issues/3507 (fixed)
