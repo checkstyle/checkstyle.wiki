@@ -22,5 +22,7 @@ https://github.com/checkstyle/checkstyle/issues/3749
 
 https://github.com/checkstyle/checkstyle/issues/3748
 
+https://github.com/checkstyle/checkstyle/issues/3775
+
 it would be good to fix too:
 https://github.com/checkstyle/checkstyle/issues/3507 (fixed)
