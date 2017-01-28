@@ -14,7 +14,7 @@ https://github.com/checkstyle/checkstyle/issues/3700
 
 https://github.com/checkstyle/checkstyle/issues/3755
 
-https://github.com/checkstyle/checkstyle/issues/3753
+https://github.com/checkstyle/checkstyle/issues/3753 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3752
 
