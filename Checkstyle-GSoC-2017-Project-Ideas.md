@@ -25,7 +25,7 @@
 
 **Project goal**: to improve performance of validation by introducing special multi-threading mode for Java file processing.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach
+**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach, Vladislav Lisetskii
 
 **Description**:
 
@@ -54,7 +54,7 @@ Tasks to be done during project:
 
 **Project goal**: to ease user experience in introducing Checkstyle to a project.
 
-**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin
+**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin, Vladislav Lisetskii
 
 **Description**:
 
@@ -86,7 +86,7 @@ In scope of the project it is required to create Suppression file generator to e
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach
+**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach, Vladislav Lisetskii
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -113,7 +113,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: to enforce quality and ease new Rule implementation to project.
 
-**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin
+**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin, Vladislav Lisetskii
 
 **Description**:
 
@@ -137,7 +137,7 @@ But full automation is highly desirable.
 
 **Project goal**: to ensure quality and prove the idea that following to style-guides and most best-practices is possible and beneficial.
 
-**Mentors**: Roman Ivanov, Andrei Selkin
+**Mentors**: Roman Ivanov, Andrei Selkin, Vladislav Lisetskii
 
 **Description**:
 The main principle to ensure quality is to use your own tool. We already do this for main part of our source code. But our project is not the only tool that enforces quality of source code. We need to reuse well known static analysis tool to check our main and test code automatically for each PullRequest. Tools: [PMD](https://github.com/checkstyle/checkstyle/issues/877), [Sonar](http://nemo.sonarqube.org/dashboard/index/com.puppycrawl.tools:checkstyle), [Eclipse](http://stackoverflow.com/questions/14198977/using-eclipse-compiler-in-jenkins-to-get-compiler-warnings-errors), [IntelliJ IDEA Inspection](https://github.com/checkstyle/checkstyle/issues/2080), [Huntbugs] (https://github.com/checkstyle/checkstyle/issues/3556), [Pitest on Checks](https://github.com/checkstyle/checkstyle/issues/3708), [Pitest on whole code](https://github.com/checkstyle/checkstyle/issues/3746).
@@ -161,7 +161,7 @@ In scope of this project we need to use all (as much as reasonable) rules and re
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Vladislav Lisetskii
 
 **Description**:
 
@@ -188,7 +188,7 @@ Second part of the project is to do performance optimization of javadoc parsing 
 
 **Project goal**: to make quality practices automated and publicly available.
 
-**Mentors**: Roman Ivanov, Andrei Selkin
+**Mentors**: Roman Ivanov, Andrei Selkin, Vladislav Lisetskii
 
 **Description**:
 
@@ -218,7 +218,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Vladislav Lisetskii
 
 **Description**:
 
@@ -249,7 +249,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Richard Veach
+**Mentors**: Roman Ivanov, Richard Veach, Vladislav Lisetskii
 
 **Description**:
 
@@ -275,7 +275,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, Ilja Dubinin
+**Mentors**: Roman Ivanov, Ilja Dubinin, Vladislav Lisetskii
 
 **Description**:
 
@@ -299,7 +299,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplification of Checkstyle development process .
 
-**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin
+**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin, Vladislav Lisetskii
 
 **Description**:
 
