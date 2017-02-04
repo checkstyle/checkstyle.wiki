@@ -130,7 +130,7 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 - Submit SourceForge [[https://sourceforge.net/p/checkstyle/news/][news]].
 
-- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]], or from any other account with tag [[https://twitter.com/search?q=%23checkstyle&src=typd][#checkstyle]] .
+- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
 
 - put news to [[https://plus.google.com/108692338295483568100][Google+ checkstyle account]] 
 
