@@ -86,16 +86,16 @@ Current active developers of Checkstyle will be mentors for the new students. Th
 
 ### How will you get your students involved in your community during GSoC?
 
-We have a number of wiki-like pages that are helpful to start development. All our developers/mentors have experience in working with student for several years.
+We have a number of wiki-like pages that are helpful for beginners to start development. All our developers/mentors have experience in working with students and new-comers for several years.
 
-During practicing in our project students will get experience in cooperating with mentors by discussing tasks that they need to resolve, think beyond the task description and initiate discussion if non clear aspect of implementation appears. We will focus their attention on automation of testing, writing documentation and reporting results to mentors. This would give students the same experience as if they worked at a software company.
+While practicing in our project, students will get experience in cooperating with mentors by discussing tasks that they are asked to resolve, think beyond the task description and initiate discussion if no clear aspect of implementation appears. We will focus their attention on automation of testing, writing documentation, and reporting results to mentors. This would give students the same experience as if they worked at a software company.
 
-We are never satisfied if the module just works. We always discuss nuances of Java language and demand deep understanding from students of what they are writing about, and the quality of code is always a primary concern for us. We will do detailed code review each time students are ready for review and show them ways how to improve code.
+We are never satisfied if the module just works. We always discuss nuances of Java language and demand deep understanding from students of what they are writing about, and the quality of code is always a primary concern for us. We will do detailed code review each time students are ready to integrate and show them ways on how to improve code.
 
 
 ### How will you keep students involved with your community after GSoC?
 
-During the practice we will explain why clean code and our project matter and how they can be used in development process at any company to ensure stability and quality of work. During development of some validation rules or any other task in our project they will start to feel difference between messy code and easy-to-read one. The more they practice the more it becomes a part of their philosophy and the way of thinking. All their achievements do not have expiration date and could be used at any work place at any time. Students never waste their time on short-lived tasks. Students do tasks for their personal interests and for their future professional needs.
+During the practice, we will explain why clean, easy-to-read code and the purpose of our project matters. We will show how they can be used in development process at any company to ensure stability and quality of work. During development of some validation rules or any other task in our project, they will start to feel differences between messy and easy-to-read code. The more they practice the more it becomes a part of their philosophy and their way of thinking. All their achievements do not have expiration date and could be used at any work place for any language at any time. Students never waste their time on short-lived tasks with us. Students do tasks for their personal interests and for their future professional needs.
 
 Once they gain this knowledge of clean and coherent coding they will never tolerate messy coding of their colleagues. They will come back to Checkstyle (what they are already do) to extend it with new messy code detecting modules.
 
