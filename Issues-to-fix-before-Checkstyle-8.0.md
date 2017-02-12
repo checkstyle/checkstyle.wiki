@@ -6,7 +6,7 @@ https://github.com/checkstyle/checkstyle/issues/3551 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3675 (fixed)
 
-https://github.com/checkstyle/checkstyle/issues/3702
+https://github.com/checkstyle/checkstyle/issues/3702 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3701
 
