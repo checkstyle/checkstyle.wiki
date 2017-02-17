@@ -8,7 +8,7 @@ https://github.com/checkstyle/checkstyle/issues/3675 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3702 (fixed)
 
-https://github.com/checkstyle/checkstyle/issues/3701
+https://github.com/checkstyle/checkstyle/issues/3701 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3700
 
