@@ -30,10 +30,10 @@ static code analysis‎ , code review tool, coding standards, coding conventions
 https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2017-Project-Ideas
 
 ### Short Description
-Checkstyle is a development tool to help programmers write Java code that is easy to ready and adheres to a coding standard.
+Checkstyle is a development tool to help programmers write Java code that is easy to read and adheres to a coding standard.
 
 ### Long Description
-Checkstyle is a development tool to help programmers write Java code that is easy to ready and adheres to a coding standard. Our utility automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard. Each and every check also forces our users who are not familiar with these standards to read them and makes them think about why these standards exist.
+Checkstyle is a development tool to help programmers write Java code that is easy to read and adheres to a coding standard. Our utility automates the process of checking Java code to spare humans of this boring (but important) task. This makes it ideal for projects that want to enforce a coding standard. Each and every check also forces our users who are not familiar with these standards to read them and makes them think about why these standards exist.
 
 ### Application Instructions
 1) We make a preference to students that already know our code. It is never too late to start cooperation/contribution to Checkstyle .
