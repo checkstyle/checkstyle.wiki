@@ -19,8 +19,8 @@ Mail-list is preferable as it keep track of history of discussions in a single p
 
 As you choose an issue or we point you at issue, it is MANDATORY to do comment in github on issue "I am on it" to secure assignment.
 We want to prevent multiple people accidentally working on the same assignment. 
-Whoever did this comment first will be considered as primary assignee.
-Any attempts to provide fix for issue that is assigned to another user WILL be rejected.
+Whoever did this comment first, or was pre-assigned by one of the Checkstyle project leaders, will be considered as the primary assignee.
+Any attempts to provide a fix for issue that is assigned or pre-assigned to another user WILL be rejected.
 
 As you fix several issues, we could start deeper discussion of some technical details of projects you would like to participate in.
 It is recommended to apply to few/several projects in the same time to raise chance of selection at all.
