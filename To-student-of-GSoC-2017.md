@@ -9,6 +9,11 @@ Before you start proving your experience, we are ready to discuss shallow detail
 
 To prove your experience you just need to resolve several issues in our project's issue tracker - https://github.com/checkstyle/checkstyle/issues . There are labels "easy", "medium" to help you to choose. Only issues with the label "approved" may be worked on.
 
+Pages that are to help new contributors:
+http://checkstyle.sourceforge.net/beginning_development.html
+http://checkstyle.sourceforge.net/writingchecks.html
+http://checkstyle.sourceforge.net/contributing.html
+
 You can ask us to help you to choose - please do this in one of communication channels:
 - mail-list/google-group (https://groups.google.com/forum/#!forum/checkstyle-devel)
 - gitter (https://gitter.im/checkstyle/checkstyle)
