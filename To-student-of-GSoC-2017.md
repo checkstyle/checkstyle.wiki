@@ -7,7 +7,7 @@ We do not trust your CV.
 
 Before you start proving your experience, we are ready to discuss shallow details of projects or general process, to let you make a decision if you want to focus on our organization.
 
-To prove your experience you just need to resolve several issues in our project's issue tracker - https://github.com/checkstyle/checkstyle/issues . There are labels "easy", "medium" to help you to choose. Only issues with the label "approved" may be worked on.
+To prove your experience you just need to resolve several issues in our project's issue tracker - https://github.com/checkstyle/checkstyle/issues . There are labels "easy", "medium" to help you to choose. Only issues with the label "approved" may be worked on. Issues with "checkstyle8" label may not be worked on at this time even if they are "approved".
 
 Pages that are helpful for new contributors:
 - http://checkstyle.sourceforge.net/beginning_development.html
