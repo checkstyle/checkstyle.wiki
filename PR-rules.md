@@ -1,0 +1,6 @@
+Here are some general rules for pull requests:
+
+1. If PR fixes some issue, this issue has to be referenced from the first comment in the PR.
+2. In 99% of cases PR should contain only one commit, so any additional commit should be squashed or amended.
+3. Before sending a PR make sure that your changes pass `mvn clean verify`.
+4. Usually PR is not reviewed until all CI checks are passed.
