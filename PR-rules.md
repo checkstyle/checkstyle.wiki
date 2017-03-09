@@ -4,3 +4,4 @@ Here are some general rules for pull requests:
 2. In 99% of cases PR should contain only one commit, so any additional commit should be squashed or amended.
 3. Before sending a PR make sure that your changes pass `mvn clean verify`.
 4. Usually PR is not reviewed until all CI checks are passed.
+5. If any check's functionality might be affected, then diff report should be provided to prove that no regression happened: https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#diffgroovy-diff-report-generation .
