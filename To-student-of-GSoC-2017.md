@@ -9,7 +9,7 @@ Before you start proving your experience, we are ready to discuss shallow detail
 
 To prove your experience you just need to resolve several issues in our project's issue tracker - https://github.com/checkstyle/checkstyle/issues . There are labels "easy", "medium" to help you to choose. Only issues with the label "approved" may be worked on. Issues with "checkstyle8" label may not be worked on at this time even if they are "approved".
 
-Users may not create more than 3 PRs if changes are still being requested of them. Users can not hold more than 6 issues if they still have pending PRs. If you have more free time, we recommend you get more familar with Checkstyle's code and how it works, especially for areas you plan to consider for the GSoC projects. Rules for PRs - https://github.com/checkstyle/checkstyle/wiki/PR-rules
+Users may not create more than 3 Pull Requests (PRs) if changes are still being requested of them. Users can not hold more than 6 issues if they still have pending PRs. If you have more free time, we recommend you get more familar with Checkstyle's code and how it works, especially for areas you plan to consider for the GSoC projects. Rules for PRs - https://github.com/checkstyle/checkstyle/wiki/PR-rules
 
 Pages that are helpful for new contributors:
 - http://checkstyle.sourceforge.net/beginning_development.html
