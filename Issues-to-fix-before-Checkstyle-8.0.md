@@ -10,7 +10,7 @@ https://github.com/checkstyle/checkstyle/issues/3702 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3701 (fixed)
 
-https://github.com/checkstyle/checkstyle/issues/3700
+https://github.com/checkstyle/checkstyle/issues/3700 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3755
 
