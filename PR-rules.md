@@ -7,3 +7,4 @@ Here are some general rules for pull requests:
 5. If any check's functionality might be affected, then diff report should be provided to prove that no regression happened: https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#diffgroovy-diff-report-generation .
 6. Reply to **each** point raised by a reviewer.
 7. Use present simple tense for a commit message.
+8. If you made changes requested by reviewer, push them to the branch and PR and CI will automatically update.
