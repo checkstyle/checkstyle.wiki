@@ -8,3 +8,4 @@ Here are some general rules for pull requests:
 6. Reply to **each** point raised by a reviewer.
 7. Use present simple tense for a commit message.
 8. If you made changes requested by reviewer, push them to the branch and PR and CI will automatically update.
+9. Do not close and create a new PR for any reason (like additional changes, rebasing, merging, etc) unless instructed to by a reviewer.
