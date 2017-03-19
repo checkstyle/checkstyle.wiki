@@ -12,7 +12,7 @@ https://github.com/checkstyle/checkstyle/issues/3701 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3700 (fixed)
 
-https://github.com/checkstyle/checkstyle/issues/3755
+https://github.com/checkstyle/checkstyle/issues/3755 (fixed)
 
 https://github.com/checkstyle/checkstyle/issues/3753 (fixed)
 
