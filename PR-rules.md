@@ -9,3 +9,4 @@ Here are some general rules for pull requests:
 7. Use present simple tense for a commit message.
 8. If you made changes requested by reviewer, push them to the branch and PR and CI will automatically update.
 9. Do not close and create a new PR for any reason (like additional changes, rebasing, merging, etc) unless instructed to by a reviewer.
+10. When making updates to your PR, always rebase on the latest master especially if there are any new changes in master since your PR creation. This helps avoid any unexpected issues once the PR is merged with other people's changes.
