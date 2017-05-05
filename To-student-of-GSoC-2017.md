@@ -32,3 +32,10 @@ Any attempts to provide a fix for issue that is assigned or pre-assigned to anot
 As you fix several issues, we can start deeper discussion of some technical details of projects you would like to participate in.
 It is recommended to apply to few/several projects in the same time to raise a chance of selection at all.
 Please do not forget to give us your rating of projects to choose. Proposal should be written for each project you apply to.
+
+What is expected from you proposal:
+1) proposal should be only for one project. It is recommended to make few proposals by student to increase chance of selection. If you do all you best for one project, this project might not pass selection by mentors(there bunch of rules and criteria and Google limitations and .....  )
+2) In proposals there should be defined the same name of project as in our list of ideas
+3) Proposal should contains of few parts: a) very brief information about you b) very detailed proposal on how you are going to resolve project base on time line, week by week. c) List of PullRequests that you did to our projects. d) your full CV and all other that you want to share with us.
+
+Finally we do read proposals , but the most trust is proven ability to resolve issues/problems in our project. So please make sure that you fixed several issues in our repo. Without any PR, your proposals will not be seriously considered.
