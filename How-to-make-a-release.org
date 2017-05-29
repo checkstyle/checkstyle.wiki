@@ -123,6 +123,18 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - [[https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L473]] 
 
 
+* Final Checks
+
+- MANDATORY!!: Verify that build statuses are green to fix issues before announcements 
+[[https://github.com/sevntu-checkstyle/checkstyle-samples]] , 
+
+[[https://github.com/sevntu-checkstyle/sevntu.checkstyle]] , 
+
+[[https://github.com/checkstyle/contribution]],
+
+[[https://github.com/checkstyle/checkstyle]]
+
+
 
 * Announcements
 
@@ -133,18 +145,6 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
 
 - put news to [[https://plus.google.com/+CheckstyleJava][+CheckstyleJava]] 
-
-
-* Final Checks
-
-- MANDATORY!!: Verify that build statuses are green 
-[[https://github.com/sevntu-checkstyle/checkstyle-samples]] , 
-
-[[https://github.com/sevntu-checkstyle/sevntu.checkstyle]] , 
-
-[[https://github.com/checkstyle/contribution]],
-
-[[https://github.com/checkstyle/checkstyle]]
 
 
 * Release checkstyle-sonar-plugin
