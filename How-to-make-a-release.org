@@ -82,6 +82,8 @@ git add pom.xml && git commit -m "config: update to 6.4.1-SNAPSHOT" && git push
 
 ATTENTION: before providing password for SSH , verify that previous version and next versions are what you expect.
 
+ATTENTION: recheck how "ssh-copy-id romanivanov,checkstyle@shell.sourceforge.net" affect password prompts during release
+
 - Run:
   : .../checkstyle [master|✔] $ ./release.sh
 
