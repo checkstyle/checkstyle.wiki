@@ -82,7 +82,7 @@ git add pom.xml && git commit -m "config: update to 6.4.1-SNAPSHOT" && git push
 
 ATTENTION: before providing password for SSH , verify that previous version and next versions are what you expect.
 
-ATTENTION: recheck how "ssh-copy-id romanivanov,checkstyle@shell.sourceforge.net" affect password prompts during release. "-t ... create" is required no matter what. scp during "maven-site-plugin:3.6:deploy" is still ask for password.
+ATTENTION: recheck how "ssh-copy-id romanivanov,checkstyle@shell.sourceforge.net" affect password prompts during release. "-t ... create" is required no matter what. scp during "maven-site-plugin:3.6:deploy" is still ask for password. password was required for final scp's too.
 
 - Run:
   : .../checkstyle [master|✔] $ ./release.sh
