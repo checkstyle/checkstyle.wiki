@@ -122,7 +122,7 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L9]]
 - [[https://github.com/checkstyle/contribution/edit/master/releasenotes-builder/pom.xml#L27]]
 - [[https://github.com/checkstyle/contribution/edit/master/patch-diff-report-tool/pom.xml#L12]]
-- [[https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L207]] 
+- [[https://github.com/checkstyle/checkstyle/edit/master/pom.xml#L209]] 
 
 
 * Final Checks
