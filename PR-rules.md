@@ -2,7 +2,7 @@ Here are some general rules for pull requests:
 
 1. If PR fixes some issue, this issue has to be referenced from the first comment in the PR.
 2. In 99% of cases PR should contain only one commit, so any additional commit should be squashed or amended. Use ```git rebase -i HEAD~N``` (where N is a number of commits to analyze) to amend/rebase/squash your commits.
-3. Before sending a PR make sure that your changes pass `mvn clean verify`.
+3. Before sending a PR make sure that your changes pass `mvn clean verify`. Please note that commit message is also validated.
 4. Usually PR is not reviewed until all CI checks are passed.
 5. If any check's functionality might be affected, then diff report should be provided to prove that no regression happened: https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#diffgroovy-diff-report-generation .
 6. Reply to **each** point raised by a reviewer.
