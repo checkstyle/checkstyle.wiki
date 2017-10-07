@@ -102,6 +102,8 @@ ATTENTION: do not proceed further till artifact appear in [[http://repo1.maven.o
 curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
 curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
 ```
+one command to notify(in ubuntu) when version is accessible on maven central:
+`VERSION="8.3" && while [[ $(curl -s -o /dev/null -I -w "%{http_code}" http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/$VERSION/) != 200 ]]; do sleep 60; done; notify-send "checkstyle $VERSION is accessible"`
 
 * Update for HTML reports
 
