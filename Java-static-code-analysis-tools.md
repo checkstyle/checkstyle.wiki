@@ -27,6 +27,8 @@ http://www.jutils.com/index.html
 Deprecated Sun dockcheck tool(no official sources, only some fork)
 http://dev.project.net/trac/pnet-community/browser/trunk/tools/doccheck?rev=6613&order=name
 
+http://fbinfer.com - produces a list of potential bugs.
+
 =========================
 
 JEP 190: Pluggable Static Analyzers: http://openjdk.java.net/jeps/190
