@@ -59,7 +59,15 @@ Note how the id element in the server element in settings.xml is identical to th
 - Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds]], search for "release dry run".
 - Ensure your work space is in sync with Git.
 - Ensure that repository is cloned by ssh protocol.
-- Recheck that copyright is updated to recent year at *checkstyle* and *contributions* and *sevntu-checkstyle* project (for ALL!!! to avoid build failures after release) :
+- Recheck that copyright is updated to recent year at:
+
+   *checkstyle*
+
+   *contributions*
+
+   *sevntu-checkstyle* 
+
+  project (for ALL!!! to avoid build failures after release) :
 ```
 find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
