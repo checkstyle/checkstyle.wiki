@@ -42,3 +42,7 @@ All static code analysis tools integrators:
 http://www.sonarqube.org/
 
 http://qulice.com
+
+========
+
+Good list of tools https://pmd.github.io/pmd-6.0.0/pmd_userdocs_similarprojects.html
