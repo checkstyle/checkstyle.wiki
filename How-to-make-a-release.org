@@ -99,10 +99,19 @@ ATTENTION: before providing password for SSH , verify that previous version and 
 - update Release body
 ```
 PREV_RELEASE=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//")
-curl -i -u romani -d "{ \"tag_name\": \"checkstyle-$PREV_RELEASE\", \"target_commitish\": \"master\", \"name\": \"\", \"body\": \"http://checkstyle.sourceforge.net/releasenotes.html#Release_$PREV_RELEASE\", \"draft\": false,   \"prerelease\": false }' -X POST https://api.github.com/repos/checkstyle/checkstyle/releases
+curl -i -H "Authorization: token $TKN" \
+  -d "{ \"tag_name\": \"checkstyle-$PREV_RELEASE\", \
+        \"target_commitish\": \"master\", \
+        \"name\": \"\", \
+        \"body\": \"http://checkstyle.sourceforge.net/releasenotes.html#Release_$PREV_RELEASE\", \
+        \"draft\": false,   \"prerelease\": false }' \
+  -X POST https://api.github.com/repos/checkstyle/checkstyle/releases
 
 RELEASE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/releases/tags/checkstyle-$PREV_RELEASE | jq ".id")
-curl -i -u romani --data-binary @"target/checkstyle-$PREV_RELEASE-all.jar" -H "Content-Type: application/zip" -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$PREV_RELEASE-all.jar
+curl -i -H "Authorization: token $TKN" \
+  -H "Content-Type: application/zip" \
+  --data-binary @"target/checkstyle-$PREV_RELEASE-all.jar" \
+  -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$PREV_RELEASE-all.jar
 ```
 Manually:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] , select tag, press "Edit Tag" put a link to release notes.
 
