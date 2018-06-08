@@ -1,11 +1,11 @@
 Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!! always do it!):
 ```
-mvn clean compile cobertura:cobertura
+ mvn -e clean test jacoco:restore-instrumented-classes jacoco:report@default-report
 ```
 
 review report in browser:
 ```
-firefox target/site/cobertura/index.html
+firefox target/site/jacoco/index.html 
 ```
 
 Please verify that your sources conform with minimal coverage level:
