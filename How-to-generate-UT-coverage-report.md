@@ -1,6 +1,6 @@
 Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!! always do it!):
 ```
- mvn -e clean test jacoco:restore-instrumented-classes jacoco:report@default-report
+mvn -e clean test jacoco:restore-instrumented-classes jacoco:report@default-report
 ```
 
 review report in browser:
