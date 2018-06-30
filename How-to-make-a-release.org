@@ -115,7 +115,7 @@ curl -i -H "Authorization: token $TKN" \
   --data-binary @"target/checkout/target/checkstyle-$PREV_RELEASE-all.jar" \
   -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$PREV_RELEASE-all.jar
 ```
-Manually:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] , select tag, press "Edit Tag" put a link to release notes.
+Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
 
 *Attention*:
 if process is hanging on stage of version bump (scm plugin):
