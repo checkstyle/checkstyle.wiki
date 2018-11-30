@@ -193,12 +193,12 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 * create issue to release eclipse-cs
 
-Create new issue on [[https://github.com/checkstyle/eclipse-cs/issues/new][eclipse-cs]] on with title "upgrade to checkstyle 8.X" and description "http://checkstyle.sourceforge.net/releasenotes.html#Release_8.X"
+Create new issue on [[https://github.com/checkstyle/eclipse-cs/issues/new][eclipse-cs]] on with title "upgrade to checkstyle 8.X" and description "http://checkstyle.org/releasenotes.html#Release_8.X"
 
 
 * Release checkstyle-sonar-plugin
 
-Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new][checkstyle-sonar-plugin]] on with title "upgrade to checkstyle 8.X" and description "http://checkstyle.sourceforge.net/releasenotes.html#Release_8.X , upgrade version at https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L88"
+Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new][checkstyle-sonar-plugin]] on with title "upgrade to checkstyle 8.X" and description "http://checkstyle.org/releasenotes.html#Release_8.X , upgrade version at https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L88"
 
 Do release [[https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-make-release]]
 
