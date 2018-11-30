@@ -95,6 +95,9 @@ ATTENTION: before providing password for SSH , verify that previous version and 
 - Run:
   : .../checkstyle [master|✔] $ ./release.sh
 
+- copy site to sourceforge (mirror), if it fails do not stop release process:
+  : .../checkstyle [master|✔] $ ./.ci/copy-site-to-sourceforge.sh
+
 - Close previous milestone and create new milestone [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
 - update Release body
 ```
