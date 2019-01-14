@@ -73,6 +73,11 @@ find . -type f \( -name *.java -o -name *.header \) -exec sed -i  \
   "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
   {} +
 ```
+verify as (output should be single line):
+```
+$ git diff | grep -Eh "^\+"  | grep -v "+++ b" | sort | uniq
++// Copyright (C) 2001-2016 the original author or authors.
+```
 
 - Next version. Review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
 ```
@@ -204,4 +209,3 @@ Create new issue on [[https://github.com/checkstyle/eclipse-cs/issues/new][eclip
 Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new][checkstyle-sonar-plugin]] on with title "upgrade to checkstyle 8.X" and description "https://checkstyle.org/releasenotes.html#Release_8.X , upgrade version at https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L88"
 
 Do release [[https://github.com/checkstyle/sonar-checkstyle/wiki/How-to-make-release]]
-
