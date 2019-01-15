@@ -21,7 +21,7 @@
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin, Richard Veach, Vladislav Lisetskii
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -51,7 +51,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: to make quality practices automated and publicly available.
 
-**Mentors**: Roman Ivanov, Andrei Selkin, Vladislav Lisetskii
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -81,7 +81,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Vladislav Lisetskii
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -112,7 +112,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Richard Veach, Vladislav Lisetskii
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
@@ -137,7 +137,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Vladislav Lisetskii
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -160,7 +160,7 @@ The result of this project will be an configuration file with the maximum possib
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, Ilja Dubinin, Vladislav Lisetskii
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -184,7 +184,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplification of Checkstyle development process .
 
-**Mentors**: Roman Ivanov, Richard Veach, Andrei Selkin, Vladislav Lisetskii
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
