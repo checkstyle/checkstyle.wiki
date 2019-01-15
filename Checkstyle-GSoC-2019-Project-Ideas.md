@@ -40,28 +40,7 @@ New features of ANTLR4 that we need:
 ***
 
 
-### Project Name: Coverage of Documentation Comments Style Guide
 
-**Skills required**: basic Java.
-
-**Project type**: new feature implementation.
-
-**Project goal**: to make well-known quality practices publicly available.
-
-**Mentors**: Roman Ivanov, Vladislav Lisetskii
-
-**Description**:
-
-Project will mainly be focusing on automation of [Documentation Comments (javadoc) guidelines](http://www.oracle.com/technetwork/articles/java/index-137868.html) by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014, archived results need to be reused to reliably implement automation of Javadoc best practices.
-
-Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
-
-The result of this project will be an configuration file with the maximum possible coverage of Comment style guide. Report should look like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
-
-**Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open).
-
-
-***
 
 
 ### Project Name: Optimization of distance between methods in single Java class
@@ -150,6 +129,28 @@ During the project it is required to review both documents in detail and prove p
 
 ***
 
+### Project Name: Coverage of Documentation Comments Style Guide
+
+**Skills required**: basic Java.
+
+**Project type**: new feature implementation.
+
+**Project goal**: to make well-known quality practices publicly available.
+
+**Mentors**: Roman Ivanov, Vladislav Lisetskii
+
+**Description**:
+
+Project will mainly be focusing on automation of [Documentation Comments (javadoc) guidelines](http://www.oracle.com/technetwork/articles/java/index-137868.html) by Checkstyle Checks. Reliable comments parsing  was a major improvement in Checkstyle during GSoC 2014, archived results need to be reused to reliably implement automation of Javadoc best practices.
+
+Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
+
+The result of this project will be an configuration file with the maximum possible coverage of Comment style guide. Report should look like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
+
+**Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open).
+
+
+***
 
 ### Project Name: Spellcheck of Identifiers by English dictionary 
 
