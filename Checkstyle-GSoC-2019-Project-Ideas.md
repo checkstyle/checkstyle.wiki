@@ -21,7 +21,7 @@
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Richard Veach, Ilja Dubinin
+**Mentors**: Roman Ivanov, Richard Veach, Ilja Dubinin, Pavel Bludov
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -81,7 +81,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin
+**Mentors**: Roman Ivanov, Ilja Dubinin, Pavel Bludov
 
 **Description**:
 
