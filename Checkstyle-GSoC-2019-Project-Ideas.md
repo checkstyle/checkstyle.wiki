@@ -160,7 +160,7 @@ The result of this project will be an configuration file with the maximum possib
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko
+**Mentors**: Roman Ivanov, Ruslan Diachenko, Baratali Izmailov
 
 **Description**:
 
@@ -184,7 +184,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplification of Checkstyle development process .
 
-**Mentors**: Roman Ivanov, Richard Veach, Baratali Izmailov
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 
