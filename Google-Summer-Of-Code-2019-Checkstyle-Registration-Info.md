@@ -45,17 +45,14 @@ Checkstyle is a development tool to help programmers write Java code that is eas
 ### Proposal Tags
 new feature, optimization, analysis
 
-### IRC Channel
-http://webchat.freenode.net/?channels=#sevntu.checkstyle
+### Chat
+https://gitter.im/checkstyle/checkstyle
 
 ### Mailing List
 https://groups.google.com/forum/#!forum/checkstyle-devel
 
 ### General Email
 checkstyle@googlegroups.com
-
-### Google+ URL (optional)
-https://plus.google.com/108692338295483568100
 
 ### Twitter URL (optional)
 https://twitter.com/checkstyle_java
@@ -72,7 +69,7 @@ Our main goal is to involve students in development of Open Source and showing t
 
 ### How many potential mentors have agreed to mentor this year?
 
-1-5
+6-10
 
 ### How will you keep mentors engaged with their students?
 
@@ -97,7 +94,9 @@ We are never satisfied if the module just works. We always discuss nuances of Ja
 
 During the practice, we will explain why clean, easy-to-read code and the purpose of our project matters. We will show how they can be used in development process at any company to ensure stability and quality of work. During development of some validation rules or any other task in our project, they will start to feel differences between messy and easy-to-read code. The more they practice the more it becomes a part of their philosophy and their way of thinking. All their achievements do not have expiration date and could be used at any work place for any language at any time. Students never waste their time on short-lived tasks with us. Students do tasks for their personal interests and for their future professional needs.
 
-Once they gain this knowledge of clean and coherent coding they will never tolerate messy coding of their colleagues. They will come back to Checkstyle (what they are already do) to extend it with new messy code detecting modules.
+Once they gain this knowledge of clean and coherent coding they will never tolerate messy coding of their colleagues. They will come back to Checkstyle to extend it with new messy code detecting modules.
+
+This year 3 of 7 mentors are former GSoC students
 
 ### Has your org been accepted as a mentoring org in Google Summer of Code before?
 
@@ -105,21 +104,26 @@ YES
 
 ### Which years did your org participate in GSoC?
 
-2014
+2014, 2017
 
 ### For each year your organization has participated, provide the counts of successful and total students. (e.g. 2016: 3/4)
 
-2014: 3/3
+2014 - 3/3
+2017 - 5/5
 
 ### If your org has applied for GSoC before but not been accepted, select the years:
 
 2016
 2015
 
-### Are you part of a foundation/umbrella organization?
+### If you are a new organization to GSoC, is there a Google employee or previously participating organization who will vouch for you?
 
-NO
+--
 
 ### What year was your project started?
 
 2001
+
+### Where does your code live ?
+
+https://github.com/checkstyle
