@@ -108,8 +108,8 @@ YES
 
 ### For each year your organization has participated, provide the counts of successful and total students. (e.g. 2016: 3/4)
 
-2014 - 3/3
-2017 - 5/5
+2014: 3/3
+2017: 5/5
 
 ### If your org has applied for GSoC before but not been accepted, select the years:
 
