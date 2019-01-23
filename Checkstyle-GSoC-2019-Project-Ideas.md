@@ -137,7 +137,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Baratali Izmailov
+**Mentors**: Roman Ivanov, Baratali Izmailov, Andrew Selkin
 
 **Description**:
 
@@ -184,7 +184,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplification of Checkstyle development process .
 
-**Mentors**: Roman Ivanov, Richard Veach
+**Mentors**: Roman Ivanov, Richard Veach, Andrew Selkin
 
 **Description**:
 
