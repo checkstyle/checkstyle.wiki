@@ -200,8 +200,6 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
 
-- put news to [[https://plus.google.com/+CheckstyleJava][+CheckstyleJava]] 
-
 
 * create issue to release eclipse-cs
 
