@@ -112,20 +112,20 @@ PREV_RELEASE=$(git describe --abbrev=0 --tags `git rev-list --tags --skip=1 --ma
 ```
 TKN=
 
-PREV_RELEASE=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//")
+#NEW_RELEASE=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//")
 curl -i -H "Authorization: token $TKN" \
-  -d "{ \"tag_name\": \"checkstyle-$PREV_RELEASE\", \
+  -d "{ \"tag_name\": \"checkstyle-$NEW_RELEASE\", \
         \"target_commitish\": \"master\", \
         \"name\": \"\", \
-        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$PREV_RELEASE\", \
+        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\", \
         \"draft\": false,   \"prerelease\": false }" \
   -X POST https://api.github.com/repos/checkstyle/checkstyle/releases
 
-RELEASE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/releases/tags/checkstyle-$PREV_RELEASE | jq ".id")
+RELEASE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/releases/tags/checkstyle-$NEW_RELEASE | jq ".id")
 curl -i -H "Authorization: token $TKN" \
   -H "Content-Type: application/zip" \
-  --data-binary @"target/checkout/target/checkstyle-$PREV_RELEASE-all.jar" \
-  -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$PREV_RELEASE-all.jar
+  --data-binary @"target/checkout/target/checkstyle-$NEW_RELEASE-all.jar" \
+  -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$NEW_RELEASE-all.jar
 ```
 Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
 
