@@ -184,8 +184,6 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - MANDATORY!!: Verify that build statuses are green to fix issues before announcements 
 [[https://github.com/sevntu-checkstyle/checkstyle-samples]] , 
 
-[[https://github.com/sevntu-checkstyle/sevntu.checkstyle]] , 
-
 [[https://github.com/checkstyle/contribution]],
 
 [[https://github.com/checkstyle/checkstyle]]
