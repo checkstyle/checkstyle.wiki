@@ -110,7 +110,9 @@ PREV_RELEASE=$(git describe --abbrev=0 --tags `git rev-list --tags --skip=1 --ma
 - Close previous milestone and create new milestone [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
 - update Release body
 ```
-TKN=
+FUTURE_RELEASE=$(xmlstarlet sel -N pom=http://maven.apache.org/POM/4.0.0 \
+           -t -m pom:project -v pom:version pom.xml | sed "s/-SNAPSHOT//")
+TKN=$(cat ~/.m2/token-checkstyle.txt)
 
 #NEW_RELEASE=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//")
 curl -i -H "Authorization: token $TKN" \
@@ -126,6 +128,27 @@ curl -i -H "Authorization: token $TKN" \
   -H "Content-Type: application/zip" \
   --data-binary @"target/checkout/target/checkstyle-$NEW_RELEASE-all.jar" \
   -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$NEW_RELEASE-all.jar
+
+# close previos milestone
+MILESTONE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/milestones/$NEW_RELEASE | jq ".id")
+curl -i -H "Authorization: token $TKN" \
+  -d "{ \"title\": \"$NEW_RELEASE\", \
+        \"state\": \"open\", \
+        \"description\": \"\", \
+        \"due_on\": \"\", \
+        }" \
+  -X PATCH https://api.github.com/repos/checkstyle/checkstyle/milestones/MILESTONE_ID
+
+
+# create new/future milestone 
+curl -i -H "Authorization: token $TKN" \
+  -d "{ \"title\": \"$FUTURE_RELEASE\", \
+        \"state\": \"open\", \
+        \"description\": \"\", \
+        \"due_on\": \"\", \
+        }" \
+  -X POST https://api.github.com/repos/checkstyle/checkstyle/milestones
+
 ```
 Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
 
