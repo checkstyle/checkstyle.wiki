@@ -128,15 +128,11 @@ curl -i -H "Authorization: token $TKN" \
   --data-binary @"target/checkout/target/checkstyle-$NEW_RELEASE-all.jar" \
   -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$NEW_RELEASE-all.jar
 
-# close previos milestone
-MILESTONE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/milestones/$NEW_RELEASE | jq ".id")
+# close previous milestone
+MILESTONE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/milestones/$NEW_RELEASE | jq ".number")
 curl -i -H "Authorization: token $TKN" \
-  -d "{ \"title\": \"$NEW_RELEASE\", \
-        \"state\": \"open\", \
-        \"description\": \"\", \
-        \"due_on\": \"\", \
-        }" \
-  -X PATCH https://api.github.com/repos/checkstyle/checkstyle/milestones/MILESTONE_ID
+  -d "{ \"state\": \"closed\" }" \
+  -X PATCH https://api.github.com/repos/checkstyle/checkstyle/milestones/$MILESTONE_ID
 
 
 # create new/future milestone 
