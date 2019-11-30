@@ -109,7 +109,7 @@ PREV_RELEASE=$(git describe --abbrev=0 --tags \
 ./.ci/copy-site-to-sourceforge.sh $PREV_RELEASE $NEW_RELEASE
 ```
 
-- Close previous milestone and create new milestone [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]] . Update Release body
+- Close previous milestone and create new milestone, Update Release body:
 ```
 FUTURE_RELEASE=$(xmlstarlet sel -N pom=http://maven.apache.org/POM/4.0.0 \
            -t -m pom:project -v pom:version pom.xml | sed "s/-SNAPSHOT//")
@@ -151,6 +151,7 @@ curl -i -H "Authorization: token $TKN" \
 
 ```
 Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
+Recheck milestones: [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
 
 *Attention*:
 if process is hanging on stage of version bump (scm plugin):
