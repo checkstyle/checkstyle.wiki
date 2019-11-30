@@ -142,7 +142,7 @@ curl -i -H "Authorization: token $TKN" \
   -d "{ \"title\": \"$FUTURE_RELEASE\", \
         \"state\": \"open\", \
         \"description\": \"\", \
-        \"due_on\": \"\", \
+        \"due_on\": \"\" \
         }" \
   -X POST https://api.github.com/repos/checkstyle/checkstyle/milestones
 
