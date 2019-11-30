@@ -226,4 +226,4 @@ Create new issue on [[https://github.com/checkstyle/eclipse-cs/issues/new][eclip
 
 * create issue to checkstyle-sonar-plugin
 
-Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new][checkstyle-sonar-plugin]] on with title "upgrade to checkstyle 8.X" and description "https://checkstyle.org/releasenotes.html#Release_8.X , upgrade version at https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L88"
+Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new][checkstyle-sonar-plugin]] on with title `upgrade to checkstyle 8.X` and description `https://checkstyle.org/releasenotes.html#Release_8.X , upgrade version at https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L88`
