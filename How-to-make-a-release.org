@@ -103,7 +103,9 @@ ATTENTION: before providing password for SSH , verify that previous version and 
 - copy site to sourceforge (mirror), if it fails do not stop release process:
 ```
 NEW_RELEASE=$(git describe --abbrev=0 | cut -d '-' -f 2)
-PREV_RELEASE=$(git describe --abbrev=0 --tags `git rev-list --tags --skip=1 --max-count=1` | cut -d '-' -f 2)
+PREV_RELEASE=$(git describe --abbrev=0 --tags \
+        `git rev-list --tags --skip=1 --max-count=1` \
+    | cut -d '-' -f 2)
 ./.ci/copy-site-to-sourceforge.sh $PREV_RELEASE $NEW_RELEASE
 ```
 
