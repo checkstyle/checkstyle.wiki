@@ -137,12 +137,15 @@ curl -i -H "Authorization: token $TKN" \
   -X PATCH https://api.github.com/repos/checkstyle/checkstyle/milestones/$MILESTONE_ID
 
 
-# create new/future milestone 
+# create new/future milestone
+LAST_SUNDAY_DAY=$(cal -d $(date -d "next month" +"%Y-%m") | awk '/^ *[0-9]/ { d=$1 } END { print d }')
+LAST_SUNDAY_DATETIME=$(date -d "next month" +"%Y-%m")"-$LAST_SUNDAY""T08:00:00Z"
+echo $LAST_SUNDAY_DATETIME
 curl -i -H "Authorization: token $TKN" \
   -d "{ \"title\": \"$FUTURE_RELEASE\", \
         \"state\": \"open\", \
         \"description\": \"\", \
-        \"due_on\": \"<<PUT LAST SUNDAY OF MONTH DATE>>T08:00:00Z\" \
+        \"due_on\": \"$LAST_SUNDAY_DATETIME\" \
         }" \
   -X POST https://api.github.com/repos/checkstyle/checkstyle/milestones
 
