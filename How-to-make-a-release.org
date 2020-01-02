@@ -73,8 +73,10 @@ Note how the id element in the server element in settings.xml is identical to th
 
     projects (for ALL!!! to avoid build failures after release) :
     ```
+    CURRENT_YEAR=$(date +"%Y")
+    PREVIOUS_YEAR=$(grep "Copyright" src/main/resources/com/puppycrawl/tools/checkstyle/grammar/java.g | cut -d " " -f 4 | cut -d '-' -f 2)
     find . -type f \( -name *.java -o -name *.header -o -name *.g \) -exec sed -i  \
-      "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
+      "s/\/\/ Copyright (C) 2001-$PREVIOUS_YEAR the original author or authors./\/\/ Copyright (C) 2001-$CURRENT_YEAR the original author or authors./g" \
       {} +
     ```
     verify as (output should be single line):
