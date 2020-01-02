@@ -61,11 +61,13 @@ Note how the id element in the server element in settings.xml is identical to th
 - Ensure that repository is cloned by ssh protocol.
 - Recheck that copyright is updated to recent year at:
 
-   *checkstyle*
+   *[[https://github.com/checkstyle/checkstyle][checkstyle]]*
 
-   *contributions*
+   *[[https://github.com/checkstyle/contribution][contribution]]*
 
-   *sevntu-checkstyle* 
+   *[[https://github.com/sevntu-checkstyle/sevntu.checkstyle][sevntu.checkstyle]]* 
+
+   *[[https://github.com/sevntu-checkstyle/methods-distance][methods-distance]]*
 
     project (for ALL!!! to avoid build failures after release) :
     ```
