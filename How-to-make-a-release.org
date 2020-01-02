@@ -69,7 +69,9 @@ Note how the id element in the server element in settings.xml is identical to th
 
    *[[https://github.com/sevntu-checkstyle/methods-distance][methods-distance]]*
 
-    project (for ALL!!! to avoid build failures after release) :
+   *[[https://github.com/checkstyle/sonar-checkstyle][sonar-checkstyle]]*
+
+    projects (for ALL!!! to avoid build failures after release) :
     ```
     find . -type f \( -name *.java -o -name *.header -o -name *.g \) -exec sed -i  \
       "s/\/\/ Copyright (C) 2001-2015 the original author or authors./\/\/ Copyright (C) 2001-2016 the original author or authors./g" \
