@@ -76,9 +76,10 @@ Note how the id element in the server element in settings.xml is identical to th
     CURRENT_YEAR=$(date +"%Y")
     JAVA_FILE=$(find ./src/main -type f -name *.java -print -quit)
     PREVIOUS_YEAR=$(grep "Copyright" $JAVA_FILE | cut -d " " -f 4 | cut -d '-' -f 2)
-    find ./src -type f \( -name *.java -o -name *.header -o -name *.g \) -exec sed -i  \
-      "s/\/\/ Copyright (C) 2001-$PREVIOUS_YEAR the original author or authors./\/\/ Copyright (C) 2001-$CURRENT_YEAR the original author or authors./g" \
-      {} +
+    OLD_PATTERN="// Copyright (C) 2001-$PREVIOUS_YEAR the original author or authors."
+    NEW_PATTERN="// Copyright (C) 2001-$CURRENT_YEAR the original author or authors."
+    find ./src -type f \( -name *.java -o -name *.header -o -name *.g \) \
+      -exec sed -i "s|$OLD_PATTERN|$NEW_PATTERN|g" {} +
     ```
     verify as (output should be single line):
     ```
