@@ -225,6 +225,7 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 * Announcements
 
+(TODO: review tool to automate publishing)
 - Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
 
 - Submit SourceForge [[https://sourceforge.net/p/checkstyle/news/][news]].
@@ -234,6 +235,7 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 
 * create issue to release eclipse-cs
 
+(TODO: automate by some script in ".ci" folder)
 Create new issue on [[https://github.com/checkstyle/eclipse-cs/issues/new][eclipse-cs]] on with title "upgrade to checkstyle 8.X" and description "https://checkstyle.org/releasenotes.html#Release_8.X"
 
 
