@@ -71,6 +71,8 @@ Note how the id element in the server element in settings.xml is identical to th
 
    *[[https://github.com/checkstyle/sonar-checkstyle][sonar-checkstyle]]*
 
+   *[[https://github.com/checkstyle/regression-tool][regression-tool]]*
+
     projects (for ALL!!! to avoid build failures after release) :
     ```
     CURRENT_YEAR=$(date +"%Y")
