@@ -199,6 +199,7 @@ VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-
 
 * Update for released version reference
 
+(TODO: automate this by some shell script in ".ci" folder to clone/change/push versions)
 update to new snapshot version:
 - [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
 
