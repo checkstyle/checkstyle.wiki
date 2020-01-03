@@ -197,10 +197,6 @@ one command to notify(in ubuntu) when version is accessible on maven central:
 VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//") && while [[ $(curl -s -o /dev/null -I -w "%{http_code}" http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/$VERSION/) != 200 ]]; do sleep 60; done; notify-send "checkstyle $VERSION is accessible"
 ```
 
-* Update for HTML reports
-
-- if [[https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml][Google's config]] is changed or some Check are updated that are referenced in [[http://checkstyle.sourceforge.net/google_style.html][Google Style Guide]] , [[http://checkstyle.sourceforge.net/reports/google-style/guava/][report]] against Guava project need to be regenerated.  Follow [[https://github.com/checkstyle/checkstyle/wiki/How-to-generate-Checkstyle-report-for-Google-Guava-project][instructions]] on how to generate Chekcstyle report for Guava. 
-
 * Update for released version reference
 
 update to new snapshot version:
