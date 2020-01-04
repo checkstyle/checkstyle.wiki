@@ -59,35 +59,7 @@ Note how the id element in the server element in settings.xml is identical to th
 - Verify that test release works fine on Travis: [[https://travis-ci.org/checkstyle/checkstyle/builds][https://travis-ci.org/checkstyle/checkstyle/builds]], search for "release dry run".
 - Ensure your work space is in sync with Git.
 - Ensure that repository is cloned by ssh protocol.
-- Recheck that copyright is updated to recent year at:
-
-   *[[https://github.com/checkstyle/checkstyle][checkstyle]]*
-
-   *[[https://github.com/checkstyle/contribution][contribution]]*
-
-   *[[https://github.com/sevntu-checkstyle/sevntu.checkstyle][sevntu.checkstyle]]* 
-
-   *[[https://github.com/sevntu-checkstyle/methods-distance][methods-distance]]*
-
-   *[[https://github.com/checkstyle/sonar-checkstyle][sonar-checkstyle]]*
-
-   *[[https://github.com/checkstyle/regression-tool][regression-tool]]*
-
-    projects (for ALL!!! to avoid build failures after release) :
-    ```
-    CURR_YEAR=$(date +"%Y")
-    JAVA_FILE=$(find ./src/main -type f -name *.java -print -quit)
-    PREV_YEAR=$(grep "Copyright" $JAVA_FILE | cut -d " " -f 4 | cut -d '-' -f 2)
-    OLD_PATTERN="// Copyright (C) 2001-$PREV_YEAR the original author or authors."
-    NEW_PATTERN="// Copyright (C) 2001-$CURR_YEAR the original author or authors."
-    find ./src -type f \( -name *.java -o -name *.header -o -name *.g \) \
-      -exec sed -i "s|$OLD_PATTERN|$NEW_PATTERN|g" {} +
-    ```
-    verify as (output should be single line):
-    ```
-    $ git diff | grep -Eh "^\+"  | grep -v "+++ b" | sort | uniq
-    +// Copyright (C) 2001-2016 the original author or authors.
-    ```
+- Recheck that copyright is updated to recent year at by execution of https://github.com/checkstyle/checkstyle/blob/master/.ci/bump-license-year-in-all-projects.sh
 
 - Next version. Review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
     ```
