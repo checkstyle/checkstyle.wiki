@@ -96,7 +96,7 @@ During the practice, we will explain why clean, easy-to-read code and the purpos
 
 Once they gain this knowledge of clean and coherent coding they will never tolerate messy coding of their colleagues. They will come back to Checkstyle to extend it with new messy code detecting modules.
 
-This year 3 of 7 mentors are former GSoC students
+This year 2 of 7 mentors are former GSoC students
 
 ### Has your org been accepted as a mentoring org in Google Summer of Code before?
 
@@ -113,6 +113,8 @@ YES
 
 ### If your org has applied for GSoC before but not been accepted, select the years:
 
+2019
+2018
 2016
 2015
 
