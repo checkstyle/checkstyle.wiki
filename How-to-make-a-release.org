@@ -215,13 +215,13 @@ Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new]
 ```
 curl -i -H "Authorization: token $TKN" \
   -d "{ \"title\": \"upgrade to checkstyle $NEW_RELEASE\", \
-        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\", \
+        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\" \
         }" \
   -X POST https://api.github.com/repos/checkstyle/eclipse-cs/issues
 
 curl -i -H "Authorization: token $TKN" \
   -d "{ \"title\": \"upgrade to checkstyle $NEW_RELEASE\", \
-        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\", \
+        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\" \
         }" \
   -X POST https://api.github.com/repos/checkstyle/sonar-checkstyle/issues
 ```
