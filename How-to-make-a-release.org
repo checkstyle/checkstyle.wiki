@@ -91,49 +91,6 @@ PREV_RELEASE=$(git describe --abbrev=0 --tags \
 ./.ci/copy-site-to-sourceforge.sh $PREV_RELEASE $NEW_RELEASE
 ```
 
-- Close previous milestone and create new milestone, Update Release body:
-```
-FUTURE_RELEASE=$(xmlstarlet sel -N pom=http://maven.apache.org/POM/4.0.0 \
-           -t -m pom:project -v pom:version pom.xml | sed "s/-SNAPSHOT//")
-TKN=$(cat ~/.m2/token-checkstyle.txt)
-
-#NEW_RELEASE=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//")
-curl -i -H "Authorization: token $TKN" \
-  -d "{ \"tag_name\": \"checkstyle-$NEW_RELEASE\", \
-        \"target_commitish\": \"master\", \
-        \"name\": \"\", \
-        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\", \
-        \"draft\": false,   \"prerelease\": false }" \
-  -X POST https://api.github.com/repos/checkstyle/checkstyle/releases
-
-RELEASE_ID=$(curl -s -X GET https://api.github.com/repos/checkstyle/checkstyle/releases/tags/checkstyle-$NEW_RELEASE | jq ".id")
-curl -i -H "Authorization: token $TKN" \
-  -H "Content-Type: application/zip" \
-  --data-binary @"target/checkout/target/checkstyle-$NEW_RELEASE-all.jar" \
-  -X POST https://uploads.github.com/repos/checkstyle/checkstyle/releases/$RELEASE_ID/assets?name=checkstyle-$NEW_RELEASE-all.jar
-
-# close previous milestone
-MILESTONE_ID=$(curl -s \
-                -X GET https://api.github.com/repos/checkstyle/checkstyle/milestones?state=open \
-                | jq ".[0] | .number")
-curl -i -H "Authorization: token $TKN" \
-  -d "{ \"state\": \"closed\" }" \
-  -X PATCH https://api.github.com/repos/checkstyle/checkstyle/milestones/$MILESTONE_ID
-
-
-# create new/future milestone
-LAST_SUNDAY_DAY=$(cal -d $(date -d "next month" +"%Y-%m") | awk '/^ *[0-9]/ { d=$1 } END { print d }')
-LAST_SUNDAY_DATETIME=$(date -d "next month" +"%Y-%m")"-$LAST_SUNDAY_DAY""T08:00:00Z"
-echo $LAST_SUNDAY_DATETIME
-curl -i -H "Authorization: token $TKN" \
-  -d "{ \"title\": \"$FUTURE_RELEASE\", \
-        \"state\": \"open\", \
-        \"description\": \"\", \
-        \"due_on\": \"$LAST_SUNDAY_DATETIME\" \
-        }" \
-  -X POST https://api.github.com/repos/checkstyle/checkstyle/milestones
-
-```
 Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
 Recheck milestones: [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
 
@@ -203,25 +160,3 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - Submit SourceForge [[https://sourceforge.net/p/checkstyle/news/][news]].
 
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
-
-
-* create issue to release eclipse-cs and checkstyle-sonar-plugin
-
-(TODO: automate by some script in ".ci" folder)
-Create new issue on [[https://github.com/checkstyle/eclipse-cs/issues/new][eclipse-cs]] on with title "upgrade to checkstyle 8.X" and description "https://checkstyle.org/releasenotes.html#Release_8.X"
-
-Create new issue on [[https://github.com/checkstyle/sonar-checkstyle/issues/new][checkstyle-sonar-plugin]] on with title "upgrade to checkstyle 8.X" and description "https://checkstyle.org/releasenotes.html#Release_8.X , upgrade version at https://github.com/checkstyle/sonar-checkstyle/edit/master/pom.xml#L88"
-
-```
-curl -i -H "Authorization: token $TKN" \
-  -d "{ \"title\": \"upgrade to checkstyle $NEW_RELEASE\", \
-        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\" \
-        }" \
-  -X POST https://api.github.com/repos/checkstyle/eclipse-cs/issues
-
-curl -i -H "Authorization: token $TKN" \
-  -d "{ \"title\": \"upgrade to checkstyle $NEW_RELEASE\", \
-        \"body\": \"https://checkstyle.org/releasenotes.html#Release_$NEW_RELEASE\" \
-        }" \
-  -X POST https://api.github.com/repos/checkstyle/sonar-checkstyle/issues
-```
