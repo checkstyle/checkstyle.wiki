@@ -1,6 +1,7 @@
 * [Patch Suppression](#project-name-patch-suppression)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Generation and publishing regression diff report based on configs in Pull Request description](#project-name-generation-and-publishing-regression-diff-report-based-on-configs-in-pull-request-description)
+* [ANTLR grammar for Java 14 features](#project-name-antlr-grammar-for-java-14-features)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
@@ -88,6 +89,28 @@ When proof of concept (implementation on Wercker CI) start working we should gen
 
 More details: https://github.com/checkstyle/checkstyle/issues/7498 
 
+***
+
+### Project Name: ANTLR grammar for Java 14 features
+
+**Skills required**: intermediate Java 
+
+**Project type**: update for existing implementation.
+
+**Project goal**: update Java ANTLR grammar in Checkstyle to support Java 14 syntax changes
+
+**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
+
+**Description**:
+Checkstyle is a project that helps software developers to conform with the predefined style in Java code formatting and some best practices. Validation process in Checkstyle relies on correct parsing of Java source file which helps to build an accurate [parse tree](http://en.wikipedia.org/wiki/Parse_tree).
+
+[Java14](https://openjdk.java.net/projects/jdk/14/) introduces a few features that cause the Java language syntax changes: [Pattern Matching for instanceof](https://openjdk.java.net/jeps/305), [Text Blocks](https://openjdk.java.net/jeps/355), [Switch Expressions](https://openjdk.java.net/jeps/361), [Records](https://openjdk.java.net/jeps/359).
+
+The goal of this project is to add support of Java 14 syntax changes to Checkstyle and allow developers to keep on using checkstyle when switching to modern Java, as right now Checkstyle does not work on java files that use features introduced in Java12 and Java14.
+
+Updated grammar will be available for all other projects that are interested in parsing of Java files, as ANTLR grammar is common for all implementations and is not specific to Checkstyle.
+
+If students finish this task before the deadline, the rest of the time will be spent on fixing known problems in our parser on rare used syntax  https://github.com/checkstyle/checkstyle/labels/antlr 
 
 ***
 
