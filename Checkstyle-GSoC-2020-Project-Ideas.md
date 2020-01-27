@@ -11,6 +11,32 @@
 
 ***
 
+### Project Name: Patch Suppression
+
+**Skills required**: basic Java 
+
+**Project type**: new feature implementation.
+
+**Project goal**: implement new filter/suppression module 
+
+**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
+
+**Description**:
+It is known that project can NOT start checkstyle easily, for example [Guava is not following google style](https://github.com/google/guava/issues/1891), and it is easy to say how code should look like but hard to assign somebody to fix ALL problems from previous contributors. It is very boring activity that all try to avoid. [Good practice from openjdk](http://cr.openjdk.java.net/~alundblad/styleguide/index-v6.html#toc-when-to-reformat-code) actually discourage code changes without good reason.
+
+Checkstyle already have wide list of filters/suppressions that could suppress certain violation if user classify violation as “won’t fix”. It is still a big effort to review all violations and setup suppression of them, or organize team on special code cleanup process.
+
+Checkstyle need new approach for filtering violations - based on diff details of last commit. Users need to fix all violations only in new created code or in code they changed (it should be configurable to skip changed lines to keep violations only on new code).
+
+So users can ignore all violations from legacy code and start doing clean code writing right in the middle of active development. Checkstyle will continue to validate whole code base, but with such filter/suppressor only changed lines of code or new files will have to follow all rules. As additional benefit users can grow their set of Checks and do not bother at all about fixing all existing violations. All violations will be eventually fixed.
+
+Patch text content do not have information about what columns in line are actually changed. It is required to find the exact set of columns to make suppression more precise. Some Checks report violation on the line only now, we need to update them to report violation on line and column.
+
+As prove of success we need to onboard some open source project to use checkstyle. We should try to collaborate one more time with Guava project or we can ask our friends in Spring or Hbase project.
+
+More details: https://github.com/checkstyle/checkstyle/issues/6689
+
+***
 
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
 
@@ -21,7 +47,7 @@
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Richard Veach, Ilja Dubinin, Pavel Bludov
+**Mentors**: Roman Ivanov, Richard Veach, Andrei Paikin, Pavel Bludov
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -81,7 +107,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Ilja Dubinin, Pavel Bludov
+**Mentors**: Roman Ivanov, Andrei Paikin, Pavel Bludov
 
 **Description**:
 
@@ -137,7 +163,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Andrew Selkin
+**Mentors**: Roman Ivanov, Andrei Paikin, Andrew Selkin
 
 **Description**:
 
@@ -160,7 +186,7 @@ The result of this project will be a configuration file with the maximum possibl
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko, Baratali Izmailov
+**Mentors**: Roman Ivanov, Ruslan Diachenko, Andrei Paikin
 
 **Description**:
 
