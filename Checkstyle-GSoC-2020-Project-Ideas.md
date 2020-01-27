@@ -1,5 +1,6 @@
 * [Patch Suppression](#project-name-patch-suppression)
 * [Auto-fix Module](#project-name-auto-fix-module)
+* [Generation and publishing regression diff report based on configs in Pull Request description](#project-name-generation-and-publishing-regression-diff-report-based-on-configs-in-pull-request-description)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
