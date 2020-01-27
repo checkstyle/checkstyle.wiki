@@ -6,7 +6,7 @@
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
-* [Sun and Open JDK Code convention coverage](#project-name-sun-and-open-jdk-code-convention-coverage)
+* [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Generation of web site content for all Checkstyle Modules from Javadoc](#project-name-generation-of-web-site-content-for-all-checkstyle-modules-from-javadoc)
 
@@ -206,7 +206,7 @@ Results of the project:
 ***
 
 
-### Project Name: Sun and Open JDK Code convention coverage
+### Project Name: Open JDK Code convention coverage
 
 **Skills required**: basic Java.
 
@@ -218,9 +218,9 @@ Results of the project:
 
 **Description**:
 
-[Sun Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) was one of the first guidelines on how to write Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to the final version and most likely will be successor of Sun Code Convention. But there is a number of projects in Apache that still follow Sun rules, so both configurations are in need by community.
+[OpenJdk Code Convention](https://openjdk.java.net/guide/codeConventions.html) was one of the first guidelines on how to write Java code. Sun Code Convention is marked as outdated (because of date of last update made in it) but best practices described there do not have an expiration date. [OpenJDK Java Style Guidelines] (http://cr.openjdk.java.net/~alundblad/styleguide/) is close to the final version and most likely will be successor of Sun Code Convention. But there is a number of projects in Apache that still follow Sun rules, so both configurations are in need by community.
 
-Sun Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
+OpenJdk Code Convention is already partly covered by Checkstyle. A lot of validation Rules were added and changed in Checkstyle from the time when Sun's configuration was created ([2004 year](https://github.com/checkstyle/checkstyle/commits/18f6ebbcad23e88e3ae30fc79be464b8b7772a0d/sun_checks.xml)). 
 
 During the project it is required to review both documents in detail and prove publicly that Checkstyle covers all guideline rules. Missed functionality needs to be created, blocking bugs need to be fixed. Page [Sun's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/sun_style.html) needs to be updated. New page "OpenJDK's Java Style Checkstyle Coverage" need to be created. Both pages need to be formatted in the same way as it is done for [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/reports/google-style/guava/).
 
