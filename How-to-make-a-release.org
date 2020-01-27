@@ -10,6 +10,7 @@
 [[http://central.sonatype.org/pages/ossrh-guide.html][Follow Sonatype setup]], this includes :
 - Setup JIRA account, [[https://issues.sonatype.org/secure/Signup!default.jspa][link]], and request write access to repository ([[https://issues.sonatype.org/browse/OSSRH-11819][example]]).
 - Create a GPG key set and upload ([[https://github.com/sevntu-checkstyle/dsm-maven-plugin/wiki/How-to-config-GPG-and-sign-artifact-with-it][example]])
+- put [[https://github.com/settings/tokens][Github token]] to ~/.m2/token-checkstyle.txt
 - Setup ~/.m2/settings.xml to include the servers ([[http://central.sonatype.org/pages/apache-maven.html][instructions]]). Follow Maven guide on
   how to encrypt passwords
 ```
