@@ -93,7 +93,9 @@ PREV_RELEASE=$(git describe --abbrev=0 --tags \
 ```
 
 Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
+
 Recheck milestones: [[https://github.com/checkstyle/checkstyle/milestones][https://github.com/checkstyle/checkstyle/milestones]]
+
 
 *Attention*:
 if process is hanging on stage of version bump (scm plugin):
