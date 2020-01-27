@@ -46,7 +46,7 @@ More details: https://github.com/checkstyle/checkstyle/issues/6689
 
 **Project type**: new feature implementation.
 
-**Project goal**: implement new module test it on real projects
+**Project goal**: implement new module, test it on real projects
 
 **Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
 
