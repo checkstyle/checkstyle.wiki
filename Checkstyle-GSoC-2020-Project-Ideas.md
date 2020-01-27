@@ -62,6 +62,34 @@ More details at https://github.com/checkstyle/checkstyle/issues/7427
 
 ***
 
+### Project Name: Generation and publishing regression diff report based on configs in Pull Request description
+
+**Skills required**: intermediate Java 
+
+**Project type**: new feature implementation.
+
+**Project goal**: implement tool for Checkstyle CI pipeline
+
+**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
+
+**Description**:
+Right now checkstyle project has rule that any functional contributions should be supported by special differenef of behavior report, [example](https://romani.github.io/h3-small/diff/guava/index.html) . Creation of such report is almost completely [automated](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester), but contributor still need to figure out how to configure it and how to run it and publish it into web, and keep regenerating it after each change in code during Pull Request review. This is error prone approach especially when contributions are done in limited free time. We need to do the last leap forward and automate all such steps. To let contributor be focused on code and design and all chore activity be done automatically.
+
+Pull Request can have in description following markers for Dif report generator:
+
+Diff Regression projects: {{URI to file like [projects-to-test-on.properties](https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/projects-to-test-on.properties)}}
+
+Diff Regression config: {{URI to file like [my_checks.xml](https://raw.githubusercontent.com/checkstyle/contribution/master/checkstyle-tester/my_check.xml)}}
+
+As Proof of concept we should move all step executions to Wercker CI. Wercker should take Pull Request description, parse it and get from it “Diff Regression config” and use https://github.com/checkstyle/contribution/blob/master/checkstyle-tester/projects-for-wercker.properties . Wercker build items will be predefined uncommenting of some project in property file and execution with “Diff Regression config”. Ones report is generated we should be able to deploy it to report storage (S3 for example). Ones deployment is done, Wercker script should make a comment in Pull Request about where to read for reports. 
+
+When proof of concept (implementation on Wercker CI) start working we should generalize idea to standalone web service to be hosted in “clouds”.
+
+More details: https://github.com/checkstyle/checkstyle/issues/7498 
+
+
+***
+
 ### Project Name: Upgrade Java Grammar from ANTLR2 to ANTLR4
 
 
