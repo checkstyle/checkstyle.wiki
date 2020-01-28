@@ -8,8 +8,7 @@
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
-* [Generation of web site content for all Checkstyle Modules from Javadoc](#project-name-generation-of-web-site-content-for-all-checkstyle-modules-from-javadoc)
-
+* [Metadata files for all modules](#project-name-metadata-files-for-all-modules)
 
 
 ***
@@ -278,25 +277,26 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 ***
 
 
-### Project Name: Generation of web site content for all Checkstyle Modules from Javadoc
+### Project Name: Metadata files for all modules
 
-**Skills required**: basic Java.
+**Skills required**: intermediate Java 
 
-**Project type**: new feature implementation.
+**Project type**:  creation of new functionality.
 
-**Project goal**: simplification of Checkstyle development process .
+**Project goal**: simplify checkstyle plugin maintenance 
 
-**Mentors**: Roman Ivanov, Richard Veach, Andrew Selkin
+**Mentors**: Roman Ivanov, Richard Veach, Daniel Mühlbachler
 
 **Description**:
+Usage of checkstyle is done through plugins in IDEs, Quality systems or build tools. IDE and Quality systems plugins usually have some UI to construct and modify validation configuration in user friendly way. Right now such plugins need to maintain their own metadata details([example1](https://github.com/checkstyle/eclipse-cs/blob/master/net.sf.eclipsecs.checkstyle/metadata/com/puppycrawl/tools/checkstyle/checkstyle-metadata.xml), [example2](https://github.com/checkstyle/sonar-checkstyle/blob/master/src/main/resources/org/sonar/plugins/checkstyle/rules.xml)) of each Module of checkstyle. This is very error prone approach and delays release of plugins with new core/validation functionality.
 
-There are two places in Checkstyle code base where developer put documentation in: Javadoc and Xdoc-maven files. One of the example is for ConstantNameCheck - [Javadoc in source](https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.java#L27), [Xdoc source](https://github.com/checkstyle/checkstyle/blob/master/src/xdocs/config_naming.xml#L426). Site generation results in [generated html javadoc](http://checkstyle.sourceforge.net/apidocs/com/puppycrawl/tools/checkstyle/checks/naming/ConstantNameCheck.html), [generated html page](http://checkstyle.sourceforge.net/config_naming.html#ConstantName).
-Synchronisation of these two files is responsibility of either the author of the module or the author of change.
+Update of checkstyle core library in plugin should be deal of version bump somewhere in properties without any other files updates.
 
-Right now that process is manual, time consuming and error prone. This leads to mistakes in documentation so users are seriously affected by missed details of Checkstyle's Checks implementation. This problem becomes even more acute when during patch acceptance(code-review) and testing process, functionality is changed a few times but documentation in Xdoc files left unchanged.
+Projects that do have such metadata are [Eclipse](https://github.com/checkstyle/eclipse-cs) and [SonarQube](https://github.com/checkstyle/sonar-checkstyle) plugins, there might be more plugins outside of checkstyle organization or more plugins would consider to implement config builder in target system.
 
-It is required to create:
-- tool that does generation of xdoc files from javadoc comments of modules.
-- tool needs to become part of Chekstyle build system to generate site content during "site" phase of build.
+Module metadata (description of module, all properties, description of them, default values, possible values, ….) required by plugins (eclipse-cs, sonar) already exists in javadoc and xml files for website.
 
-**Prove of necessity**: [discussion #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/xdoc/sevntu-checkstyle/2Ga4TRCZE8k/JM4Q29mTVAsJ), in all commits author need to update javadoc and then do the same update in xdoc manually. [discussion #2 with real mock of how it should be done](https://groups.google.com/d/msg/checkstyle-devel/lsNF6Dj90lo/_pNxcCmUEAAJ)
+It is required to generate metadata files from javadoc of specific set of classes and place them as resources in result JAR. Additionally provide util functionality to read such files content. During this project, both plugins (eclipse-cs, sonar) should be updated to read metadata from checkstyle jar and do not have any data that core library already have. As final step It would be good to generate site files that contains documentation of modules (just another form of metadata) from such metafiles.
+
+More details: https://groups.google.com/forum/#!msg/checkstyle-devel/UeboJR0evSU/8nuQ3o-2kM8J
+https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2017-Project-Ideas#project-name-generation-of-web-site-content-for-all-checkstyle-modules-from-javadoc
