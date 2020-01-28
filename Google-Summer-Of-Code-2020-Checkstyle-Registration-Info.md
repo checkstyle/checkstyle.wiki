@@ -114,7 +114,6 @@ YES
 ### If your org has applied for GSoC before but not been accepted, select the years:
 
 2019
-2018
 2016
 2015
 
