@@ -298,5 +298,7 @@ Module metadata (description of module, all properties, description of them, def
 
 It is required to generate metadata files from javadoc of specific set of classes and place them as resources in result JAR. Additionally provide util functionality to read such files content. During this project, both plugins (eclipse-cs, sonar) should be updated to read metadata from checkstyle jar and do not have any data that core library already have. As final step It would be good to generate site files that contains documentation of modules (just another form of metadata) from such metafiles.
 
-More details: https://groups.google.com/forum/#!msg/checkstyle-devel/UeboJR0evSU/8nuQ3o-2kM8J
+More details:
+https://groups.google.com/forum/#!msg/checkstyle-devel/UeboJR0evSU/8nuQ3o-2kM8J
+
 https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2017-Project-Ideas#project-name-generation-of-web-site-content-for-all-checkstyle-modules-from-javadoc
