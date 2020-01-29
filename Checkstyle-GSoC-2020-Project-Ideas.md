@@ -285,7 +285,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplify checkstyle plugin maintenance 
 
-**Mentors**: Roman Ivanov, Richard Veach, Daniel Mühlbachler
+**Mentors**: Roman Ivanov, Calixte Bonsart, Daniel Mühlbachler
 
 **Description**:
 Usage of checkstyle is done through plugins in IDEs, Quality systems or build tools. IDE and Quality systems plugins usually have some UI to construct and modify validation configuration in user friendly way. Right now such plugins need to maintain their own metadata details([example1](https://github.com/checkstyle/eclipse-cs/blob/master/net.sf.eclipsecs.checkstyle/metadata/com/puppycrawl/tools/checkstyle/checkstyle-metadata.xml), [example2](https://github.com/checkstyle/sonar-checkstyle/blob/master/src/main/resources/org/sonar/plugins/checkstyle/rules.xml)) of each Module of checkstyle. This is very error prone approach and delays release of plugins with new core/validation functionality.
