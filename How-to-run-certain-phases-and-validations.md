@@ -29,4 +29,8 @@ mvn clean compile findbugs:check
 Report will printed in terminal output
 
 
+** To run checkstyle: **
+```
+mvn compile antrun:run@ant-phase-verify
+```
 
