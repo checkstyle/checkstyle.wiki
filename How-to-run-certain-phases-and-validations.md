@@ -10,7 +10,7 @@ mvn clean package -Passembly
 
 ### To make the site only:
 ```
-mvn clean site [-Dlinkcheck.skip=true]
+mvn clean site -Dlinkcheck.skip=true
 ``` 
 It will located is in the directory "target/site/index.html"
 
