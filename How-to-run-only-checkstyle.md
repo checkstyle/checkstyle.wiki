@@ -1,0 +1,1 @@
+`mvn compile antrun:run@ant-phase-verify`
