@@ -34,3 +34,9 @@ Report will printed in terminal output
 mvn compile antrun:run@ant-phase-verify
 ```
 
+### To generate UT coverage report
+Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!! always do it!):
+```
+mvn -e clean test jacoco:restore-instrumented-classes jacoco:report@default-report
+firefox target/site/jacoco/index.html 
+```
