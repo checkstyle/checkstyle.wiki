@@ -1,35 +1,35 @@
-**To quickly validate your changes for Uts and Checkstyle style compliance:**
+### To validate:
 ```
 mvn clean verify
 ```
 
-**To quickly generate all binaries (and ".......-all.jar"  too):**
+### To generate all binaries (and ".......-all.jar"  too):
 ```
 mvn clean package -Passembly
 ```
 
-**To make the site only:**
+### To make the site only:
 ```
 mvn clean site [-Dlinkcheck.skip=true]
 ``` 
 It will located is in the directory "target/site/index.html"
 
 
-**To generate pmd report:**
+### To generate pmd report:
 ```
 mvn pmd:check
 ``` 
 Report will printed in terminal output
 
 
-**To generate findbugs report:**
+### To generate findbugs report:
 ```
 mvn clean compile findbugs:check
 ``` 
 Report will printed in terminal output
 
 
-** To run checkstyle: **
+### To run checkstyle:
 ```
 mvn compile antrun:run@ant-phase-verify
 ```
