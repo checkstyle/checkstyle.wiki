@@ -53,13 +53,11 @@ More details: https://github.com/checkstyle/checkstyle/issues/6689
 **Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
 
 **Description**:
-Checkstyle is known as tool that raises numerous minor issues and there are so much of them and they are so minor that it is hard to find time to fix them. Most of them are so easy to fix but navigation to certain part of the code and making a fix takes time, engineers can spend this time doing something more valuable.
+Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
 
-Big part of checkstyle violations are targeting formatting of code. Not all IDEs are so sophisticated to control all parts of code. But IDEs can fix code themself as part of auto-formatting, the same should do checkstyle. Each Check that is targeting formatting part of code should have Fix functionality to convert code with violation to compliant/correct code.
+The major part of checkstyle violations are specifically targeting the formatting of the code. It is often that IDE formatting settings are not in sync with the checkstyle configuration. The IDE can fix the code itself as part of it’s auto-formatting. The same should be done by Checkstyle. Each Check that is targeting the formatting part of the code should have “Fix” functionality built-in. This functionality will convert the code with the violation to compliant code without any user interaction. Such functionality is in huge demand by users.
 
-Such functionality is in huge demand by users, some IDE plugins already support such feature for some Checks, there are tools that do auto-format of code, … .
-
-In scope of this project it is required to review all existing functionality of auto-fix of code in plugins and tools, make implementation of auto-fix for formatting Checks as part of special big Module that takes xml report and fix all violations that supports auto-fix. If result functionality proved to be easy to maintain, and will be reused by checkstyle plugins propose API changes to let core library keep all that logic and all plugins simply reuse it. Implementation of auto-fix significantly simplify introduction of checkstyle to project as it will do most complicated and tedious work.
+In scope of this project, it is required to review all existing functionality of auto-fix of code in plugins and tools to learn challenges they have and see the whole list of requirements to resolve such a task. Make implementation of auto-fix for formatting Checks as part of a special Module that takes all reported violations and fix them that will support auto-fix. If the resulting functionality proves to be easy to maintain, and might be reused by checkstyle plugins, then propose API changes can be brought to the core library and allow any plugins to reuse it. 
 
 More details at https://github.com/checkstyle/checkstyle/issues/7427
 
