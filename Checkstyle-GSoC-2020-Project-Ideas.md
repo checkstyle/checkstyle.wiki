@@ -102,15 +102,15 @@ More details: https://github.com/checkstyle/checkstyle/issues/7498
 **Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
 
 **Description**:
-Checkstyle is a project that helps software developers to conform with the predefined style in Java code formatting and some best practices. Validation process in Checkstyle relies on correct parsing of Java source file which helps to build an accurate [parse tree](http://en.wikipedia.org/wiki/Parse_tree).
+Checkstyle is a project that helps software developers to conform with predefined styles in Java code formatting and some best practices. Validation process in Checkstyle relies on correct parsing of Java source file which helps to build an accurate [parse tree](http://en.wikipedia.org/wiki/Parse_tree) used by each Check. As right now, Checkstyle does not work on java files that use features introduced from Java 12 till Java 14.
 
-[Java14](https://openjdk.java.net/projects/jdk/14/) introduces a few features that cause the Java language syntax changes: [Pattern Matching for instanceof](https://openjdk.java.net/jeps/305), [Text Blocks](https://openjdk.java.net/jeps/355), [Switch Expressions](https://openjdk.java.net/jeps/361), [Records](https://openjdk.java.net/jeps/359).
+[Java14](https://openjdk.java.net/projects/jdk/14/) introduces a few new features that cause changes to the Java language syntax: [Pattern Matching for instanceof](https://openjdk.java.net/jeps/305), [Text Blocks](https://openjdk.java.net/jeps/355), [Switch Expressions](https://openjdk.java.net/jeps/361), [Records](https://openjdk.java.net/jeps/359).
 
-The goal of this project is to add support of Java 14 syntax changes to Checkstyle and allow developers to keep on using checkstyle when switching to modern Java, as right now Checkstyle does not work on java files that use features introduced in Java12 and Java14.
+The goal of this project is to add support of Java 14 syntax changes to Checkstyle and allow developers to keep on using checkstyle when switching to modern Java versions.
 
 Updated grammar will be available for all other projects that are interested in parsing of Java files, as ANTLR grammar is common for all implementations and is not specific to Checkstyle.
 
-If students finish this task before the deadline, the rest of the time will be spent on fixing known problems in our parser on rare used syntax  https://github.com/checkstyle/checkstyle/labels/antlr 
+If students finish this task before the deadline, the rest of the time will be spent on fixing known problems in our parser on rarely used syntax  https://github.com/checkstyle/checkstyle/labels/antlr . 
 
 ***
 
