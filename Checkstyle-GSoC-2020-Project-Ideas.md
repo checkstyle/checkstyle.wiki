@@ -153,7 +153,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: to make quality practices automated and publicly available.
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko, Timur Tibeyev
+**Mentors**: Roman Ivanov, Ruslan Diachenko (*), Timur Tibeyev
 
 **Description**:
 
@@ -262,7 +262,7 @@ The result of this project will be a configuration file with the maximum possibl
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko, Andrei Paikin
+**Mentors**: Roman Ivanov, Ruslan Diachenko (*), Andrei Paikin
 
 **Description**:
 
