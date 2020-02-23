@@ -1,2 +1,2 @@
-[Checkstyle GSoC 2020 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2020-Project-Ideas)
-[Support by Mail Lists](https://github.com/checkstyle/checkstyle/wiki/Support-by-Mail-Lists)
+* [Checkstyle GSoC 2020 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2020-Project-Ideas)
+* [Support by Mail Lists](https://github.com/checkstyle/checkstyle/wiki/Support-by-Mail-Lists)
