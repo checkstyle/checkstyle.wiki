@@ -2,3 +2,4 @@
 * [Support by Mail Lists](https://github.com/checkstyle/checkstyle/wiki/Support-by-Mail-Lists)
 * [How to out DEBUG logs of checkstyle](https://github.com/checkstyle/checkstyle/wiki/How-to-out-DEBUG-logs-of-checkstyle)
 * [Java static code analysis tools](https://github.com/checkstyle/checkstyle/wiki/Java-static-code-analysis-tools)
+* [How to use Checkstyle snapshot artifacts](https://github.com/checkstyle/checkstyle/wiki/How-to-use-Checkstyle-snapshot-artifacts)
