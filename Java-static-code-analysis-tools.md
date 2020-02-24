@@ -29,6 +29,10 @@ http://dev.project.net/trac/pnet-community/browser/trunk/tools/doccheck?rev=6613
 
 http://fbinfer.com - produces a list of potential bugs.
 
+https://www.archunit.org/ - check imports, bunch of Checks can be written as Junit test.
+
+http://spoon.gforge.inria.fr/first_analysis_processor.html - one more tool for code analysis base on AST.
+
 =========================
 
 JEP 190: Pluggable Static Analyzers: http://openjdk.java.net/jeps/190
