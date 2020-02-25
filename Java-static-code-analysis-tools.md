@@ -1,4 +1,4 @@
-FindBug: http://findbugs.sourceforge.net/
+SpotBugs: https://spotbugs.github.io/ (old FindBug: http://findbugs.sourceforge.net/)
 
 PMD: http://pmd.sourceforge.net/
 
