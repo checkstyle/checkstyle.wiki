@@ -1,4 +1,4 @@
-### How to validate:
+### How to run all validations:
 ```
 mvn clean verify
 ```
@@ -29,7 +29,7 @@ mvn clean compile findbugs:check
 Report will printed in terminal output
 
 
-### How to run checkstyle:
+### How to generate checkstyle report:
 ```
 mvn compile antrun:run@ant-phase-verify
 ```
