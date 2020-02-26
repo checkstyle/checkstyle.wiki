@@ -1,18 +1,18 @@
-### To validate:
+### How To validate:
 ```
 mvn clean verify
 ```
 
-### To generate all binaries (and ".......-all.jar"  too):
+### How To generate all binaries (and ".......-all.jar"  too):
 ```
 mvn clean package -Passembly
 ```
 
-### To make the site only:
+### How to generate website only:
 ```
-mvn clean site -Dlinkcheck.skip=true
+mvn clean site -Pno-validations
+firefox target/site/index.html
 ``` 
-It will located is in the directory "target/site/index.html"
 
 
 ### To generate pmd report:
