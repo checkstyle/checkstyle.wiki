@@ -11,9 +11,8 @@ mvn clean package -Passembly
 ### How to generate website only:
 ```
 mvn clean site -Pno-validations
-firefox target/site/index.html
 ``` 
-
+Report location will be `target/site/index.html`
 
 ### How to generate pmd report:
 ```
@@ -38,5 +37,5 @@ mvn compile antrun:run@ant-phase-verify
 Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!! always do it!):
 ```
 mvn -e clean test jacoco:restore-instrumented-classes jacoco:report@default-report
-firefox target/site/jacoco/index.html 
 ```
+Report location will be `target/site/jacoco/index.html`
