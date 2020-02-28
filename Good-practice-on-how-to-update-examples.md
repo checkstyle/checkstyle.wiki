@@ -16,4 +16,4 @@ Please share in PullRequest (PR) screenshot (drag and drop image to PR descripti
 
 Please share prove that your samples works in our latest release as you describe in documentation. Please use our CLI tool and share output on all new samples in format of https://github.com/checkstyle/checkstyle/blob/master/.github/ISSUE_TEMPLATE.md (only terminal output)
 
-Good example of how PullRequest (PR) should looks like - #7634 .
+Good example of how PullRequest (PR) should looks like - https://github.com/checkstyle/checkstyle/pull/7634 .
