@@ -9,6 +9,7 @@
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Metadata files for all modules](#project-name-metadata-files-for-all-modules)
+* [Automate verification of documentation for all modules](#project-name-automate-verification-of-documentation-for-all-modules)
 
 
 ***
@@ -298,3 +299,26 @@ It is required to generate metadata files from javadoc of specific set of classe
 More details: https://groups.google.com/forum/#!msg/checkstyle-devel/UeboJR0evSU/8nuQ3o-2kM8J
 
 https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2017-Project-Ideas#project-name-generation-of-web-site-content-for-all-checkstyle-modules-from-javadoc 
+
+
+***
+
+
+### Project Name: Automate verification of documentation for all modules
+
+**Skills required**: intermediate Java 
+
+**Project type**:  creation of new functionality.
+
+**Project goal**: organize documentation and automate its maintenance 
+
+**Mentors**: Roman Ivanov
+
+**Description**:
+Checkstyle is an active project. Our user base is always requesting existing functionality to be expanded and adding brand new features. As these features are added to the core Checkstyle project, documentation must be updated to notify users not involved in the request of its existence. Some changes can drastically change the default behavior of a module. Documentation becomes extremely important to help users understand how our modules work and can be configured to fit each unique persons’ needs without looking at the source behind the scenes.
+
+Documentation is mostly a manual process and it is easy to miss updating it during the request workflow. Missing documentation on functionality can be missed for years as users can only go by documentation to know what exists. Even if it is caught and tried to be added, some contributors are not aware of our best practices when it comes to writing said documentation.
+
+We want to automate most of our documentation creation to help aleve the manual processes in creating it. Automation will ensure all documentation for checkstyle follows a strict standard that we define. Not only ensuring all configurable options are documented, it will help detect if current examples of usage are enough or if more are needed. It will ensure examples provided are valid, compilable if Java, and that it will or will not produce the violations for the configuration and check being described. For any new modules added, it will print out a template for the contributor to follow and fill in the required information specific to that check, like descriptions.
+
+As part of this project, students must ensure all documentation verification pass for existing documentation and show new module template can be used. If students finish this task before the deadline, the rest of the time will be spent reviewing descriptions ensuring they are complete and are easy to understand.
