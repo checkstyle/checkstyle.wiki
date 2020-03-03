@@ -5,7 +5,7 @@ Here are some general rules for pull requests:
 3. Before sending a PR make sure that your changes pass `mvn clean verify`. Please note that commit message is also validated.
 4. Usually PR is not reviewed until all Continuous Integration (CI) checks are passed, please review CI status after PR is created. If you are uncertain on a CI failure, please check with an admin for help.
 5. If any check's functionality might be affected, then diff report should be provided to prove that no negative regression happened: https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#checkstyle-tester .
-6. Reply to **each** point raised by a reviewer.
+6. Reply to **each** point raised by a reviewer. Reviewers will mark change requests as resolved when they review the changes.
 7. Use present simple tense for a commit message.
 8. If you made changes requested by reviewer, push them to the branch and PR and CI will automatically update.
 9. Do not close and create a new PR for any reason (like additional changes, rebasing, merging, etc) unless instructed to by a reviewer.
