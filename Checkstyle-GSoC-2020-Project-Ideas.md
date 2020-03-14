@@ -22,8 +22,7 @@
 
 **Project goal**: implement new filter/suppression module 
 
-**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
-
+**Mentors**: Roman Ivanov, Pavel Bludov, Timur Tibeev
 **Description**:
 Introducing Checkstyle to a project can be a challenging and NOT an easy job, especially when a project has massive amount of code, very active in development, and there are no resources to start a new process of code cleanup. It may require an extensive effort, especially when there is legacy code from previous contributors that becomes a monotonous job, that everyone tries to avoid. It is easy to say how code should look like, but may be hard to actually enforce rules in existing codebase.
 
@@ -51,7 +50,7 @@ More details: https://github.com/checkstyle/checkstyle/issues/6689
 
 **Project goal**: implement new module, test it on real projects
 
-**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
+**Mentors**: Roman Ivanov, Timur Tibeev, Andrei Paikin
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -72,7 +71,7 @@ More details at https://github.com/checkstyle/checkstyle/issues/7427
 
 **Project goal**: implement tool for Checkstyle CI pipeline
 
-**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
+**Mentors**: Roman Ivanov, Baratali Izmailov, Erik Silkensen
 
 **Description**:
 Right now Checkstyle project has a rule that any functional contributions should be supported by special report that shows difference of behavior on a big set of opensource projects, [example](http://esilkensen.github.io/checkstyle-tester/3238-modifiers-whitespace-2/guava28/index.html) for acceptance of changes. Creation of such report is almost [automated](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester), but contributor still needs to figure out how to configure it and how to run it and publish it on the web. Even after generating the report once, they may need to keep regenerating it after each change in code during Pull Request review. This process is error prone approach especially when contributions are done in limited free time and by those unfamiliar with all the intricacies of what admins look for in the reports. We need to do the last leap forward and automate all such steps. Contributor should be focused on code and design and leave all chore activity to be done automatically.
@@ -100,7 +99,7 @@ More details: https://github.com/checkstyle/checkstyle/issues/7498
 
 **Project goal**: update Java ANTLR grammar in Checkstyle to support Java 14 syntax changes
 
-**Mentors**: Roman Ivanov, Richard Veach, Pavel Bludov
+**Mentors**: Roman Ivanov, Erik Silkensen, Pavel Bludov, Ruslan Diachenko, Baratali Izmailov
 
 **Description**:
 Checkstyle is a project that helps software developers to conform with predefined styles in Java code formatting and some best practices. Validation process in Checkstyle relies on correct parsing of Java source file which helps to build an accurate [parse tree](http://en.wikipedia.org/wiki/Parse_tree) used by each Check. As right now, Checkstyle does not work on java files that use features introduced from Java 12 till Java 14.
@@ -124,7 +123,7 @@ If students finish this task before the deadline, the rest of the time will be s
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Richard Veach, Andrei Paikin, Pavel Bludov
+**Mentors**: Roman Ivanov, Pavel Bludov, Erik Silkensen
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -154,7 +153,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: to make quality practices automated and publicly available.
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko (*), Timur Tibeyev
+**Mentors**: Roman Ivanov, Ruslan Diachenko, Timur Tibeyev
 
 **Description**:
 
@@ -184,7 +183,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Andrei Paikin, Pavel Bludov
+**Mentors**: Roman Ivanov, Andrei Paikin, Daniel Mühlbachler
 
 **Description**:
 
@@ -240,7 +239,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Andrei Paikin, Andrew Selkin
+**Mentors**: Roman Ivanov
 
 **Description**:
 
@@ -263,7 +262,7 @@ The result of this project will be a configuration file with the maximum possibl
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko (*), Andrei Paikin
+**Mentors**: Roman Ivanov, Ruslan Diachenko, Andrei Paikin
 
 **Description**:
 
@@ -287,7 +286,7 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: simplify checkstyle plugin maintenance 
 
-**Mentors**: Roman Ivanov, Calixte Bonsart, Daniel Mühlbachler
+**Mentors**: Roman Ivanov, Daniel Mühlbachler, Calixte Bonsart
 
 **Description**:
 Most usage of checkstyle is done through plugins in IDEs, Quality systems, or build tools. These plugins usually have some specific UI to construct and modify validation configuration in a user friendly way. All details like description of module, all properties, description of them, default values, possible values is named Metadata of Checkstyle modules. Right now plugins need to maintain their own metadata details([example in Eclipse plugin](https://github.com/checkstyle/eclipse-cs/blob/master/net.sf.eclipsecs.checkstyle/metadata/com/puppycrawl/tools/checkstyle/checkstyle-metadata.xml), [example in Sonar plugin](https://github.com/checkstyle/sonar-checkstyle/blob/master/src/main/resources/org/sonar/plugins/checkstyle/rules.xml)) of each Module of checkstyle. There might be more plugins outside of the Checkstyle organization or more plugins which would consider to implement a config builder in their target system. The maintenance of this metadata is a very error prone approach and can delay the release of a plugin with new core/validation functionality.
@@ -312,7 +311,7 @@ https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2017-Project-Ideas
 
 **Project goal**: organize documentation and automate its maintenance 
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Richard Veach
 
 **Description**:
 Checkstyle is an active project. Our user base is always requesting existing functionality to be expanded and adding brand new features. As these features are added to the core Checkstyle project, documentation must be updated to notify users not involved in the request of its existence. Some changes can drastically change the default behavior of a module. Documentation becomes extremely important to help users understand how our modules work and can be configured to fit each unique persons’ needs without looking at the source behind the scenes.
