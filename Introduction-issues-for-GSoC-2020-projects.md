@@ -1,4 +1,4 @@
-DEAR STUDENT, before your start to look at this list of issues for projects, please MAKE SURE that at least on issue resolved in each group:
+DEAR STUDENT, before your start to look at this list of issues for projects, please MAKE SURE that you resolved at least one issue in each of following 3 groups:
 
 https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+label%3A"gsoc+first+issue"+
 
