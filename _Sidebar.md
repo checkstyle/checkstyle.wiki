@@ -1,6 +1,8 @@
-* [Checkstyle GSoC 2020 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2020-Project-Ideas)
-* [Pull Request rules](https://github.com/checkstyle/checkstyle/wiki/PR-rules)
 * [To student of GSoC 2020](https://github.com/checkstyle/checkstyle/wiki/To-student-of-GSoC-2020)
+* [Pull Request rules](https://github.com/checkstyle/checkstyle/wiki/PR-rules)
+* [Introduction issues for GSoC 2020 projects](https://github.com/checkstyle/checkstyle/wiki/Introduction-issues-for-GSoC-2020-projects)
+* [Checkstyle GSoC 2020 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2020-Project-Ideas)
+
 
 ***
 
