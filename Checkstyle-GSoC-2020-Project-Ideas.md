@@ -22,7 +22,7 @@
 
 **Project goal**: implement new filter/suppression module 
 
-**Mentors**: Roman Ivanov, Pavel Bludov, Timur Tibeev
+**Mentors**: Roman Ivanov, Pavel Bludov, Timur Tibeev, Benjamin Marwell
 
 **Description**:
 Introducing Checkstyle to a project can be a challenging and NOT an easy job, especially when a project has massive amount of code, very active in development, and there are no resources to start a new process of code cleanup. It may require an extensive effort, especially when there is legacy code from previous contributors that becomes a monotonous job, that everyone tries to avoid. It is easy to say how code should look like, but may be hard to actually enforce rules in existing codebase.
@@ -51,7 +51,7 @@ More details: https://github.com/checkstyle/checkstyle/issues/6689
 
 **Project goal**: implement new module, test it on real projects
 
-**Mentors**: Roman Ivanov, Timur Tibeev, Andrei Paikin
+**Mentors**: Roman Ivanov, Timur Tibeev, Andrei Paikin, Benjamin Marwell
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -215,7 +215,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, Richard Veach, Timur Tibeyev
+**Mentors**: Roman Ivanov, Richard Veach, Timur Tibeyev, Benjamin Marwell
 
 **Description**:
 
