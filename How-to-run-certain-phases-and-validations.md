@@ -16,21 +16,21 @@ Report location will be `target/site/index.html`
 
 ### How to generate pmd report:
 ```
-mvn pmd:check
+mvn clean test-compile pmd:check
 ``` 
 Report will printed in terminal output
 
 
-### How to generate findbugs report:
+### How to generate spotbugs report:
 ```
-mvn clean compile findbugs:check
+mvn clean test-compile spotbugs:check
 ``` 
 Report will printed in terminal output
 
 
 ### How to generate checkstyle report:
 ```
-mvn compile antrun:run@ant-phase-verify
+mvn clean test-compile antrun:run@ant-phase-verify
 ```
 
 ### How to generate UT coverage report
