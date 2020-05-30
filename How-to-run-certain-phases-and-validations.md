@@ -30,7 +30,7 @@ Report will printed in terminal output
 
 ### How to generate checkstyle report:
 ```
-mvn clean test-compile antrun:run@ant-phase-verify
+mvn clean compile antrun:run@ant-phase-verify
 ```
 
 ### How to generate UT coverage report
