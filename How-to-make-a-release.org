@@ -158,8 +158,5 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 * Announcements
 
 (TODO: review tool to automate publishing)
-- Send email announcement to the Checkstyle [[https://groups.google.com/forum/#!forum/checkstyle-announce][Announce]] mailing list.
-
-- Submit SourceForge [[https://sourceforge.net/p/checkstyle/news/][news]].
 
 - put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
