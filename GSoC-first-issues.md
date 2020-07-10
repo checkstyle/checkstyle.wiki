@@ -5,5 +5,4 @@
 - fix docs to put examples.
 
 - migration to Truth in unit tests.
-
-- update Inputs to have comments "config" "ok" "violaton", split Inputs to be config specific. 
+ 
