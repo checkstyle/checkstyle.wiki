@@ -22,7 +22,7 @@ just update your pom.xml with
 </project>
 ```
 
-usage:
+usage (to get latest):
 ```
     <dependency>
       <groupId>com.puppycrawl.tools</groupId>
