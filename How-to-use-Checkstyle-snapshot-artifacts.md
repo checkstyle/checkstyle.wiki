@@ -3,7 +3,7 @@ Artifacts are at https://oss.sonatype.org/content/repositories/snapshots/com/pup
 just update your pom.xml with
 
 ```
-</project>
+<project>
      ....
 	<pluginRepositories>
                 .... 
