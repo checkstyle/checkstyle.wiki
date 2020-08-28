@@ -30,7 +30,7 @@ usage:
       <version>8.36-SNAPSHOT</version>
     </dependency>
 ```
-or (very very exact version for file [checkstyle-8.36-20200828.031041-135.pom](https://oss.sonatype.org/content/repositories/snapshots/com/puppycrawl/tools/checkstyle/8.36-SNAPSHOT/))
+or (very very exact version for file [checkstyle-8.36-20200828.031041-135.jar](https://oss.sonatype.org/content/repositories/snapshots/com/puppycrawl/tools/checkstyle/8.36-SNAPSHOT/))
 ```
     <dependency>
       <groupId>com.puppycrawl.tools</groupId>
