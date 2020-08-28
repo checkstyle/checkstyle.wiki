@@ -1,4 +1,4 @@
-Artefacts are at https://oss.sonatype.org/content/repositories/snapshots/com/puppycrawl/tools/checkstyle
+Artifacts are at https://oss.sonatype.org/content/repositories/snapshots/com/puppycrawl/tools/checkstyle/
 
 just update your pom.xml with
 
@@ -20,4 +20,21 @@ just update your pom.xml with
 	</pluginRepositories>
 
 </project>
+```
+
+usage:
+```
+    <dependency>
+      <groupId>com.puppycrawl.tools</groupId>
+      <artifactId>checkstyle</artifactId>
+      <version>8.36-SNAPSHOT</version>
+    </dependency>
+```
+or (very very exact version)
+```
+    <dependency>
+      <groupId>com.puppycrawl.tools</groupId>
+      <artifactId>checkstyle</artifactId>
+      <version>8.36-20200828.031041-135</version>
+    </dependency>
 ```
