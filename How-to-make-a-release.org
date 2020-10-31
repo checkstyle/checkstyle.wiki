@@ -115,18 +115,18 @@ mvn -e -Pgpg release:perform -Darguments='-Dcheckstyle.ant.skip=true -Dcheckstyl
  and all further commands from release script should be done manually.
 
 ATTENTION: Verify that the artifacts are automatically synchronized to the
-  [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. 
+  [[https://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]], [[https://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22][Maven Search Engine]]. 
 (beware that artifact appearance on maven central could take from 10 min to 2 hours) 
 Syncing to Maven Central could take some time.
 
-ATTENTION: do not proceed further till artifact appear in [[http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]].
+ATTENTION: do not proceed further till artifact appear in [[https://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/][Maven Central Repository]].
 ```
-curl http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
-curl "http://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
+curl https://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/
+curl "https://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=checkstyle&wt=json"
 ```
 one command to notify(in ubuntu) when version is accessible on maven central:
 ```
-VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//") && while [[ $(curl -s -o /dev/null -I -w "%{http_code}" http://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/$VERSION/) != 200 ]]; do sleep 60; done; notify-send "checkstyle $VERSION is accessible"
+VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//") && while [[ $(curl -s -o /dev/null -I -w "%{http_code}" https://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/$VERSION/) != 200 ]]; do sleep 60; done; notify-send "checkstyle $VERSION is accessible"
 ```
 
 * Update for released version reference
