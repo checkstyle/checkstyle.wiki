@@ -10,8 +10,8 @@ some words explanation for config below
 <<code sample with violations and without>>
 ```
 
-ATTENTION: example java code block is different all the time.
-We need single code block that used for all configs, so user will easily see how Check behavior is changing by simply manipulation in config.
+ATTENTION: example java code block should not be different all the time.
+We need single/same java code block that used for all configs, so user will easily see how Check behavior is changing by simply manipulation in config.
 Because user do not want to change his code, he want to adjust Check to his preference and his expectations.
 
 MAKE SURE that command `mvn verify` pass without violations. Failure of `XdocsJavaDocsTest.testAllCheckSectionJavaDocs` means that you need to sync documentation content between xml and java file.
