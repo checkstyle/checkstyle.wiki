@@ -10,6 +10,10 @@ some words explanation for config below
 <<code sample with violations and without>>
 ```
 
+ATTENTION: example java code block is different all the time.
+We need single code block that used for all configs, so user will easily see how Check behavior is changing by simply manipulation in config.
+Because user do not want to change his code, he want to adjust Check to his preference and his expectations.
+
 MAKE SURE that command `mvn verify` pass without violations. Failure of `XdocsJavaDocsTest.testAllCheckSectionJavaDocs` means that you need to sync documentation content between xml and java file.
 
 Please share in PullRequest (PR) screenshot (drag and drop image to PR description) of how website looks like after your update. You can generate web site by command https://github.com/checkstyle/checkstyle/wiki/How-to-run-certain-phases-and-validations#how-to-generate-website-only
