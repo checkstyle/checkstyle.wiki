@@ -18,6 +18,6 @@ MAKE SURE that command `mvn verify` pass without violations. Failure of `XdocsJa
 
 Please share in PullRequest (PR) screenshot (drag and drop image to PR description) of how website looks like after your update. You can generate web site by command https://github.com/checkstyle/checkstyle/wiki/How-to-run-certain-phases-and-validations#how-to-generate-website-only
 
-Please share prove that your samples works in our latest release as you describe in documentation. Please use our CLI tool and share output on all new samples in format of https://github.com/checkstyle/checkstyle/blob/master/.github/ISSUE_TEMPLATE.md (only terminal output)
+Please share prove that your samples works in our latest release as you describe in documentation. Please use our CLI tool and share output on all new samples in format of https://github.com/checkstyle/checkstyle/blob/master/.github/ISSUE_TEMPLATE/bug_report.md (only terminal output)
 
 Good example of how PullRequest (PR) should looks like - https://github.com/checkstyle/checkstyle/pull/7634 .
