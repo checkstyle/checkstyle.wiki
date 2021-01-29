@@ -6,6 +6,7 @@
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
+* [Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
 
 ***
 
@@ -217,7 +218,7 @@ As part of this project, students must ensure all documentation verification pas
 ***
 
 
-### Project Name: Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms.
+### Project Name: Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms
 
 **Skills required**: basic Java 
 
