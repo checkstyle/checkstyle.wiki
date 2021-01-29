@@ -1,6 +1,5 @@
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Auto-fix Module](#project-name-auto-fix-module)
-* [Generation and publishing regression diff report based on configs in Pull Request description](#project-name-generation-and-publishing-regression-diff-report-based-on-configs-in-pull-request-description)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
@@ -45,7 +44,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: implement new module, test it on real projects
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Andrei Paikin
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -180,7 +179,7 @@ If there will be time left we can focus on coverage of guidelines from https://b
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Mentors**: Roman Ivanov, 
+**Mentors**: Roman Ivanov, Andrei Paikin
 
 **Description**:
 
