@@ -213,3 +213,31 @@ Documentation is mostly a manual process and it is easy to miss updating it duri
 We want to automate most of our documentation creation to help avoid the manual processes in creating it. Automation will ensure all documentation for checkstyle follows a strict standard that we define. Not only ensuring all configurable options are documented, it will help detect if current examples of usage are enough or if more are needed. It will ensure examples provided are valid, compilable if Java, and that it will or will not produce the violations for the configuration and check being described. For any new modules added, it will print out a template for the contributor to follow and fill in the required information specific to that check, like descriptions.
 
 As part of this project, students must ensure all documentation verification pass for existing documentation and generation of xdoc/html content done automatically and do not need manual updates.
+
+***
+
+
+### Project Name: Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms.
+
+**Skills required**: basic Java 
+
+**Project type**:  creation of new functionality.
+
+**Project goal**: deep dive is testing approaches and archive easy to maintain tests 
+
+**Mentors**: Roman Ivanov,
+
+**Description**:
+
+ 
+Checkstyle is using test driven development. All are covered by tests - junit tests. We use 100% code coverage and 100% mutation coverage for code.
+Test code base is already in 3 times bigger than main codebase. Maintenance of test code base become an issue. Right now to verify certain module behavior maintainer need to read expected violation line numbers in Junit file and match all of them to Input file (target of validation). Such jumping between files (or long scrolling in web page) does not contribute to attentive verification and as result author and reviewer can miss some false-positive or false-negative, so this approach is error prone on big scale.
+Proposal is to focus on BDD concept “use human-readable descriptions of software user requirements as the basis for software tests.” to make Input file to define configuration of validation and as trailing comment define location of violation (example , unfortunately now comments are not validated). In this case reviewer will read only single file (no to-and-from scrolling is required) and visually see the place of violation as it would see it in IDE during code writing. 
+We already have similar concept working during testing of Google Style, misplace of hint comment results in build failure (example: https://github.com/checkstyle/checkstyle/blob/master/src/it/resources/com/google/checkstyle/test/chapter5naming/rule526parameternames/InputLambdaParameterName.java )
+
+It is adaptation of Behavior Driven Development ideas to testing of static code analysis algorithms by usage of Junit test framework. Not all will be migrated to BDD style, there will be a lot of pure Unit Tests that test specific method of class to cover cases that are reachable by testing with Input files. Student will see a benefits of both approaches and get to know pros and cons of each and will allow him to make good decisions on testing model in future.
+
+
+Final result: Create test implementation to read config from Input file and validate that all lines that has violation has corresponding comment. Update all test code base to make it as the only way do testing in Checkstyle. Migrate to Truth for verifications. Upgrade our mutation coverage (pitest) to use new mutators that are appeared in recent versions of pitest library.
+
+
