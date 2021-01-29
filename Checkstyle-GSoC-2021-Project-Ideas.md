@@ -6,7 +6,7 @@
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
-* [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules](#Checkstyle-GSoC-2021-Project-Ideas#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
+* [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
 
 ***
 
