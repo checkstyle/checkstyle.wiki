@@ -45,7 +45,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: implement new module, test it on real projects
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Daniel Mühlbachler
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -226,7 +226,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project goal**: deep dive is testing approaches and archive easy to maintain tests 
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Daniel Mühlbachler
 
 **Description**:
 
