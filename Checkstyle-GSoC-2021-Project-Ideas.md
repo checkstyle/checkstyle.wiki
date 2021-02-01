@@ -19,7 +19,7 @@
 
 **Project goal**: to update core library to the latest version in order to simplify Java grammar support.
 
-**Mentors**: Roman Ivanov, Andrei Paikin
+**Mentors**: Roman Ivanov, Andrei Paikin, Erik Silkensen
 
 **Description**:
 Checkstyle needs to have new Java grammar that is based on  [ANTLR4](http://www.antlr.org/) version.
@@ -45,7 +45,7 @@ New features of ANTLR4 that we need:
 
 **Project goal**: implement new module, test it on real projects
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler
+**Mentors**: Roman Ivanov, Daniel Mühlbachler, Erik Silkensen
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -131,7 +131,7 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Mentors**: Roman Ivanov, 
+**Mentors**: Roman Ivanov, Ruslan Diachenko
 
 **Description**:
 
@@ -226,7 +226,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project goal**: deep dive is testing approaches and archive easy to maintain tests 
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler
+**Mentors**: Roman Ivanov, Daniel Mühlbachler, Ruslan Diachenko
 
 **Description**:
 
