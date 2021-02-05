@@ -239,6 +239,6 @@ We already have similar concept working during testing of Google Style, misplace
 It is adaptation of [Behavior Driven Development ideas](https://cucumber.io/docs/bdd/) to testing of static code analysis algorithms by usage of Junit test framework. Not all will be migrated to BDD style, there will be a lot of pure Unit Tests that test specific method of class to cover cases that are reachable by testing with Input files. Student will see a benefits of both approaches and get to know pros and cons of each and will allow him to make good decisions on testing model in future.
 
 
-Final result: Create test implementation to read config from Input file and validate that all lines that has violation has corresponding comment. Update all test code base to make it as the only way do testing in Checkstyle. Migrate to [Truth](https://github.com/google/truth) for verifications. Upgrade our mutation coverage ([pitest](https://pitest.org/)) to use new mutators that are appeared in recent versions of pitest library.
+Final result: Create test implementation to read config from Input file and validate that all lines that has violation has corresponding comment. Update all test code base to make it as the only way do testing in Checkstyle. Migrate to [Truth](https://github.com/google/truth) for verification. Upgrade our mutation coverage ([pitest](https://pitest.org/)) to use new mutators that are appeared in recent versions of pitest library.
 
 
