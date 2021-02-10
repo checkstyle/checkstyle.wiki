@@ -1,3 +1,4 @@
+* [Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms](#project-name-adaptation-of-behavior-driven-development-ideas-for-testing-of-source-code-validation-algorithms)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
@@ -6,7 +7,6 @@
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
-* [Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms](#project-name-adaptation-of-behavior-driven-development-ideas-for-testing-of-source-code-validation-algorithms)
 
 ***
 
