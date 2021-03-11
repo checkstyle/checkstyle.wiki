@@ -1,0 +1,6 @@
+Source to be updated: https://github.com/checkstyle/checkstyle/blob/master/src/main/java/com/puppycrawl/tools/checkstyle/api/TokenTypes.java
+
+AST can be printed by our CLI: https://checkstyle.org/cmdline.html option `-t`
+Try to be concise and brief in java code sample, use only compile-able code.  
+
+Example of AST for other token: https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html#CTOR_CALL
