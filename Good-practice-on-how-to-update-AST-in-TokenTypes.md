@@ -3,7 +3,7 @@ Source to be updated: https://github.com/checkstyle/checkstyle/blob/master/src/m
 AST can be printed by our CLI: https://checkstyle.org/cmdline.html option `-t`
 Try to be concise and brief in java code sample, use only compile-able code.  
 
-Example of AST for other token: https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html#CTOR_CALL
+Example of AST for other token: https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html#RECORD_DEF
 
 When you provide PR please share image/screenshot of how javadoc is rendered.
 you can generate javadoc by command `mvn javadoc:javadoc` and then opening related html file in folder `target/site/apidocs/...`
