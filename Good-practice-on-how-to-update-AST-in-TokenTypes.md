@@ -7,3 +7,5 @@ Example of AST for other token: https://checkstyle.org/apidocs/com/puppycrawl/to
 
 When you provide PR please share image/screenshot of how javadoc is rendered.
 you can generate javadoc by command `mvn javadoc:javadoc` and then opening related html file in folder `target/site/apidocs/...`
+
+Please prove that output that you placed to javadoc is matching content from CLI by sharing print of java file and cli output with AST (abstract syntax tree).
