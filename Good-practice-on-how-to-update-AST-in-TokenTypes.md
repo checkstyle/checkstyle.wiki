@@ -4,6 +4,7 @@ AST can be printed by our CLI: https://checkstyle.org/cmdline.html option `-t`
 Try to be concise and brief in java code sample, use only compile-able code.  
 
 Example of AST for other token: https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html#RECORD_DEF
+So as you see we show in example not only a token but a context (tokens around) to clearly show user how it might looks in AST.
 
 When you provide PR (Pull Request) please share image/screenshot of how javadoc is rendered.
 you can generate javadoc by command `mvn javadoc:javadoc` and then opening related html file in folder `target/site/apidocs/...`
