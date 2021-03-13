@@ -19,6 +19,7 @@ RECORD_DEF -> RECORD_DEF
     `--RCURLY -> }
 ``` 
 So as you see we show in example not only a token but a context (tokens around) to clearly show user how it might looks in AST.
+Good example how PR(Pull request) should looks like and how to update code - https://github.com/checkstyle/checkstyle/pull/9378 
 
 When you provide PR (Pull Request) please share image/screenshot of how javadoc is rendered.
 you can generate javadoc by command `mvn javadoc:javadoc` and then opening related html file in folder `target/site/apidocs/...`
