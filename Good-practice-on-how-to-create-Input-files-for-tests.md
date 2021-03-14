@@ -15,6 +15,8 @@ Very rough list of Test files that need to be updated (there should be separate 
 ```
 ✔ ~/java/github/romani/checkstyle/src/test/java/com/puppycrawl/tools/checkstyle/checks [master|✔] 
 $ grep -ER "Path\(\"Input.*.java\"\)" | uniq -d | cut -d ' ' -f 1 | uniq
+```
+
 OuterTypeFilenameCheckTest.java:
 FinalParametersCheckTest.java:
 regexp/RegexpMultilineCheckTest.java:
@@ -121,9 +123,8 @@ javadoc/MissingJavadocTypeCheckTest.java:
 javadoc/JavadocTypeCheckTest.java:
 javadoc/JavadocStyleCheckTest.java:
 javadoc/MissingJavadocMethodCheckTest.java:
-annotation/AnnotationLocationCheckTest.java:
+annotation/AnnotationLocationCheckTest.java:  # issue exists
 annotation/MissingOverrideCheckTest.java:
 annotation/AnnotationOnSameLineCheckTest.java:
 annotation/SuppressWarningsCheckTest.java:
 annotation/AnnotationUseStyleCheckTest.java:
-```
