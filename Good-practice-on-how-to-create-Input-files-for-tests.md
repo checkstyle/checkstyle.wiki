@@ -11,7 +11,7 @@ Test class - https://github.com/checkstyle/checkstyle/blob/7190c47ca5515ad8cb827
 more reasons on why it matter are at: https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2021-Project-Ideas#project-name-adaptation-of-behavior-driven-development-ideas-for-testing-of-source-code-validation-algorithms
 
 
-Very rough list of Test files that need to be updated:
+Very rough list of Test files that need to be updated (there should be separate issue for each file):
 ```
 ✔ ~/java/github/romani/checkstyle/src/test/java/com/puppycrawl/tools/checkstyle/checks [master|✔] 
 $ grep -ER "Path\(\"Input.*.java\"\)" | uniq -d | cut -d ' ' -f 1 | uniq
