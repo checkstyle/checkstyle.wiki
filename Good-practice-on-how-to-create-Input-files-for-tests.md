@@ -112,6 +112,8 @@ whitespace/NoWhitespaceBeforeCheckTest.java:
 whitespace/EmptyLineSeparatorCheckTest.java:
 whitespace/FileTabCharacterCheckTest.java:
 whitespace/EmptyForIteratorPadCheckTest.java:
+
+
 javadoc/JavadocParagraphCheckTest.java: #isue exists
 javadoc/AbstractJavadocCheckTest.java: # issue exists
 javadoc/AtclauseOrderCheckTest.java: # issue exists
