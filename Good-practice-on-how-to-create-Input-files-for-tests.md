@@ -112,21 +112,21 @@ whitespace/NoWhitespaceBeforeCheckTest.java:
 whitespace/EmptyLineSeparatorCheckTest.java:
 whitespace/FileTabCharacterCheckTest.java:
 whitespace/EmptyForIteratorPadCheckTest.java:
-javadoc/JavadocParagraphCheckTest.java:
-javadoc/AbstractJavadocCheckTest.java:
-javadoc/AtclauseOrderCheckTest.java:
-javadoc/SingleLineJavadocCheckTest.java:
-javadoc/WriteTagCheckTest.java:
-javadoc/JavadocVariableCheckTest.java:
-javadoc/JavadocMethodCheckTest.java:
-javadoc/JavadocPackageCheckTest.java:
-javadoc/MissingJavadocTypeCheckTest.java:
-javadoc/JavadocTypeCheckTest.java:
-javadoc/JavadocStyleCheckTest.java:
-javadoc/MissingJavadocMethodCheckTest.java:
+javadoc/JavadocParagraphCheckTest.java: #isue exists
+javadoc/AbstractJavadocCheckTest.java: # issue exists
+javadoc/AtclauseOrderCheckTest.java: # issue exists
+javadoc/SingleLineJavadocCheckTest.java: # issue exists
+javadoc/WriteTagCheckTest.java: # issue exists
+javadoc/JavadocVariableCheckTest.java: # issue exists
+javadoc/JavadocMethodCheckTest.java: # issue exists
+javadoc/JavadocPackageCheckTest.java:  # issue exists
+javadoc/MissingJavadocTypeCheckTest.java: #issue exists
+javadoc/JavadocTypeCheckTest.java: # issue exists
+javadoc/JavadocStyleCheckTest.java: # issue exist
+javadoc/MissingJavadocMethodCheckTest.java: # issue exists
 annotation/AnnotationLocationCheckTest.java:  # issue exists
-annotation/MissingOverrideCheckTest.java:
-annotation/AnnotationOnSameLineCheckTest.java:
-annotation/SuppressWarningsCheckTest.java:
-annotation/AnnotationUseStyleCheckTest.java:
+annotation/MissingOverrideCheckTest.java: # issue exists
+annotation/AnnotationOnSameLineCheckTest.java: # issue exists
+annotation/SuppressWarningsCheckTest.java:   # issue exists
+annotation/AnnotationUseStyleCheckTest.java: # issue exists
 ```
