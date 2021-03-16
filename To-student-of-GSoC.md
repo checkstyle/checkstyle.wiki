@@ -12,6 +12,7 @@ To prove your experience you just need to resolve several issues in our project'
 Users may not create more than 3 Pull Requests (PRs) if changes are still being requested of them. Users can not hold more than 6 issues if they still have pending PRs. If you have more free time, we recommend you get more familar with Checkstyle's code and how it works, especially for areas you plan to consider for the GSoC projects. Rules for PRs - https://github.com/checkstyle/checkstyle/wiki/PR-rules
 
 Pages that are helpful for new contributors:
+- https://training.github.com/downloads/github-git-cheat-sheet/
 - http://checkstyle.sourceforge.net/beginning_development.html
 - http://checkstyle.sourceforge.net/writingchecks.html
 - http://checkstyle.sourceforge.net/contributing.html
