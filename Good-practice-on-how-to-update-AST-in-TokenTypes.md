@@ -22,6 +22,8 @@ So as you see we show in example not only a token but a context (tokens around) 
 Good example how PR(Pull request) should looks like and how to update code - https://github.com/checkstyle/checkstyle/pull/9378 
 
 When you provide PR (Pull Request) please share image/screenshot of how javadoc is rendered.
-you can generate javadoc by command `mvn javadoc:javadoc` and then opening related html file in folder `target/site/apidocs/...`
+you can generate javadoc by command `mvn javadoc:javadoc` and then opening related html file in folder `target/site/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html`
+Example of page on web site 
+https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html
 
 Please prove in PR description that output that you placed to javadoc is matching content from CLI by sharing print of java file and cli output with AST (abstract syntax tree).
