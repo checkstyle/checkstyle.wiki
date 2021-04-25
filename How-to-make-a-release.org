@@ -110,7 +110,8 @@ Nuance - there will be some to-and-from commits in git history.
 
 If you lost a moment when password was required to upload by `scp` to hosting, you can repeat by 
 ```
-mvn -e -Pgpg release:perform -Darguments='-Dcheckstyle.ant.skip=true -Dcheckstyle.skip=true -DskipNexusStagingDeployMojo=true'
+mvn -e -Pgpg release:perform \
+ -Darguments='-Dcheckstyle.ant.skip=true -Dcheckstyle.skip=true -DskipNexusStagingDeployMojo=true'
 ```
  and all further commands from release script should be done manually.
 
