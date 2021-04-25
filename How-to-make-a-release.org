@@ -126,7 +126,12 @@ curl "https://search.maven.org/solrsearch/select/?q=com.puppycrawl.tools&a=check
 ```
 one command to notify(in ubuntu) when version is accessible on maven central:
 ```
-VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//") && while [[ $(curl -s -o /dev/null -I -w "%{http_code}" https://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/$VERSION/) != 200 ]]; do sleep 60; done; notify-send "checkstyle $VERSION is accessible"
+VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-//") \
+  && while [[ $(curl -s -o /dev/null -I -w "%{http_code}" \
+   https://repo1.maven.org/maven2/com/puppycrawl/tools/checkstyle/$VERSION/) != 200 ]]; do \
+     sleep 60; \
+   done; \
+notify-send "checkstyle $VERSION is accessible"
 ```
 
 * Update for released version reference
