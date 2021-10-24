@@ -39,3 +39,8 @@ Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!
 mvn -e clean test jacoco:restore-instrumented-classes jacoco:report@default-report
 ```
 Report location will be `target/site/jacoco/index.html`
+
+
+### How to run Sevntu checks
+
+`mvn clean compile checkstyle:check@sevntu-checkstyle-check`
