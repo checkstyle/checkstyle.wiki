@@ -189,3 +189,34 @@ We want to automate most of our documentation creation to help avoid the manual 
 
 As part of this project, students must ensure all documentation verification pass for existing documentation and generation of xdoc/html content done automatically and do not need manual updates.
 
+
+***
+
+### Project Name: practice what you preach
+
+**Skills required**: intermediate Java 
+
+**Project type**:  improving quality.
+
+**Project goal**: improving automation of code review.   
+
+**Mentors**: Roman Ivanov,
+
+**Description**:
+activate checkerframework, error-prone, use all pitest mutators.
+
+
+***
+
+### Project Name: Automate release process of checkstyle
+
+**Skills required**: basic Java and basic bash scripting, basic CI knowledge
+
+**Project type**:  infrastructure improvement
+
+**Project goal**: remove last human factor point from maintenance of project   
+
+**Mentors**: Roman Ivanov,
+
+**Description**:
+Our process is 80% automated , but still requires a lot of actions from certain person who has admin access too websites and hosts to make release. We need to finish automation to let any person with RW access in github do release. 
