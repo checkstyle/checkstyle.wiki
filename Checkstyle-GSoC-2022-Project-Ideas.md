@@ -5,8 +5,9 @@
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
-* [parctice what you preach]
-* [automate release process of checkstyle]
+* [practice what you preach](#project-name-practice-what-you-preach)
+* [automate release process of checkstyle](#project-name-automate-release-process-of-checkstyle)
+
 
 ***
 
