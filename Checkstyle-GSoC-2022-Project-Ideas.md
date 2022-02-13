@@ -14,7 +14,7 @@
 
 ### Project Name: Auto-fix Module
 
-**Skills required**: basic Java 
+**Skills required**: intermediate Java 
 
 **Project type**: new feature implementation.
 
@@ -201,7 +201,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project goal**: improving automation of code review.   
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov,Nick Mancuso
 
 **Description**:
 activate checkerframework, error-prone, use all pitest mutators.
@@ -217,7 +217,7 @@ activate checkerframework, error-prone, use all pitest mutators.
 
 **Project goal**: remove last human factor point from maintenance of project   
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Nick Mancuso
 
 **Description**:
 Our process is 80% automated , but still requires a lot of actions from certain person who has admin access too websites and hosts to make release. We need to finish automation to let any person with RW access in github do release. 
