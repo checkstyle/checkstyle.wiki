@@ -20,6 +20,8 @@
 
 **Project goal**: implement new module, test it on real projects
 
+**Project size**: large
+
 **Mentors**: Roman Ivanov, Daniel Mühlbachler, Erik Silkensen, 
 
 **Description**:
@@ -44,6 +46,8 @@ More details at https://github.com/checkstyle/checkstyle/issues/7427
 **Project type**: new feature implementation.
 
 **Project goal**: to make quality practices automated and publicly available.
+
+**Project size**: large
 
 **Mentors**: Roman Ivanov,
 
@@ -74,6 +78,8 @@ Results of the project:
 **Project type**: new feature implementation, analysis of existing IDE features.
 
 **Project goal**: to make well-known quality practices publicly available.
+
+**Project size**: large
 
 **Mentors**: Roman Ivanov, 
 
@@ -106,6 +112,8 @@ Results of the project:
 
 **Project goal**: to make well-known quality practices publicly available.
 
+**Project size**: large
+
 **Mentors**: Roman Ivanov, Ruslan Diachenko
 
 **Description**:
@@ -131,6 +139,8 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: to make well-known quality practices publicly available.
 
+**Project size**: large
+
 **Mentors**: Roman Ivanov
 
 **Description**:
@@ -154,6 +164,8 @@ If there will be time left we can focus on coverage of guidelines from https://b
 **Project type**: new feature implementation.
 
 **Project goal**: implement spell checking for java code for all identifiers .
+
+**Project size**: large
 
 **Mentors**: Roman Ivanov, Andrei Paikin
 
@@ -179,6 +191,8 @@ There are numbers of open-source projects that do spell-check. It is ok to reuse
 
 **Project goal**: organize documentation and automate its maintenance 
 
+**Project size**: medium
+
 **Mentors**: Roman Ivanov,
 
 **Description**:
@@ -199,7 +213,9 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project type**:  improving quality.
 
-**Project goal**: improving automation of code review.   
+**Project goal**: improving automation of code review. 
+
+**Project size**: medium  
 
 **Mentors**: Roman Ivanov,Nick Mancuso
 
@@ -215,7 +231,9 @@ activate checkerframework, error-prone, use all pitest mutators.
 
 **Project type**:  infrastructure improvement
 
-**Project goal**: remove last human factor point from maintenance of project   
+**Project goal**: remove last human factor point from maintenance of project 
+
+**Project size**: medium  
 
 **Mentors**: Roman Ivanov, Nick Mancuso
 
