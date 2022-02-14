@@ -217,7 +217,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project size**: medium  
 
-**Mentors**: Roman Ivanov,Nick Mancuso
+**Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
 **Description**:
 activate checkerframework, error-prone, use all pitest mutators.
@@ -235,7 +235,7 @@ activate checkerframework, error-prone, use all pitest mutators.
 
 **Project size**: medium  
 
-**Mentors**: Roman Ivanov, Nick Mancuso
+**Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
 **Description**:
 Our process is 80% automated , but still requires a lot of actions from certain person who has admin access too websites and hosts to make release. We need to finish automation to let any person with RW access in github do release. 
