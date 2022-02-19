@@ -22,7 +22,7 @@
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler, Erik Silkensen, 
+**Mentors**: Roman Ivanov, Daniel Mühlbachler 
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -49,7 +49,7 @@ More details at https://github.com/checkstyle/checkstyle/issues/7427
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Baratali Izmailov
 
 **Description**:
 
@@ -114,7 +114,7 @@ Results of the project:
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Ruslan Diachenko
+**Mentors**: Roman Ivanov
 
 **Description**:
 
