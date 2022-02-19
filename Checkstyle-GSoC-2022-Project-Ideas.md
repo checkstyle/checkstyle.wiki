@@ -207,17 +207,17 @@ As part of this project, students must ensure all documentation verification pas
 
 ***
 
-Project Name: practice what you preach
+## Project Name: practice what you preach
 
-Skills required: intermediate Java
+**Skills required**: intermediate Java
 
-Project type: improving quality.
+**Project type**: improving quality.
 
-Project goal: improving automation of code review.
+**Project goal**: improving automation of code review.
 
-Project size: large
+**Project size**: large
 
-Mentors: Roman Ivanov, Nick Mancuso, Andrei Paikin
+**Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
 Description:
 There are a lot of static analysis tools for Java language, it is not a problem to activate them
@@ -243,21 +243,22 @@ Exact tasks with goal above in mind:
 
 ***
 
-Project Name: Automate release process of checkstyle
+## Project Name: Automate release process of checkstyle
 
-Skills required: basic Java and basic bash scripting, basic CI knowledge
+**Skills required**: basic Java and basic bash scripting, basic CI knowledge
 
-Project type: infrastructure improvement
+**Project type**: infrastructure improvement
 
-Project goal: remove last human factor point from maintenance of project
+**Project goal**: remove last human factor point from maintenance of project
 
-Project size: medium
+**Project size**: medium
 
-Mentors: Roman Ivanov, Nick Mancuso, Andrei Paikin
+**Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
-Description: Project is really free when it does not depends on certain people and everyone can
+**Description**: Opensource Project is really free when it does not depends on certain people and everyone can
 contribute to it and set of people can manage to adjust Continuous Integration(CI) 
 and do official Release easily.
+
 In our project CI process is already set in code and everyone can see it and propose change for it.
 But we still have release process 80% automated, and unfortunately it depends on 1 person to do this.
 Release process take a bit of time to complete that is why we have release process set in "ones a month"
@@ -268,9 +269,11 @@ So we focus on release notes generation to share all details with users and shar
 and social media.
 Release process requires a lot of actions from certain person who has admin access
  to websites/hosts and other accounts to make release.
+
 Goal of this project to finish automation to let any person with Read-Write access in GitHub do release
  by activation of CI execution. Release process should be in scripts/code of our repo(s) 
  to let all see what is going on and even is required do release manually in case CI is experiencing downtime or any other problems. 
+
 Completion of this project will help us to increase frequency of releases if required 
 to make sure that users can receive released version to use almost right after code changes
  is merged to main code base.
