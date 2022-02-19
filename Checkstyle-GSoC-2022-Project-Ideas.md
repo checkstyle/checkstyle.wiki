@@ -207,35 +207,74 @@ As part of this project, students must ensure all documentation verification pas
 
 ***
 
-### Project Name: practice what you preach
+Project Name: practice what you preach
 
-**Skills required**: intermediate Java 
+Skills required: intermediate Java
 
-**Project type**:  improving quality.
+Project type: improving quality.
 
-**Project goal**: improving automation of code review. 
+Project goal: improving automation of code review.
 
-**Project size**: medium  
+Project size: large
 
-**Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
+Mentors: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
-**Description**:
-activate checkerframework, error-prone, use all pitest mutators.
+Description:
+There are a lot of static analysis tools for Java language, it is not a problem to activate them
+in project and get report on what to improve. Problem is next step, how to start fixing 
+reported problems gradually and in the same time keep focusing of feature delivery as before and do not 
+let any body else to contribute new violations while team is fixing old problems. 
+
+To find time to fix old problems is hard but possible task. Not all engineers agree to spend time on this so usually small part of engineers start doing this to let other see benefits of this and later of amount of involved engineers is growing.
+The most frustrating for engineers fact is that while resolving such violations some other 
+contributors create violation (most of time unintentionally). Fixing problem after code is merged to common code base is few time harder when doing it at time initial implementation.
+
+Goal of this project is find ways to activate more analysis tools in our code and find a way to 
+enforce more strict rules step by step to not interfere with other engineers, and not let other 
+engineers contribute new violations if some rules are enforced in certain part of code.
+
+Exact tasks with goal above in mind:
+1) move Teamcity to configuration in a code, explain all suppression in separate javadoc tag.
+2) enforce 0 violations by "error-prone" over our code.
+3) use of archunit in UT for design verification over classes and between classes.
+4) extend usage of pitest to activate all mutators and cover all survivals by tests, resolve all existing suppressions.
+5) activate checkerframework and fix violations from it.
 
 
 ***
 
-### Project Name: Automate release process of checkstyle
+Project Name: Automate release process of checkstyle
 
-**Skills required**: basic Java and basic bash scripting, basic CI knowledge
+Skills required: basic Java and basic bash scripting, basic CI knowledge
 
-**Project type**:  infrastructure improvement
+Project type: infrastructure improvement
 
-**Project goal**: remove last human factor point from maintenance of project 
+Project goal: remove last human factor point from maintenance of project
 
-**Project size**: medium  
+Project size: medium
 
-**Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
+Mentors: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
-**Description**:
-Our process is 80% automated , but still requires a lot of actions from certain person who has admin access too websites and hosts to make release. We need to finish automation to let any person with RW access in github do release. 
+Description: Project is really free when it does not depends on certain people and everyone can
+contribute to it and set of people can manage to adjust Continuous Integration(CI) 
+and do official Release easily.
+In our project CI process is already set in code and everyone can see it and propose change for it.
+But we still have release process 80% automated, and unfortunately it depends on 1 person to do this.
+Release process take a bit of time to complete that is why we have release process set in "ones a month"
+but in reality we ready to release at any point of time from any commit,
+ as our development process is already imply this. 
+Release process is focusing of delivery detail to users rather then just bumping a version and sharing jars.
+So we focus on release notes generation to share all details with users and sharing it at web hostings
+and social media.
+Release process requires a lot of actions from certain person who has admin access
+ to websites/hosts and other accounts to make release.
+Goal of this project to finish automation to let any person with Read-Write access in GitHub do release
+ by activation of CI execution. Release process should be in scripts/code of our repo(s) 
+ to let all see what is going on and even is required do release manually in case CI is experiencing downtime or any other problems. 
+Completion of this project will help us to increase frequency of releases if required 
+to make sure that users can receive released version to use almost right after code changes
+ is merged to main code base.
+It will make contribution to project more attractive as it will be clear that as soon as code
+ change is accepted you can use in at project where you are experiencing problem with defect.
+Frequency of releases will be defined later on and probably be based on severity of fixed defects, contributors 
+can share with us how much they ok to wait for release.  
