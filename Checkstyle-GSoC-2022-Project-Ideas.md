@@ -219,7 +219,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
-Description:
+**Description**:
 There are a lot of static analysis tools for Java language, it is not a problem to activate them
 in project and get report on what to improve. Problem is next step, how to start fixing 
 reported problems gradually and in the same time keep focusing of feature delivery as before and do not 
@@ -255,7 +255,8 @@ Exact tasks with goal above in mind:
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Andrei Paikin
 
-**Description**: Opensource Project is really free when it does not depends on certain people and everyone can
+**Description**: 
+Opensource Project is really free when it does not depends on certain people and everyone can
 contribute to it and set of people can manage to adjust Continuous Integration(CI) 
 and do official Release easily.
 
