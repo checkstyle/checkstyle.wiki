@@ -234,11 +234,11 @@ enforce more strict rules step by step to not interfere with other engineers, an
 engineers contribute new violations if some rules are enforced in certain part of code.
 
 Exact tasks with goal above in mind:
-1) move Teamcity to configuration in a code, explain all suppression in separate javadoc tag.
-2) enforce 0 violations by "error-prone" over our code.
-3) use of archunit in UT for design verification over classes and between classes.
-4) extend usage of pitest to activate all mutators and cover all survivals by tests, resolve all existing suppressions.
-5) activate checkerframework and fix violations from it.
+1) move [Teamcity](https://teamcity.jetbrains.com/project/Checkstyle) config be based on configuration file in a code, explain all suppression in separate javadoc tag.
+2) enforce 0 violations by [errorprone](https://errorprone.info/) over our code.
+3) use of [archunit](https://www.archunit.org/) in UT for design verification over classes and between classes.
+4) extend usage of [pitest](https://pitest.org/) to activate all [mutators](https://pitest.org/quickstart/mutators/) and cover all survivals by tests, resolve all existing suppressions.
+5) activate [checkerframework](https://checkerframework.org/) and fix violations from it.
 
 
 ***
