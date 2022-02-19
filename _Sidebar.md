@@ -1,6 +1,6 @@
 * [To GSoC participant](https://github.com/checkstyle/checkstyle/wiki/To-GSoC-participant)
 * [Pull Request rules](https://github.com/checkstyle/checkstyle/wiki/PR-rules)
-* [Checkstyle GSoC 2021 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2021-Project-Ideas)
+* [Checkstyle GSoC 2022 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2022-Project-Ideas)
 
 
 ***
