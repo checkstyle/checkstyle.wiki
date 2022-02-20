@@ -81,7 +81,7 @@ Results of the project:
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, 
+**Mentors**: Roman Ivanov, Pavel Bludov
 
 **Description**:
 
