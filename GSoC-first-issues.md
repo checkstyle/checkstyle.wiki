@@ -4,6 +4,8 @@
 
 - [first issue] finish update of AST docs, example of bad AST https://checkstyle.sourceforge.io/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html#PARAMETERS , there might be more, ABSTRACT, STRICTFP, LITERAL_NEW, SINGLE_LINE_COMMENT. (I reviewed all)
 
+- [first issue] update https://checkstyle.sourceforge.io/apidocs/com/puppycrawl/tools/checkstyle/api/JavadocTokenTypes.html to new format of AST print. 
+
 - migration to Truth in unit tests. Are we done ? we did a lot at the end of year. Any minor refactoring is fine for students as main goal is to make sure they can operate by git/Github/builds
 
 - update all Inputs to have message for violation (even in Check there is single message, as message might be misleading or weird)
