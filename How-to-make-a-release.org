@@ -149,6 +149,7 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 - [[https://github.com/checkstyle/contribution/edit/master/releasenotes-builder/pom.xml#L27]]
 - [[https://github.com/checkstyle/contribution/edit/master/patch-diff-report-tool/pom.xml#L12]]
 - [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L21]]
+- [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checkstyle-sonar-plugin/pom.xml#29]]
 
 
 * Final Checks
