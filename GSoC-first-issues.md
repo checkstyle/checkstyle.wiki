@@ -14,3 +14,5 @@
 
 - [third] migration to Truth in unit tests. Are we done ? we did a lot at the end of year. Any minor refactoring is fine for students as main goal is to make sure they can operate by git/Github/builds
 
+- update test to avoid usage of not Input based testing.
+
