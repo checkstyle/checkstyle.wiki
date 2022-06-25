@@ -27,12 +27,7 @@
             <username>romanivanov</username>
             <password>password</password>
         </server>
-        <server>
-            <id>sourceforge-new-site</id>
-            <username>romanivanov</username>
-            <password>password</password>
-        </server>
-    </servers>
+     </servers>
 
     <profiles>
       <profile>
