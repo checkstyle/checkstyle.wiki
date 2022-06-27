@@ -55,8 +55,8 @@ Note how the id element in the server element in settings.xml is identical to th
 
 - Next version. Review all changes and if where is no new Checks or new options in Checks or any new functionality that might require updated in some Checkstyle plugins and integrations - please bump only 3rd digit of release number:
     ```
-    mvn versions:set -DnewVersion=6.4.1-SNAPSHOT && mvn versions:commit
-    git add pom.xml && git commit -m "config: update to 6.4.1-SNAPSHOT" && git push
+    mvn versions:set -DnewVersion=10.3.1-SNAPSHOT && mvn versions:commit
+    git add pom.xml && git commit -m "config: update to 10.3.1-SNAPSHOT" && git push
     ```
     If version was changed Change [[https://github.com/checkstyle/checkstyle/milestones][milestone number in github]].
     Most likely it is not required to update other repos with new version, as next version will be most likely bump in minor number, ... but there could be failures in CIs.... .
