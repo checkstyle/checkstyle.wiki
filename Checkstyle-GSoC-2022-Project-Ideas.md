@@ -33,7 +33,8 @@ In scope of this project, it is required to review all existing functionality of
 
 More details at https://github.com/checkstyle/checkstyle/issues/7427
 
-Links to similar tools: https://docs.openrewrite.org/
+Links to similar tools: https://docs.openrewrite.org/tutorials/automatically-fix-checkstyle-violations
+
 ***
 
 
