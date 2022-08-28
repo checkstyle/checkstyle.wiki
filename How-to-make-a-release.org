@@ -126,21 +126,12 @@ VERSION=$(git describe $(git rev-list --tags --max-count=1) | sed "s/checkstyle-
 notify-send "checkstyle $VERSION is accessible"
 ```
 
-* Update for released version reference
 
-(TODO: automate this by some shell script in ".ci" folder to clone/change/push versions)
-update to new snapshot version:
-- [[https://github.com/checkstyle/contribution/edit/master/checkstyle-tester/pom.xml#L15]] 
+* Announcements
 
+(TODO: review tool to automate publishing)
 
-update to point to new strict version of Checkstyle (WE need to recheck why "RELEASE" as version does not help us): 
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/ant-project/ivy.xml#L4]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/maven-project/pom.xml#L14]]
-- [[https://github.com/sevntu-checkstyle/checkstyle-samples/edit/master/gradle-project/build.gradle#L15]]
-- [[https://github.com/checkstyle/contribution/edit/master/releasenotes-builder/pom.xml#L27]]
-- [[https://github.com/checkstyle/contribution/edit/master/patch-diff-report-tool/pom.xml#L12]]
-- [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checks/pom.xml#L21]]
-- [[https://github.com/sevntu-checkstyle/sevntu.checkstyle/edit/master/sevntu-checkstyle-sonar-plugin/pom.xml#29]]
+- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
 
 
 * Final Checks
@@ -151,11 +142,3 @@ update to point to new strict version of Checkstyle (WE need to recheck why "REL
 [[https://github.com/checkstyle/contribution]],
 
 [[https://github.com/checkstyle/checkstyle]]
-
-
-
-* Announcements
-
-(TODO: review tool to automate publishing)
-
-- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
