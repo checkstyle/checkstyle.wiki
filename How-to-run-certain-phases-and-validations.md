@@ -44,36 +44,3 @@ Report location will be `target/site/jacoco/index.html`
 ### How to run Sevntu checks
 
 `mvn clean compile checkstyle:check@sevntu-checkstyle-check`
-
-### How to generate Pitest report:
-```
-.ci/pitest.sh $PROFILE
-```
-Where $PROFILE should be one of
-
-* pitest-annotation
-* pitest-ant
-* pitest-api
-* pitest-blocks
-* pitest-coding
-* pitest-common
-* pitest-design
-* pitest-filters
-* pitest-gui
-* pitest-header
-* pitest-imports
-* pitest-indentation
-* pitest-javadoc
-* pitest-main
-* pitest-metrics
-* pitest-misc
-* pitest-modifier
-* pitest-naming
-* pitest-packagenamesloader
-* pitest-regexp
-* pitest-sizes
-* pitest-utils
-* pitest-whitespace
-* pitest-xpath
-
-The report will be generated in the folder `target/pit-reports/$CURRENT_DATE_TIME/index.html` 
