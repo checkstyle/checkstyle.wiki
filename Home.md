@@ -7,3 +7,5 @@ Welcome to the checkstyle wiki!
 [[Semi-automated release]]
 
 [[How to make a release]]
+
+[[How to Generate and Analyze Pitest Reports]]
