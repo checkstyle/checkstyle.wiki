@@ -2,6 +2,9 @@ Steps:
 - Verify CI. Verify that all CI are green, all CI badges should be green - [[https://github.com/checkstyle/checkstyle]]
 - Next version. Review all changes in [Drone CI](https://cloud.drone.io/checkstyle/checkstyle/branches) for release notes and if where typos in issue titles - fix them.
 - Change version (if required). Run [R: Bump version/Update Milestone](https://github.com/checkstyle/checkstyle/actions/workflows/bump-version-and-update-milestone.yml)
+
+------- All below is not working ------
+
 - [R: Push Release Notes to sources](https://github.com/checkstyle/checkstyle/actions/workflows/update_sources.yml)
 - Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven_prepare.yml)
