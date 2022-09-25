@@ -129,9 +129,7 @@ notify-send "checkstyle $VERSION is accessible"
 
 * Announcements
 
-(TODO: review tool to automate publishing)
-
-- put news in twitter: [[https://twitter.com/checkstyle_java][@checkstyle_java]].
+- put news in twitter: [[https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml][@checkstyle_java]].
 
 
 * Final Checks
