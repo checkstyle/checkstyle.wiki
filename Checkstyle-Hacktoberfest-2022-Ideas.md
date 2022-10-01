@@ -1,7 +1,8 @@
 To participants, please read over https://github.com/checkstyle/checkstyle/wiki/To-GSoC-participant for a brief intro to our repo.
 
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-request)
-* [Pitest Resolution](#pitest-resolution)
+* [Pitest Resolution](#project-name-pitest-resolution)
+* [Break Away from Maven Plugin](#project-name-break-away-from-maven-plugin)
 
 ***
 
@@ -40,3 +41,17 @@ Checkstyle recently introduced a new pitest suppression model and mutators to ou
 Checkstyle needs these suppressions reviewed and identify if any new tests, and input files, can be identified to resolve them and show the code is functionally sound as it is.This may require diving into the logic of the modules to either assist in identifying with a test or leading to resolution on what to do with the suppression. Checkstyle has a tool in another repo that helps with some of these pitest in assisting with identifying sources that can be used to assist in finding inputs to be used for tests, which is provided in the helpful links.
 
 **Helpful Links**: [pitest homepage](https://pitest.org/) , [thought process example in working pitest](https://github.com/checkstyle/checkstyle/issues/7797) , [example pitest resolved issue](https://github.com/checkstyle/checkstyle/issues/7922) , [tool assisting with checkstyle pitest](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#checkstyle-pitest-regression)
+
+***
+
+### Project Name: Break Away from Maven Plugin
+
+**Project goal**: to allow Checkstyle to not be held back on changes because of maven-checkstyle-plugin
+
+**Description**:
+
+Checkstyle is a library used by many other tools. We have become too dependent on another tool, maven-checkstyle-plugin, for use with all our CI testing and custom regression. This reliance continues to prevent Checkstyle to release breaking changes in our repo as this also breaks all the usage in the CI. This has constantly requires us to do work arounds to not disturb our connection and reliance on maven-checkstyle-plugin.
+
+Checkstyle needs to break away and really only rely on tools we maintain. Below is a list of connected issues which detail some of the areas that need to change in order to break away from this plugin.
+
+**Connected Issues**: https://github.com/checkstyle/checkstyle/issues/5385, https://github.com/checkstyle/checkstyle/issues/11602 , https://github.com/checkstyle/checkstyle/issues/5168 , https://github.com/checkstyle/contribution/issues/273 , 
