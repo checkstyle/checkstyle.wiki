@@ -46,6 +46,8 @@ Checkstyle needs these suppressions reviewed and identify if any new tests, and 
 
 ### Project Name: Break Away from Maven Plugin
 
+**Skills required**: basic Java, Shell, Groovy
+
 **Project goal**: to allow Checkstyle to not be held back on changes because of maven-checkstyle-plugin
 
 **Description**:
@@ -54,4 +56,6 @@ Checkstyle is a library used by many other tools. We have become too dependent o
 
 Checkstyle needs to break away and really only rely on tools we maintain. Below is a list of connected issues which detail some of the areas that need to change in order to break away from this plugin.
 
-**Connected Issues**: https://github.com/checkstyle/checkstyle/issues/5385, https://github.com/checkstyle/checkstyle/issues/11602 , https://github.com/checkstyle/checkstyle/issues/5168 , https://github.com/checkstyle/contribution/issues/273 , 
+**Connected Issues**: [Launch/Diff Groovy should remove use of maven-checkstyle-plugin](https://github.com/checkstyle/contribution/issues/273), [Convert sevntu-checkstyle-check to ant run](https://github.com/checkstyle/checkstyle/issues/5385), [Convert regressions that use maven-checkstyle-plugin to CLI based](https://github.com/checkstyle/checkstyle/issues/11602)
+
+**Example of Plugin Issue**: [Upgrade XML logger to XML 1.1](https://github.com/checkstyle/checkstyle/issues/5168)
