@@ -115,7 +115,7 @@ Unnecessary suppressed mutation(s) found and should be removed:
 
 We have ability to generate behavior diff report based on long list of real code of opensource projects.
 If you create branch and PullRequest where you make mutation as it done by Pitest, CI can help to highlight this code.  
-We have special branch in repository that contain commit that disable all CI executions and let you to run only diff report.
+We have special branch in repository that contain commit that disable all CI executions and let you to run only diff report. Commit to cherry pick in your branch https://github.com/checkstyle/checkstyle/commit/998c65dc977d457eeb645c91834018655280ef63.
 
 Example of PR with disablement of CIs and hardcoded mutation and config(in PR description) for diff report: https://github.com/checkstyle/checkstyle/pull/11938
 
