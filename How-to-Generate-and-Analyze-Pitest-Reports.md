@@ -105,7 +105,7 @@ Unnecessary suppressed mutation(s) found and should be removed:
 
 **Note:** Pit operates on bytecode, so if changes in source code don't allign with pit report then see the bytecode to figure out stuff. You can use any decompiler if you are not familiar with bytecode.
 
-1. ### Experimental Switch Mutator:
+### Experimental Switch Mutator:
  From the javadoc of the mutator
  > Remove switch statements. We get an array of labels to jump to, plus a  
 default label. We change each label to the default label, thus removing it.
@@ -188,7 +188,7 @@ void method(int a) {
 Similarily mutations like `RemoveSwitch 3 mutation`, 
 `RemoveSwitch 10 mutation` can be tackled.
 
- 2. ### Experimental Argument Propagation:
+### Experimental Argument Propagation:
 
 From the javadoc of the mutator:
 
@@ -221,7 +221,7 @@ Issue reported with this mutator:
  - https://github.com/hcoles/pitest/issues/677
 
 
- 3. ### Experimental Naked Receiver:
+### Experimental Naked Receiver:
 
 From the javadoc of the mutator:
 
