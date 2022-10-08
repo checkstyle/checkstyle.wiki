@@ -6,9 +6,7 @@ PIT is a state of the art **mutation testing** system, providing **gold standard
 
 ---
 
-```bash
-mvn -e --no-transfer-progress -P"$PITEST_PROFILE" clean test-compile org.pitest:pitest-maven:mutationCoverage
-``` 
+`mvn -e --no-transfer-progress -P"$PITEST_PROFILE" clean test-compile org.pitest:pitest-maven:mutationCoverage` 
 
 This will generate the pit report in the `/target` folder. We use a custom made script to analyze this report.
 
