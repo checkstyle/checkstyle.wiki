@@ -2,7 +2,31 @@
 
 PIT is a state of the art **mutation testing** system, providing **gold standard test coverage** for Java and the jvm. It's fast, scalable and integrates with modern test and build tooling. Visit https://pitest.org/ for more information.
 
-### How to generate pit report:
+[How to get list of pitest profiles](#how-to-get-list-of-pitest-profiles)
+[How to generate pit report](#how-to-generate-pit-report)
+[Advanced Mutators][#advanced-mutators]
+
+### How to get list of pitest profiles
+
+To see the values can take, run:
+
+```bash
+groovy .ci/pitest-survival-check-xml.groovy --list
+```
+output something like:
+```
+Supported profiles:
+pitest-common-2
+pitest-annotation
+pitest-naming
+pitest-sizes
+....
+```
+
+you can use shell variable (example)`export PITEST_PROFILE=pitest-common-2`
+to reuse command further down in this wiki page.
+
+### How to generate pit report
 
 ---
 
@@ -15,11 +39,6 @@ This will generate the pit report in the `/target` folder. We use a custom made 
 
 ```bash
 groovy .ci/pitest-survival-check-xml.groovy "$PITEST_PROFILE"
-```
-To see the values `$PITEST_PROFILE` can take, run:
-
-```bash
-groovy .ci/pitest-survival-check-xml.groovy --list
 ```
 
 The default format for reporting violations by the report is:
