@@ -8,6 +8,12 @@ PIT is a state of the art **mutation testing** system, providing **gold standard
 
 [Advanced Mutators](#advanced-mutators)
 
+[Experimental switch Mutator](#experimental-switch-mutator)
+
+[Experimental Argument Propagation](#experimental-argument-propagation)
+
+[Experimental Naked Receiver](#experimental-naked-receiver)
+
 ### How to get list of pitest profiles
 
 To see the values can take, run:
@@ -101,11 +107,12 @@ Unnecessary suppressed mutation(s) found and should be removed:
 
 **Note:** Always make sure you have the correct profile pit report present in `\target` folder to avoid unexpected results.
 
-## Advanced Mutators:
+## Advanced Mutators
 
 **Note:** Pit operates on bytecode, so if changes in source code don't allign with pit report then see the bytecode to figure out stuff. You can use any decompiler if you are not familiar with bytecode.
 
-### Experimental Switch Mutator:
+### Experimental Switch Mutator
+
  From the javadoc of the mutator
  > Remove switch statements. We get an array of labels to jump to, plus a  
 default label. We change each label to the default label, thus removing it.
@@ -188,7 +195,7 @@ void method(int a) {
 Similarily mutations like `RemoveSwitch 3 mutation`, 
 `RemoveSwitch 10 mutation` can be tackled.
 
-### Experimental Argument Propagation:
+### Experimental Argument Propagation
 
 From the javadoc of the mutator:
 
@@ -221,7 +228,7 @@ Issue reported with this mutator:
  - https://github.com/hcoles/pitest/issues/677
 
 
-### Experimental Naked Receiver:
+### Experimental Naked Receiver
 
 From the javadoc of the mutator:
 
