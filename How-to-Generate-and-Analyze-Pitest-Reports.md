@@ -251,6 +251,9 @@ public int mutatedMethod() {
 }
 ```
 
+Example of resolving: [commit1](https://github.com/checkstyle/checkstyle/commit/4f9c2a47f9e4941f79559626a00b217ccdb35ad4)
+ 
+
 ---
 
 Detailed information about other mutators is present at:
