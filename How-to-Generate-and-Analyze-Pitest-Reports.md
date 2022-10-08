@@ -3,8 +3,10 @@
 PIT is a state of the art **mutation testing** system, providing **gold standard test coverage** for Java and the jvm. It's fast, scalable and integrates with modern test and build tooling. Visit https://pitest.org/ for more information.
 
 [How to get list of pitest profiles](#how-to-get-list-of-pitest-profiles)
+
 [How to generate pit report](#how-to-generate-pit-report)
-[Advanced Mutators][#advanced-mutators]
+
+[Advanced Mutators](#advanced-mutators)
 
 ### How to get list of pitest profiles
 
