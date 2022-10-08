@@ -1,10 +1,12 @@
 # Pitest
 
-PIT is a state of the art **mutation testing** system, providing **gold standard test coverage** for Java and the jvm. It's fast, scalable and integrates with modern test and build tooling. Visit https://pitest.org/ for more information.
+PIT is a state of the art **mutation testing** system, providing **gold standard test coverage** for Java and the jvm. It's fast, scalable and integrates with modern test and build tooling. Visit https://pitest.org/ and https://pitest.org/quickstart/mutators/ for more information.
 
 [How to get list of pitest profiles](#how-to-get-list-of-pitest-profiles)
 
 [How to generate pit report](#how-to-generate-pit-report)
+
+[Decompiler usage to see bytecode](#decompiler-usage-to-see-bytecode)
 
 [Advanced Mutators](#advanced-mutators)
 
@@ -253,13 +255,9 @@ public int mutatedMethod() {
 
 Example of resolving: [commit1](https://github.com/checkstyle/checkstyle/commit/4f9c2a47f9e4941f79559626a00b217ccdb35ad4)
  
-
----
-
-Detailed information about other mutators is present at:
-https://pitest.org/quickstart/mutators/
                                
----
+## Decompiler usage to see bytecode
+
 
 Different decompilers may optimize the bytecode (eg- remove `default` branch in some cases). In case there is some problem, `javap` command should be utilized to view the bytecode.
 
