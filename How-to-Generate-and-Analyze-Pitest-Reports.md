@@ -212,6 +212,8 @@ void method(int a) {
 Similarily mutations like `RemoveSwitch 3 mutation`, 
 `RemoveSwitch 10 mutation` can be tackled.
 
+*Attention*: index of case in message might be not matching to index in Java code. Index in message is index of case in byte code. See example at https://github.com/checkstyle/checkstyle/pull/12318#issuecomment-1287030155 . So you can analyze byte code or simply try to remove case one by one (but one at the time) and run tests. 
+
 ### Experimental Argument Propagation
 
 From the javadoc of the mutator:
