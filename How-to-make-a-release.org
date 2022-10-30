@@ -131,6 +131,7 @@ notify-send "checkstyle $VERSION is accessible"
 
 - put news in twitter [[https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml][by action]] recheck post at [[https://twitter.com/checkstyle_java][@checkstyle_java]].
 
+- put github format release notes to https://github.com/checkstyle/checkstyle/releases/tag, get content from release notes builder `GitHub post`
 
 * Final Checks
 
