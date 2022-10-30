@@ -129,7 +129,7 @@ notify-send "checkstyle $VERSION is accessible"
 
 * Announcements
 
-- put news in twitter: [[https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml][@checkstyle_java]].
+- put news in twitter by action [[https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml][@checkstyle_java]] recheck post at [[https://twitter.com/checkstyle_java][@checkstyle_java]].
 
 
 * Final Checks
