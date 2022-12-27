@@ -66,6 +66,8 @@ Note how the id element in the server element in settings.xml is identical to th
 - Ensure that after all changes are done, nothing is left un-pushed.
   : git status
 
+- link private key to special name
+  : ln ~/.ssh/id_rsa ~/.ssh/private_sourceforge_key
 
 * Perform release build
 
@@ -76,11 +78,9 @@ ATTENTION: before providing password for SSH , verify that previous version and 
 
 - copy site to sourceforge (mirror), if it fails do not stop release process:
 ```
+export SF_USER=romanivanov
 NEW_RELEASE=$(git describe --abbrev=0 | cut -d '-' -f 2)
-PREV_RELEASE=$(git describe --abbrev=0 --tags \
-        `git rev-list --tags --skip=1 --max-count=1` \
-    | cut -d '-' -f 2)
-./.ci/copy-site-to-sourceforge.sh $PREV_RELEASE $NEW_RELEASE
+./.ci/copy-site-to-sourceforge.sh $NEW_RELEASE
 ```
 
 Recheck release notes:  [[https://github.com/checkstyle/checkstyle/releases/][https://github.com/checkstyle/checkstyle/releases/]] .
