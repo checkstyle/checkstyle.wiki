@@ -9,6 +9,22 @@ Steps:
 - Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven_prepare.yml)
 - Release:Perform (from local, it does upload of gpg signed artifacts to public maven repo )
+```
+git fetch --tags
+git checkout checkstyle-10.6.0
+
+
+SKIP_TEST="-DskipTests -DskipITs"
+SKIP_CHECKSTYLE="-Dcheckstyle.ant.skip=true -Dcheckstyle.skip=true"
+SKIP_OTHERS="-Dpmd.skip=true -Dspotbugs.skip=true -Djacoco.skip=true -Dxml.skip=true"
+
+
+echo "Deployment of jars to maven central (release:perform) ..."
+mvn -e --no-transfer-progress -Pgpg release:perform \
+  -DconnectionUrl=scm:git:git@github.com:checkstyle/checkstyle.git -Dtag=checkstyle-10.6.0 \
+  -Darguments="$SKIP_TEST $SKIP_CHECKSTYLE $SKIP_OTHERS"
+
+```
 - [R: Close/Create Milestone, Upload '-all' jar, Create issues](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml) (in case problems use [only jar upload](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml))
 - [R: Publish Github release notes - WORKS](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_outside.yml)
 - [R: Update github.io with new website](https://github.com/checkstyle/checkstyle/blob/master/.github/workflows/update_github_io.yml)
