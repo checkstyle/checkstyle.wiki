@@ -1,7 +1,7 @@
 Steps:
 - Verify CI. Verify that all CI are green, all CI badges should be green - [[https://github.com/checkstyle/checkstyle]]
 - Next version. Review all changes in [Release notes](https://github.com/checkstyle/checkstyle/actions/workflows/releasenotes-gen.yml) for release notes and if where typos in issue titles - fix them.
-- Change version (if required). Run [R: Bump version/Update Milestone - WORKS](https://github.com/checkstyle/checkstyle/actions/workflows/bump-version-and-update-milestone.yml)
+- Change version (if required). Run [R: Bump version/Update Milestone](https://github.com/checkstyle/checkstyle/actions/workflows/bump-version-and-update-milestone.yml)
 
 -------  ------
 
@@ -25,9 +25,9 @@ mvn -e --no-transfer-progress -Pgpg release:perform \
   -Darguments="$SKIP_TEST $SKIP_CHECKSTYLE $SKIP_OTHERS"
 
 ```
-- [R: Close/Create Milestone, Upload '-all' jar, Create issues](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml) (in case problems use [only jar upload](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml))
-- [R: Publish Github release notes - WORKS](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_outside.yml)
+- [R: Close/Create Milestone, Upload '-all' jar, Create issues - NOT WORKING](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml) (in case problems use [only jar upload](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml))
+- [R: Publish Github release notes](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_outside.yml)
 - [R: Update github.io with new website](https://github.com/checkstyle/checkstyle/actions/workflows/update_github_io.yml)
-- [R: Copy Site to SourceForge](https://github.com/checkstyle/checkstyle/actions/workflows/copy_site_to_sourceforge.yml)
-- [R: Publish Tweet - WORKS](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml)
+- [R: Copy Site to SourceForge - NOT WORKING](https://github.com/checkstyle/checkstyle/actions/workflows/copy_site_to_sourceforge.yml)
+- [R: Publish Tweet](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml)
 
