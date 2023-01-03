@@ -1,5 +1,6 @@
 ### After issue is created
-by somebody from internet, maintainers should review it and place **approved** label.
+by somebody from internet, maintainers should review it and place **approved** label is all is clear and all maintainers agreed on expected behavior.
+
 some other labels can be set to easy grouping and categorization of issues, like **CI**, **indentation**, **antlr**, **antlr-javadoc**
 
 ### After fix is merged
