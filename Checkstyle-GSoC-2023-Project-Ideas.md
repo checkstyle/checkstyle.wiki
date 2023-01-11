@@ -13,6 +13,7 @@ Extension with smaller projects:
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-request)
 * [Pitest Resolution](#project-name-pitest-resolution)
 * [Break Away from Maven Plugin](#project-name-break-away-from-maven-plugin)
+* [Generate xdoc web site pages for Checks based on javadoc content of Checks]()
 
 ***
 
