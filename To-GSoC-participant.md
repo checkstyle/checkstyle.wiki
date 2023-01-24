@@ -13,9 +13,9 @@ Users may not create more than 3 Pull Requests (PRs) if changes are still being 
 
 Pages that are helpful for new contributors:
 - https://training.github.com/downloads/github-git-cheat-sheet/
-- http://checkstyle.sourceforge.net/beginning_development.html
-- http://checkstyle.sourceforge.net/writingchecks.html
-- http://checkstyle.sourceforge.net/contributing.html
+- https://checkstyle.org/beginning_development.html
+- https://checkstyle.org/writingchecks.html
+- https://checkstyle.org/contributing.html
 
 You can ask us to help you to choose - please do this in one of communication channels:
 - mail-list/google-group (https://groups.google.com/forum/#!forum/checkstyle-devel)
