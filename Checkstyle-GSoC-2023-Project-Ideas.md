@@ -223,7 +223,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project goal**: to enforce quality and ease new Rule implementation to project.
 
-**Project size**: small
+**Project size**: medium
 
 **Mentors**: Roman Ivanov,
 
@@ -247,7 +247,7 @@ But full automation is highly desirable.
 
 **Project goal**: to enforce quality and reduce backlog of pitest suppressions
 
-**Project size**: small
+**Project size**: medium
 
 **Mentors**: Roman Ivanov,
 
@@ -267,7 +267,7 @@ Checkstyle needs these suppressions reviewed and identify if any new tests, and 
 
 **Project goal**: to allow Checkstyle to not be held back on changes because of maven-checkstyle-plugin
 
-**Project size**: small
+**Project size**: medium
 
 **Mentors**: Roman Ivanov,
 
