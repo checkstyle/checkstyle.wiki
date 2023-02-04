@@ -9,7 +9,7 @@
 
 ***
 
-Extension with smaller projects:
+Medium size projects:
 
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-request)
 * [Pitest Resolution](#project-name-pitest-resolution)
