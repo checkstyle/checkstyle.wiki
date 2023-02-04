@@ -13,7 +13,7 @@ Medium size projects:
 
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-request)
 * [Pitest Resolution](#project-name-pitest-resolution)
-* [Break Away from Maven Plugin](#project-name-break-away-from-maven-plugin)
+* [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Generate xdoc web site pages for Checks based on javadoc content of Checks]()
 
 ***
@@ -198,47 +198,61 @@ https://github.com/giraciopide/shellcheck-maven-plugin
 
 **Skills required**: intermediate Java 
 
-**Project type**:  creation of new functionality.
+**Project type**:  creation of new functionality
 
 **Project goal**: organize documentation and automate its maintenance 
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Nick Mancuso
 
 **Description**:
 Checkstyle is an active project. Our user base is always requesting existing functionality to be expanded and adding brand new features. As these features are added to the core Checkstyle project, documentation must be updated to notify users not involved in the request of its existence. Some changes can drastically change the default behavior of a module. Documentation becomes extremely important to help users understand how our modules work and can be configured to fit each unique persons’ needs without looking at the source behind the scenes.
 
 Documentation is mostly a manual process and it is easy to miss updating it during the fix workflow. Missing documentation on functionality can be missed for years as users can only go by documentation to know what exists. Even if it is caught and tried to be added, some contributors are not aware of our best practices when it comes to writing said documentation.
 
-We want to automate most of our documentation creation to help avoid the manual processes in creating it. Automation will ensure all documentation for checkstyle follows a strict standard that we define. Not only ensuring all configurable options are documented, it will help detect if current examples of usage are enough or if more are needed. It will ensure examples provided are valid, compilable if Java, and that it will or will not produce the violations for the configuration and check being described. For any new modules added, it will print out a template for the contributor to follow and fill in the required information specific to that check, like descriptions.
+We want to automate most of our documentation creation to help avoid the manual processes in creating it. Automation will ensure all documentation for Checkstyle follows a strict standard that we define. Not only ensuring all configurable options are documented, it will help detect if current examples of usage are enough or if more are needed. It will ensure examples provided are valid, compilable if Java, and that it will or will not produce the violations for the configuration and check being described. For any new modules added, it will print out a template for the contributor to follow and fill in the required information specific to that check, like descriptions.
 
 As part of this project, students must ensure all documentation verification pass for existing documentation and generation of xdoc/html content done automatically and do not need manual updates.
 
 
-### Project Name: Regression Testing Tool and HTML Report Generator for Pull Request
+### Project Name: Regression Testing Tool and HTML Report Generator for Pull Requests
 
-**Skills required**: basic Java, or Shell, or Groovy, or Scala; basic understanding of testing principles.
+**Skills required**: basic Java, or Shell, or Groovy, or Scala; basic understanding of testing principles
 
-**Project type**: creation of testing tools.
+**Project type**: creation of testing tools
 
-**Project goal**: to enforce quality and ease new Rule implementation to project.
+**Project goal**: to enforce quality and ease new Rule implementation to project
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Nick Mancuso
 
 **Description**:
 
-Checkstyle needs a tool that will do regression testing based on proposed patch (PullRequest). Tool needs to ensure that after fixing an issue new problems and unexpected behaviours are not introduced. It is required to parse git changes and find changed modules. Based on the list of changed modules, it should generate testing configurations(checkstyle configuration files) and run them with binaries based on code before change and with proposed change. Diff report(differences of violations) need to be generated and ready to be shared in web.
+Checkstyle needs a tool that will handle check regression testing based on the changes in a given pull request. The tool will need to identify which check modules were changed in the pull request in order to test them and ensure that we do not introduce bugs or lose functionality. Based on which check modules have been changed in the pull request, the tool should generate testing configurations (checkstyle configuration files) and regression test the code in the pull request against the master branch of Checkstyle on a list of projects. Then, a check regression report (showing differences of violations, if any) needs to be generated and shared in the pull request.
 
-Each module could have set of manually prepared configuration chunks that should be used if that module was changed.
-But full automation is highly desirable.
+Each module could have set of manually prepared configuration chunks that should be used if that module was changed;
+however, full automation is highly desirable, i.e. generation of configurations from the check module itself.
 
 **Base Repo**: https://github.com/checkstyle/regression-tool
 
-**Prove of necessity**: [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22); [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ); 
-[official sandbox project with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle) ; [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks); just another custom Rules for Checkstyle: [1](https://github.com/sschaef/checkstyle-teaching), [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks), [3](https://github.com/sschaef/checkstyle-teaching), [3](https://github.com/jboss-soa-qa/checkstyle-extension), [4](https://github.com/shyiko/checkstyle-nonstandard), [5](https://github.com/uw-loci/loci-checkstyle), [6](https://github.com/hornetq/hornetq-checkstyle-checks), ... ; [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/), [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service), [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues).
+**Proof of necessity**:
+ - [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22)
+ - [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ)
+ - [official sandbox project with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle)
+ - [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks)
+ - Custom Rules for Checkstyle by users:
+   - [1](https://github.com/sschaef/checkstyle-teaching)
+   - [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks)
+   - [3](https://github.com/sschaef/checkstyle-teaching)
+   - [4](https://github.com/jboss-soa-qa/checkstyle-extension)
+   - [5](https://github.com/shyiko/checkstyle-nonstandard)
+   - [6](https://github.com/uw-loci/loci-checkstyle)
+   - [7](https://github.com/hornetq/hornetq-checkstyle-checks)
+ - [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
+ - [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service)
+ - [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues)
 
 ***
 
@@ -246,38 +260,45 @@ But full automation is highly desirable.
 
 **Project type**: Resolving outstanding Pitest Issues
 
-**Project goal**: to enforce quality and reduce backlog of pitest suppressions
+**Project goal**: to enforce quality and reduce technical debt
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Nick Mancuso
 
 **Description**:
 
-Checkstyle recently introduced a new pitest suppression model and mutators to our repo and suppressed currently outstanding pitest issues. PIT is a state of the art mutation testing system, providing gold standard test coverage for Java and the jvm. It ensures the code we have written is up to a high standard of showing functionality of why our code is written as it is. Some of our code base has been around for a while and was likely introduced without full quality testing to show all aspects of it as it is intended.
+Checkstyle recently introduced a number of new [mutators](https://pitest.org/quickstart/mutators/) to our mutation testing suite, powered by  [pitest](https://pitest.org/). PIT is a state of the art mutation testing system, providing gold standard test coverage for Java and the jvm. Mutation testing ensures that we consider all conditions possible in our code (and even the removal of such code), helping to ensure that our code and tests are up to the highest standards. As we add new mutators, we use our own suppression system to help manage pitest violations.
 
-Checkstyle needs these suppressions reviewed and identify if any new tests, and input files, can be identified to resolve them and show the code is functionally sound as it is.This may require diving into the logic of the modules to either assist in identifying with a test or leading to resolution on what to do with the suppression. Checkstyle has a tool in another repo that helps with some of these pitest in assisting with identifying sources that can be used to assist in finding inputs to be used for tests, which is provided in the helpful links.
+For this project, Checkstyle needs these suppressions reviewed to identify if any new tests or test input can be identified to resolve them and show the code is still functionally sound. This may require diving into the logic of the modules to either assist in identifying with a test or leading to resolution on what to do with the suppression.
 
-**Helpful Links**: [pitest homepage](https://pitest.org/) , [thought process example in working pitest](https://github.com/checkstyle/checkstyle/issues/7797) , [example pitest resolved issue](https://github.com/checkstyle/checkstyle/issues/7922) , [tool assisting with checkstyle pitest](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#checkstyle-pitest-regression)
+**Helpful Links**:
+ - [pitest homepage](https://pitest.org/)
+ - [thought process example in working pitest](https://github.com/checkstyle/checkstyle/issues/7797)
+ - [example pitest resolved issue](https://github.com/checkstyle/checkstyle/issues/7922)
+ - [tool assisting with test case discovery](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#checkstyle-pitest-regression)
 
 ***
 
-### Project Name: Break Away from Maven Plugin
+### Project Name: Eliminate Maven Plugin Usage
 
 **Skills required**: basic Java, Shell, Groovy
 
-**Project goal**: to allow Checkstyle to not be held back on changes because of maven-checkstyle-plugin
+**Project goal**: remove all usages of maven-checkstyle-plugin in our tools
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov,
+**Mentors**: Roman Ivanov, Nick Mancuso
 
 **Description**:
 
-Checkstyle is a library used by many other tools. We have become too dependent on another tool, maven-checkstyle-plugin, for use with all our CI testing and custom regression. This reliance continues to prevent Checkstyle to release breaking changes in our repo as this also breaks all the usage in the CI. This has constantly requires us to do work arounds to not disturb our connection and reliance on maven-checkstyle-plugin.
+Checkstyle is a library used by many other tools. We have become too dependent on another tool, [maven-checkstyle-plugin](https://maven.apache.org/plugins/maven-checkstyle-plugin/), that we use in continuous integration testing and regression testing. This reliance continues to prevent Checkstyle to release breaking changes to our project as this also breaks all the usage in our testing. This has constantly requires us to do work arounds to not disturb our connection and reliance on maven-checkstyle-plugin.
 
 Checkstyle needs to break away and really only rely on tools we maintain. Below is a list of connected issues which detail some of the areas that need to change in order to break away from this plugin.
 
-**Connected Issues**: [Launch/Diff Groovy should remove use of maven-checkstyle-plugin](https://github.com/checkstyle/contribution/issues/273), [Convert sevntu-checkstyle-check to ant run](https://github.com/checkstyle/checkstyle/issues/5385), [Convert regressions that use maven-checkstyle-plugin to CLI based](https://github.com/checkstyle/checkstyle/issues/11602)
+**Connected Issues**:
+ - [Launch/Diff Groovy should remove use of maven-checkstyle-plugin](https://github.com/checkstyle/contribution/issues/273)
+ - [Convert sevntu-checkstyle-check to ant run](https://github.com/checkstyle/checkstyle/issues/5385)
+ - [Convert regressions that use maven-checkstyle-plugin to CLI based](https://github.com/checkstyle/checkstyle/issues/11602)
 
 **Example of Plugin Issue**: [Upgrade XML logger to XML 1.1](https://github.com/checkstyle/checkstyle/issues/5168)
