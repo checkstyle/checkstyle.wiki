@@ -5,7 +5,7 @@
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
-](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
+](#project-name-generate-xdoc-web-site-files-based-on-javadoc-content-of-modules-automate-verification-of-examples-for-all-modules)
 
 ***
 
