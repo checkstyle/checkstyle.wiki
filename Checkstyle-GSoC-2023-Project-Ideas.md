@@ -4,7 +4,7 @@
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
-* [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules
+* [Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
 ](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
 
 ***
@@ -14,7 +14,6 @@ Medium size projects:
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-request)
 * [Pitest Resolution](#project-name-pitest-resolution)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
-* [Generate xdoc web site pages for Checks based on javadoc content of Checks]()
 
 ***
 
@@ -194,7 +193,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin
 ***
 
 
-### Project Name: Automate verification of documentation for all modules and generation of web site content based on javadoc of modules
+### Project Name: Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
 
 **Skills required**: intermediate Java 
 
