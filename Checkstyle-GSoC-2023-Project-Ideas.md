@@ -301,3 +301,25 @@ Checkstyle needs to break away and really only rely on tools we maintain. Below 
  - [Convert regressions that use maven-checkstyle-plugin to CLI based](https://github.com/checkstyle/checkstyle/issues/11602)
 
 **Example of Plugin Issue**: [Upgrade XML logger to XML 1.1](https://github.com/checkstyle/checkstyle/issues/5168)
+
+
+***
+
+### Project Name: Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config  
+
+**Skills required**: basic Java
+
+**Project goal**: improve quality of google style guide implementation
+
+**Project size**: large
+
+**Mentors**: Roman Ivanov, Richard Veach
+
+**Description**:
+
+Checkstyle already have good implementation of [Google style](https://github.com/google/styleguide/commits/gh-pages/javaguide.html).
+We have [coverage page](https://checkstyle.org/google_style.html) that describe what version of style we support. We need to review all changes like [this](https://github.com/google/styleguide/commit/49488412b2f59843fce2433bd834a3fd9700604e) in Google style guide and update config of Checks to support what is described. Additionally we need to resolve defects and problems that are reported by our users about mismatch of style guide. Conceptually all issues that are reported for Modules/Checks that are present in [Google Style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) need to be reviewed and fixed. 
+
+
+**Connected Issues**:
+ - [Label issue for now but there more in issue tracker](https://github.com/checkstyle/checkstyle/labels/google%20style)
