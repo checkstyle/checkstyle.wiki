@@ -6,6 +6,7 @@
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
 ](#project-name-generate-xdoc-web-site-files-based-on-javadoc-content-of-modules-automate-verification-of-examples-for-all-modules)
+* [Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config](#project-name-update-google-style-config-to-most-recent-content-of-style-guide-and-resolve-known-issues-with-modules-that-are-in-such-config)
 
 ***
 
@@ -305,7 +306,7 @@ Checkstyle needs to break away and really only rely on tools we maintain. Below 
 
 ***
 
-### Project Name: Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config  
+### Project Name: Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config
 
 **Skills required**: basic Java
 
