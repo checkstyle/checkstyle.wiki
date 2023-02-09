@@ -319,8 +319,8 @@ Checkstyle needs to break away and really only rely on tools we maintain. Below 
 **Description**:
 
 Checkstyle already have good implementation of [Google style](https://github.com/google/styleguide/commits/gh-pages/javaguide.html).
-We have [coverage page](https://checkstyle.org/google_style.html) that describe what version of style we support. We need to review all changes like [this](https://github.com/google/styleguide/commit/49488412b2f59843fce2433bd834a3fd9700604e) in Google style guide and update config of Checks to support what is described. Additionally we need to resolve defects and problems that are reported by our users about mismatch of style guide. Conceptually all issues that are reported for Modules/Checks that are present in [Google Style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) need to be reviewed and fixed. 
+We have [coverage page](https://checkstyle.org/google_style.html) that describe what version of style we support. We need to review all changes like [this](https://github.com/google/styleguide/commit/49488412b2f59843fce2433bd834a3fd9700604e) in Google style guide and update config of Checks to support what is described. Additionally we need to resolve defects and problems that are reported by our users about mismatch of style guide. Conceptually all issues that are reported for Modules/Checks that are present in [Google Style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) need to be reviewed, labeled by be easily searched by filter below and fixed. 
 
 
 **Connected Issues**:
- - [Label issue for now but there more in issue tracker](https://github.com/checkstyle/checkstyle/labels/google%20style)
+ - [Label issue for now but there more in issue tracker to be labeled](https://github.com/checkstyle/checkstyle/labels/google%20style)
