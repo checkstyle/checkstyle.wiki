@@ -8,7 +8,8 @@ Steps:
 - [R: Push Release Notes to sources](https://github.com/checkstyle/checkstyle/actions/workflows/update-sources.yml)
 - Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven-prepare.yml)
-- Release:Perform (from local, it does upload of gpg signed artifacts to public maven repo )
+- [R: Release Perform](https://github.com/checkstyle/checkstyle/actions/workflows/maven-release-perform.yml)
+if not working: from local, it does upload of gpg signed artifacts to public maven repo
 ```
 git fetch --tags
 git checkout checkstyle-10.6.0
