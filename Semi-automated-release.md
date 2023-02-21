@@ -5,9 +5,9 @@ Steps:
 
 -------  ------
 
-- [R: Push Release Notes to sources](https://github.com/checkstyle/checkstyle/actions/workflows/update_sources.yml)
+- [R: Push Release Notes to sources](https://github.com/checkstyle/checkstyle/actions/workflows/update-sources.yml)
 - Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
-- [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven_prepare.yml)
+- [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven-prepare.yml)
 - Release:Perform (from local, it does upload of gpg signed artifacts to public maven repo )
 ```
 git fetch --tags
@@ -26,8 +26,8 @@ mvn -e --no-transfer-progress -Pgpg release:perform \
 
 ```
 - [R: Close/Create Milestone, Upload '-all' jar, Create issues - recheck that 'all' jar is uploaded](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml) (in case problems use [only jar upload](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml))
-- [R: Publish Github release notes](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_outside.yml)
-- [R: Update github.io with new website](https://github.com/checkstyle/checkstyle/actions/workflows/update_github_io.yml)
-- [R: Copy Site to SourceForge](https://github.com/checkstyle/checkstyle/actions/workflows/copy_site_to_sourceforge.yml)
-- [R: Publish Tweet](https://github.com/checkstyle/checkstyle/actions/workflows/publish_releasenotes_for_twitter.yml)
+- [R: Publish Github release notes](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-outside.yml)
+- [R: Update github.io with new website](https://github.com/checkstyle/checkstyle/actions/workflows/update-github-io.yml)
+- [R: Copy Site to SourceForge](https://github.com/checkstyle/checkstyle/actions/workflows/copy-site-to-sourceforge.yml)
+- [R: Publish Tweet](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-for-twitter.yml)
 
