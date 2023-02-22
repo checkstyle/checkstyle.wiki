@@ -29,7 +29,7 @@ Medium size projects:
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler 
+**Mentors**: Roman Ivanov, Daniel Mühlbachler, Vyom Yadav 
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -125,7 +125,7 @@ Results of the project:
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Pavel Bludov
+**Mentors**: Roman Ivanov, Pavel Bludov, Vyom Yadav
 
 **Description**:
 
@@ -204,7 +204,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov, Nick Mancuso
+**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
 **Description**:
 Checkstyle is an active project. Our user base is always requesting existing functionality to be expanded and adding brand new features. As these features are added to the core Checkstyle project, documentation must be updated to notify users not involved in the request of its existence. Some changes can drastically change the default behavior of a module. Documentation becomes extremely important to help users understand how our modules work and can be configured to fit each unique persons’ needs without looking at the source behind the scenes.
@@ -226,7 +226,7 @@ As part of this project, students must ensure all documentation verification pas
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov, Nick Mancuso
+**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
 **Description**:
 
@@ -264,7 +264,7 @@ however, full automation is highly desirable, i.e. generation of configurations 
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov, Nick Mancuso
+**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
 **Description**:
 
@@ -288,7 +288,7 @@ For this project, Checkstyle needs these suppressions reviewed to identify if an
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov, Nick Mancuso
+**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
 **Description**:
 
