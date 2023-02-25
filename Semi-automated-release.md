@@ -26,8 +26,8 @@ mvn -e --no-transfer-progress -Pgpg release:perform \
   -Darguments="$SKIP_TEST $SKIP_CHECKSTYLE $SKIP_OTHERS"
 
 ```
-- [R: Close/Create Milestone, Upload '-all' jar, Create issues - recheck that 'all' jar is uploaded](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml) (in case problems use [only jar upload](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml))
 - [R: Publish Github release notes](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-outside.yml)
+- [R: Close/Create Milestone, Upload '-all' jar, Create issues - recheck that 'all' jar is uploaded](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml) (in case problems use [only jar upload](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml))
 - [R: Update github.io with new website](https://github.com/checkstyle/checkstyle/actions/workflows/update-github-io.yml)
 - [R: Copy Site to SourceForge](https://github.com/checkstyle/checkstyle/actions/workflows/copy-site-to-sourceforge.yml)
 - [R: Publish Tweet](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-for-twitter.yml)
