@@ -7,6 +7,7 @@
 * [Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
 ](#project-name-generate-xdoc-web-site-files-based-on-javadoc-content-of-modules-automate-verification-of-examples-for-all-modules)
 * [Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config](#project-name-update-google-style-config-to-most-recent-content-of-style-guide-and-resolve-known-issues-with-modules-that-are-in-such-config)
+* [Patch Suppression improvement](project-name-patch-suppression-improvement)
 
 ***
 
@@ -324,3 +325,32 @@ We have [coverage page](https://checkstyle.org/google_style.html) that describe 
 
 **Connected Issues**:
  - [Label issue for now but there more in issue tracker to be labeled](https://github.com/checkstyle/checkstyle/labels/google%20style)
+
+
+### Project Name: Patch Suppression improvement
+
+**Skills required**: basic Java 
+
+**Project type**: extension of existing feature implementation.
+
+**Project goal**: implement new strategies for existing filter/suppression module or improve existing 
+
+**Project size**: large
+
+**Mentors**: Roman Ivanov
+
+Description**:
+Introducing Checkstyle to a project can be a challenging and NOT an easy job, especially when a project has massive amount of code, very active in development, and there are no resources to start a new process of code cleanup. It may require an extensive effort, especially when there is legacy code from previous contributors that becomes a monotonous job, that everyone tries to avoid. It is easy to say how code should look like, but may be hard to actually enforce rules in existing codebase.
+
+For example [Guava is not following google style](https://github.com/google/guava/issues/1891), and it is easy to say how code should look like but hard to assign somebody to fix ALL problems from previous contributors. It is very boring activity that all will try to avoid. [Good practice from openjdk](http://cr.openjdk.java.net/~alundblad/styleguide/index-v6.html#toc-when-to-reformat-code) actually discourage code changes without good reason. 
+
+Better approach is to let existing code be as is and validate only new code. Checkstyle already has a wide array of filter functionality that could suppress certain violations if user classify a violation as “won’t fix”. Just getting started with setting up the initial suppressions still requires a huge effort to review all the violations, or organize a team on special cleanup process.
+
+This project was originally done at [GSOC 2020](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2020-Project-Ideas#project-name-patch-suppression), but during usage of this [project](https://github.com/checkstyle/patch-filters) we found problems that 
+checkstyle violations are still going beyond changed code that creates avalanche of change so it complicate usage of it in real project. 
+
+We need to invest focus on parsing of patch files to get more precise location of changes and be able skip violation if fix for it goes outside of changed lines. For example: user changing line wrapping of long signature of method and we should not demand decreasing of amount of parameters or fixing names, as this will trigger changes in other part of code.
+
+As proof of success for this project, it is required to get some open source project onboard to use checkstyle and this new feature. It would be good to try collaborate one more time with Guava project or we can ask our friends in Eclipse-CS or Spring or Hbase project.
+
+
