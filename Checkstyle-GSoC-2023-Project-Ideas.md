@@ -327,6 +327,8 @@ We have [coverage page](https://checkstyle.org/google_style.html) that describe 
  - [Label issue for now but there more in issue tracker to be labeled](https://github.com/checkstyle/checkstyle/labels/google%20style)
 
 
+***
+
 ### Project Name: Patch Suppression improvement
 
 **Skills required**: basic Java 
