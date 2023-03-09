@@ -11,7 +11,7 @@ Steps:
 - [R: Release Perform](https://github.com/checkstyle/checkstyle/actions/workflows/maven-release-perform.yml)
 - [R: Publish Github release notes](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-outside.yml)
 - [R: Close/Create Milestone, Create issues](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml)
-- [R: upload uber('-all') jar to Github](https://github.com/checkstyle/checkstyle/blob/master/.github/workflows/upload-all-jar.yml)
+- [R: upload uber('-all') jar to Github](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml)
 - [R: Update github.io with new website](https://github.com/checkstyle/checkstyle/actions/workflows/update-github-io.yml)
 - [R: Copy Site to SourceForge](https://github.com/checkstyle/checkstyle/actions/workflows/copy-site-to-sourceforge.yml)
 - [R: Publish Tweet](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-for-twitter.yml)
