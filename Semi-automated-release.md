@@ -4,11 +4,12 @@ Steps:
 if changed, run manually to double check your updates.
 
 -------  ------
-
+- notify maintainers that release is starting, brief code freeze starting.
 - [R: Push Release Notes to sources](https://github.com/checkstyle/checkstyle/actions/workflows/update-sources.yml)
 - Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven-prepare.yml)
 - [R: Release Perform](https://github.com/checkstyle/checkstyle/actions/workflows/maven-release-perform.yml)
+- code freeze is removed, we notify maintainers if there is urgency to merge something, if no urgency, better to finish up to the end. In case of problems with below steps, better to unblock merges in master branch and resolve problems without rush.
 - [R: Publish Github release notes](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-outside.yml)
 - [R: Close/Create Milestone, Create issues](https://github.com/checkstyle/checkstyle/actions/workflows/new-milestone-and-issue-in-other-repo.yml)
 - [R: upload uber('-all') jar to Github](https://github.com/checkstyle/checkstyle/actions/workflows/upload-all-jar.yml)
