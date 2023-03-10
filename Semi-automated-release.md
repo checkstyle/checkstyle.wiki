@@ -1,7 +1,7 @@
 Steps:
 - Verify CI. Verify that all CI are green, all CI badges should be green - [[https://github.com/checkstyle/checkstyle]]
 - Next version. Review all changes in [Release notes](https://github.com/checkstyle/checkstyle/actions/workflows/releasenotes-gen.yml) for release notes and if where typos in issue titles - fix them.
-if changed, run manually to double check your updates [Release notes](https://github.com/checkstyle/checkstyle/actions/workflows/releasenotes-gen.yml)
+if changed, run manually to double check your updates.
 
 -------  ------
 
