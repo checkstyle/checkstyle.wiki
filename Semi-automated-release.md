@@ -5,7 +5,7 @@ if changed, run manually to double check your updates.
 
 -------  ------
 - notify maintainers that release is starting, brief code freeze starting.
-- [R: Push Release Notes to sources](https://github.com/checkstyle/checkstyle/actions/workflows/update-sources.yml)
+- [R: Update xdoc with Release Notes](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-xdoc-with-releasenotes.yml)
 - Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/maven-prepare.yml)
 - [R: Release Perform](https://github.com/checkstyle/checkstyle/actions/workflows/maven-release-perform.yml)
