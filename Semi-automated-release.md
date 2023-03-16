@@ -15,4 +15,4 @@ if changed, run manually to double check your updates.
 - [R: Upload '-all' Jar](https://github.com/checkstyle/checkstyle/actions/workflows/release-upload-all-jar.yml)
 - [R: Update GitHub.io](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-io.yml)
 - [R: Copy github.io to sourceforge.org](https://github.com/checkstyle/checkstyle/actions/workflows/release-copy-github-io-to-sourceforge.yml)
-- [R: Publish Tweet](https://github.com/checkstyle/checkstyle/actions/workflows/publish-releasenotes-for-twitter.yml)
+- [R: Publish Release Notes on Twitter](https://github.com/checkstyle/checkstyle/actions/workflows/release-publish-releasenotes-twitter.yml)
