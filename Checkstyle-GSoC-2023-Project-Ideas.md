@@ -41,7 +41,7 @@ In scope of this project, it is required to review all existing functionality of
 
 More details at https://github.com/checkstyle/checkstyle/issues/7427
 
-Links to similar tools: https://docs.openrewrite.org/tutorials/automatically-fix-checkstyle-violations
+Links to similar tools: https://docs.openrewrite.org/tutorials/automatically-fix-checkstyle-violations, https://github.com/solven-eu/cleanthat
 
 Ai autofix for checkstyle: https://link.springer.com/article/10.1007/s10664-021-10107-0
 
