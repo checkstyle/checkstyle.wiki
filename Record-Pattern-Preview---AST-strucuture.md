@@ -1,6 +1,30 @@
 New tokens: RECORD_PATTERN_DEF, RECORD_PATTERN_COMPONENTS
-
 sequence of sub tokens in new tokens are as it goes in file.
+
+
+existing token reusage - PATTERN_VARIABLE_DEF:
+Code: `if (bo instanceof Box b) {`
+
+AST:
+```
+`--LITERAL_IF -> if [55:13]
+    |--LPAREN -> ( [55:16]
+    |--EXPR -> EXPR [55:20]
+    |   `--LITERAL_INSTANCEOF -> instanceof [55:20]
+    |       |--IDENT -> bo [55:17]
+    |       `--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [55:31]
+    |           |--MODIFIERS -> MODIFIERS [55:31]
+    |           |--TYPE -> TYPE [55:31]
+    |           |   `--IDENT -> Box [55:31]
+    |           `--IDENT -> b [55:35]
+    |--RPAREN -> ) [55:36]
+    |--SLIST -> { [55:38]
+```
+
+------
+
+
+NEW TOKENS:
 
 ------
 
