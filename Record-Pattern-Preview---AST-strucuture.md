@@ -1,3 +1,7 @@
+New tokens: RECORD_PATTERN_DEF, RECORD_PATTERN_COMPONENTS
+
+------
+
 Code:
 `if (b instanceof Box<String>(String s))`
 AST:
