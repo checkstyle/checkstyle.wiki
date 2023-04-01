@@ -130,3 +130,43 @@ AST:
     |           `--RPAREN -> ) [82:49]
     |--RPAREN -> ) [82:50]
 ```
+
+--------
+
+Code: `case Pair<I>(final C c,@MyAnno2 I i) -> "T!";`
+
+AST:
+```
+|--LITERAL_CASE -> case [89:12]
+|   `--RECORD_PATTERN_DEF -> RECORD_PATTERN_DEF [89:17]
+|       |--MODIFIERS -> MODIFIERS [89:17]
+|       |--TYPE -> TYPE [89:17]
+|       |   |--IDENT -> Pair [89:17]
+|       |   `--TYPE_ARGUMENTS -> TYPE_ARGUMENTS [89:21]
+|       |       |--GENERIC_START -> < [89:21]
+|       |       |--TYPE_ARGUMENT -> TYPE_ARGUMENT [89:22]
+|       |       |   `--IDENT -> I [89:22]
+|       |       `--GENERIC_END -> > [89:23]
+|       |--LPAREN -> ( [89:24]
+|       |--RECORD_PATTERN_COMPONENTS -> RECORD_PATTERN_COMPONENTS [89:25]
+|       |   |--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [89:25]
+|       |   |   |--MODIFIERS -> MODIFIERS [89:25]
+|       |   |   |   `--FINAL -> final [89:25]
+|       |   |   |--TYPE -> TYPE [89:31]
+|       |   |   |   `--IDENT -> C [89:31]
+|       |   |   `--IDENT -> c [89:33]
+|       |   |--COMMA -> , [89:34]
+|       |   `--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [89:35]
+|       |       |--MODIFIERS -> MODIFIERS [89:35]
+|       |       |   `--ANNOTATION -> ANNOTATION [89:35]
+|       |       |       |--AT -> @ [89:35]
+|       |       |       `--IDENT -> MyAnno2 [89:36]
+|       |       |--TYPE -> TYPE [89:44]
+|       |       |   `--IDENT -> I [89:44]
+|       |       `--IDENT -> i [89:46]
+|       `--RPAREN -> ) [89:47]
+|--LAMBDA -> -> [89:49]
+|--EXPR -> EXPR [89:52]
+|   `--STRING_LITERAL -> "T!" [89:52]
+`--SEMI -> ; [89:56]
+``` 
