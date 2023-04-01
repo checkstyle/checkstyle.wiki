@@ -16,5 +16,5 @@ If blame does not show history when it was added, put "4.0" as it is [oldest com
 
 - [third] migration to Truth in unit tests. Are we done ? we did a lot at the end of year. Any minor refactoring is fine for students as main goal is to make sure they can operate by git/Github/builds
 
-- update test to avoid usage of not Input based testing or put a comment why it is not possible. We should come to state that pure unit test is explained by comments.
+- update tests  to use Input based testing only or put a comment why it is not possible. We should come to state that pure unit test is explained by comments.
 
