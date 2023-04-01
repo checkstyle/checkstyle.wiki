@@ -72,3 +72,59 @@ AST:
     |           `--RPAREN -> ) [70:63]
     |--RPAREN -> ) [70:64]
 ```
+
+-----
+
+Code:
+```
+if (t instanceof final Tuple(
+                 final Integer x,
+                 @MyAnno1 Integer y,
+                 final @MyAnno1 @MyAnno2 Integer z)) {
+```
+
+AST:
+```
+`--LITERAL_IF -> if [79:13]
+    |--LPAREN -> ( [79:16]
+    |--EXPR -> EXPR [79:19]
+    |   `--LITERAL_INSTANCEOF -> instanceof [79:19]
+    |       |--IDENT -> t [79:17]
+    |       `--RECORD_PATTERN_DEF -> RECORD_PATTERN_DEF [79:30]
+    |           |--MODIFIERS -> MODIFIERS [79:30]
+    |           |   `--FINAL -> final [79:30]
+    |           |--TYPE -> TYPE [79:36]
+    |           |   `--IDENT -> Tuple [79:36]
+    |           |--LPAREN -> ( [79:41]
+    |           |--RECORD_PATTERN_COMPONENTS -> RECORD_PATTERN_COMPONENTS [80:16]
+    |           |   |--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [80:16]
+    |           |   |   |--MODIFIERS -> MODIFIERS [80:16]
+    |           |   |   |   `--FINAL -> final [80:16]
+    |           |   |   |--TYPE -> TYPE [80:22]
+    |           |   |   |   `--IDENT -> Integer [80:22]
+    |           |   |   `--IDENT -> x [80:30]
+    |           |   |--COMMA -> , [80:31]
+    |           |   |--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [81:16]
+    |           |   |   |--MODIFIERS -> MODIFIERS [81:16]
+    |           |   |   |   `--ANNOTATION -> ANNOTATION [81:16]
+    |           |   |   |       |--AT -> @ [81:16]
+    |           |   |   |       `--IDENT -> MyAnno1 [81:17]
+    |           |   |   |--TYPE -> TYPE [81:25]
+    |           |   |   |   `--IDENT -> Integer [81:25]
+    |           |   |   `--IDENT -> y [81:33]
+    |           |   |--COMMA -> , [81:34]
+    |           |   `--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [82:16]
+    |           |       |--MODIFIERS -> MODIFIERS [82:16]
+    |           |       |   |--FINAL -> final [82:16]
+    |           |       |   |--ANNOTATION -> ANNOTATION [82:22]
+    |           |       |   |   |--AT -> @ [82:22]
+    |           |       |   |   `--IDENT -> MyAnno1 [82:23]
+    |           |       |   `--ANNOTATION -> ANNOTATION [82:31]
+    |           |       |       |--AT -> @ [82:31]
+    |           |       |       `--IDENT -> MyAnno2 [82:32]
+    |           |       |--TYPE -> TYPE [82:40]
+    |           |       |   `--IDENT -> Integer [82:40]
+    |           |       `--IDENT -> z [82:48]
+    |           `--RPAREN -> ) [82:49]
+    |--RPAREN -> ) [82:50]
+```
