@@ -1,5 +1,7 @@
 New tokens: RECORD_PATTERN_DEF, RECORD_PATTERN_COMPONENTS
 
+sequence of sub tokens in new tokens are as it goes in file.
+
 ------
 
 Code:
