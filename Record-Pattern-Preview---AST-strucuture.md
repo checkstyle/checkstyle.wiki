@@ -3,6 +3,7 @@ sequence of sub tokens in new tokens are as it goes in file.
 
 
 existing token reusage - PATTERN_VARIABLE_DEF:
+
 Code: `if (bo instanceof Box b) {`
 
 AST:
