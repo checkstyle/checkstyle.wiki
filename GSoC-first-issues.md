@@ -1,4 +1,4 @@
-- [first issue] fix docs to put examples for Checks.
+
 
 - [first issue] update AST docs to have examples for all tokens. add `@since` as it is our API. https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/api/TokenTypes.html , we need to review all and make exact issues.
 
