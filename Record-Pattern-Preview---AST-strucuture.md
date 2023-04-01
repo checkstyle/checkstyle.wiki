@@ -133,6 +133,69 @@ AST:
 
 --------
 
+Code: 
+```
+if (r instanceof Rectangle(
+                 ColoredPoint(Point(var x,var y),var c),
+                 var lr)) {
+```
+
+AST:
+```
+|--LITERAL_IF -> if [74:8]
+|   |--LPAREN -> ( [74:11]
+|   |--EXPR -> EXPR [74:14]
+|   |   `--LITERAL_INSTANCEOF -> instanceof [74:14]
+|   |       |--IDENT -> r [74:12]
+|   |       `--RECORD_PATTERN_DEF -> RECORD_PATTERN_DEF [74:25]
+|   |           |--MODIFIERS -> MODIFIERS [74:25]
+|   |           |--TYPE -> TYPE [74:25]
+|   |           |   `--IDENT -> Rectangle [74:25]
+|   |           |--LPAREN -> ( [74:34]
+|   |           |--RECORD_PATTERN_COMPONENTS -> RECORD_PATTERN_COMPONENTS [75:16]
+|   |           |   |--RECORD_PATTERN_DEF -> RECORD_PATTERN_DEF [75:16]
+|   |           |   |   |--MODIFIERS -> MODIFIERS [75:16]
+|   |           |   |   |--TYPE -> TYPE [75:16]
+|   |           |   |   |   `--IDENT -> ColoredPoint [75:16]
+|   |           |   |   |--LPAREN -> ( [75:28]
+|   |           |   |   |--RECORD_PATTERN_COMPONENTS -> RECORD_PATTERN_COMPONENTS [75:29]
+|   |           |   |   |   |--RECORD_PATTERN_DEF -> RECORD_PATTERN_DEF [75:29]
+|   |           |   |   |   |   |--MODIFIERS -> MODIFIERS [75:29]
+|   |           |   |   |   |   |--TYPE -> TYPE [75:29]
+|   |           |   |   |   |   |   `--IDENT -> Point [75:29]
+|   |           |   |   |   |   |--LPAREN -> ( [75:34]
+|   |           |   |   |   |   |--RECORD_PATTERN_COMPONENTS -> RECORD_PATTERN_COMPONENTS [75:35]
+|   |           |   |   |   |   |   |--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [75:35]
+|   |           |   |   |   |   |   |   |--MODIFIERS -> MODIFIERS [75:35]
+|   |           |   |   |   |   |   |   |--TYPE -> TYPE [75:35]
+|   |           |   |   |   |   |   |   |   `--IDENT -> var [75:35]
+|   |           |   |   |   |   |   |   `--IDENT -> x [75:39]
+|   |           |   |   |   |   |   |--COMMA -> , [75:40]
+|   |           |   |   |   |   |   `--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [75:41]
+|   |           |   |   |   |   |       |--MODIFIERS -> MODIFIERS [75:41]
+|   |           |   |   |   |   |       |--TYPE -> TYPE [75:41]
+|   |           |   |   |   |   |       |   `--IDENT -> var [75:41]
+|   |           |   |   |   |   |       `--IDENT -> y [75:45]
+|   |           |   |   |   |   `--RPAREN -> ) [75:46]
+|   |           |   |   |   |--COMMA -> , [75:47]
+|   |           |   |   |   `--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [75:48]
+|   |           |   |   |       |--MODIFIERS -> MODIFIERS [75:48]
+|   |           |   |   |       |--TYPE -> TYPE [75:48]
+|   |           |   |   |       |   `--IDENT -> var [75:48]
+|   |           |   |   |       `--IDENT -> c [75:52]
+|   |           |   |   `--RPAREN -> ) [75:53]
+|   |           |   |--COMMA -> , [75:54]
+|   |           |   `--PATTERN_VARIABLE_DEF -> PATTERN_VARIABLE_DEF [76:16]
+|   |           |       |--MODIFIERS -> MODIFIERS [76:16]
+|   |           |       |--TYPE -> TYPE [76:16]
+|   |           |       |   `--IDENT -> var [76:16]
+|   |           |       `--IDENT -> lr [76:20]
+|   |           `--RPAREN -> ) [76:22]
+|   |--RPAREN -> ) [76:23]
+```
+
+--------
+
 Code: `case Pair<I>(final C c,@MyAnno2 I i) -> "T!";`
 
 AST:
