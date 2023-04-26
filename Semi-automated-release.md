@@ -14,6 +14,7 @@ if changed, run manually to double check your updates.
 - [R: Update GitHub Page](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-page.yml)
 - Confirm new release at [Github](https://github.com/checkstyle/checkstyle/releases)
 - [R: New Milestone, Create issues](https://github.com/checkstyle/checkstyle/actions/workflows/release-new-milestone-and-issues-in-other-repos.yml)
+- Confirm [milestone](https://github.com/checkstyle/checkstyle/milestones)
 - [R: Upload '-all' Jar](https://github.com/checkstyle/checkstyle/actions/workflows/release-upload-all-jar.yml)
 - [R: Update GitHub.io](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-io.yml)
 - [R: Copy github.io to sourceforge.org](https://github.com/checkstyle/checkstyle/actions/workflows/release-copy-github-io-to-sourceforge.yml)
