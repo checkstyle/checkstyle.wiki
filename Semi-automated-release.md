@@ -20,4 +20,6 @@ if changed, run manually to double check your updates.
 - [R: Update GitHub.io](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-io.yml)
 - Confirm that [commit to git repo happened](https://github.com/checkstyle/checkstyle.github.io)
 - [R: Copy github.io to sourceforge.org](https://github.com/checkstyle/checkstyle/actions/workflows/release-copy-github-io-to-sourceforge.yml)
+- Confirm at [checkstyle.sourceforge.io](https://checkstyle.sourceforge.io/)
 - [R: Publish Release Notes on Twitter](https://github.com/checkstyle/checkstyle/actions/workflows/release-publish-releasenotes-twitter.yml)
+- Confirm at [Twitter](https://twitter.com/checkstyle_java)
