@@ -12,7 +12,7 @@ if changed, run manually to double check your updates.
 - [R: Release Perform](https://github.com/checkstyle/checkstyle/actions/workflows/release-maven-perform.yml)
 - code freeze is removed, we notify maintainers if there is urgency to merge something, if no urgency, better to finish up to the end. In case of problems with below steps, better to unblock merges in master branch and resolve problems without rush.
 - [R: Update GitHub Page](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-page.yml)
-- Conform new release at [Github](https://github.com/checkstyle/checkstyle/releases)
+- Confirm new release at [Github](https://github.com/checkstyle/checkstyle/releases)
 - [R: New Milestone, Create issues](https://github.com/checkstyle/checkstyle/actions/workflows/release-new-milestone-and-issues-in-other-repos.yml)
 - [R: Upload '-all' Jar](https://github.com/checkstyle/checkstyle/actions/workflows/release-upload-all-jar.yml)
 - [R: Update GitHub.io](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-io.yml)
