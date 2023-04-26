@@ -4,8 +4,6 @@ Welcome to the checkstyle wiki!
 
 [[How to run certain phases and validations]]
 
-[[Semi automated release]]
-
-[[How to make a release]]
+[[Automated release]]
 
 [[How to Generate and Analyze Pitest Reports]]
