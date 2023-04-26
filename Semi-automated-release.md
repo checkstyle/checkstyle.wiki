@@ -6,8 +6,9 @@ if changed, run manually to double check your updates.
 -------  ------
 - notify maintainers that release is starting, brief code freeze starting.
 - [R: Update xdoc with Release Notes](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-xdoc-with-releasenotes.yml)
-- Confirm [master branch commit](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
+- Confirm [master branch commit for embedded release notes](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Maven Release Prepare](https://github.com/checkstyle/checkstyle/actions/workflows/release-maven-prepare.yml)
+- Confirm [master branch commits for version bump](https://github.com/checkstyle/checkstyle/commits/master) for release notes.  
 - [R: Release Perform](https://github.com/checkstyle/checkstyle/actions/workflows/release-maven-perform.yml)
 - code freeze is removed, we notify maintainers if there is urgency to merge something, if no urgency, better to finish up to the end. In case of problems with below steps, better to unblock merges in master branch and resolve problems without rush.
 - [R: Update GitHub Page](https://github.com/checkstyle/checkstyle/actions/workflows/release-update-github-page.yml)
