@@ -2,6 +2,7 @@ Steps:
 - Verify CI. Verify that all CI are green, all CI badges should be green - [[https://github.com/checkstyle/checkstyle]]
 - Next version. Review all changes in [Release notes](https://github.com/checkstyle/checkstyle/actions/workflows/releasenotes-gen.yml) for release notes and if where typos in issue titles - fix them.
 if changed, run manually to double check your updates. If notes generation failed, fix it.
+- recheck queue of GitHub actions, if long queue - cancel all. It will help to make release execution quick. All PRs can rebase after release so CI will re-execute, no need to return them after release.
 
 -------  ------
 - [R: Release](https://github.com/checkstyle/checkstyle/actions/workflows/release.yml)
