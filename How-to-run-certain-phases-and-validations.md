@@ -3,6 +3,14 @@
 mvn clean verify
 ```
 
+### How to run all validations for not EN locale:
+use existing/installed on your local "en" locale, to get all installed locales use `locale -a`
+```
+export LC_ALL=en_US.utf8
+mvn clean verify
+```
+
+
 ### How to generate all binaries (and ".......-all.jar"  too):
 ```
 mvn clean package -Passembly
