@@ -1,4 +1,4 @@
-Hi student!
+Hi contributor!
 
 Thanks for your interest in our project, Checkstyle. We appreciate that you connected us to help in resolving of our GSoC ideas.
 
