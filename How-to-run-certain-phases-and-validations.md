@@ -1,3 +1,8 @@
+### English locale for build
+
+If your locale if not English, before any phase that executes checkstyle junit test, run in terminal: 
+`export LC_ALL=en_US.utf8`
+
 ### How to run all validations:
 ```
 mvn clean verify
@@ -52,3 +57,9 @@ Report location will be `target/site/jacoco/index.html`
 ### How to run Sevntu checks
 
 `mvn clean compile checkstyle:check@sevntu-checkstyle-check`
+
+
+### Setup IDEA for execution of test in English locale
+
+![image](https://github.com/checkstyle/checkstyle/assets/812984/7557b2e0-4a5c-4c2a-9ffb-56a24c2b944b)
+
