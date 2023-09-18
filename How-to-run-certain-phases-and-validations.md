@@ -61,5 +61,6 @@ Report location will be `target/site/jacoco/index.html`
 
 ### Setup IDEA for execution of test in English locale
 
+Set `LC_ALL=en_US.utf8` in "Environment variables" of test execution config.
 ![image](https://github.com/checkstyle/checkstyle/assets/812984/7557b2e0-4a5c-4c2a-9ffb-56a24c2b944b)
 
