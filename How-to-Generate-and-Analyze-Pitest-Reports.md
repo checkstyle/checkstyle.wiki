@@ -2,6 +2,8 @@
 
 PIT is a state of the art **mutation testing** system, providing **gold standard test coverage** for Java and the jvm. It's fast, scalable and integrates with modern test and build tooling. Visit https://pitest.org/ and https://pitest.org/quickstart/mutators/ for more information.
 
+There is way to export mutation in bytecode - https://github.com/pitest/export-plugin
+
 [How to get list of pitest profiles](#how-to-get-list-of-pitest-profiles)
 
 [How to generate pit report](#how-to-generate-pit-report)
