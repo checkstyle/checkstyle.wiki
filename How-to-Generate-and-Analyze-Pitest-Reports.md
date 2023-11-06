@@ -1,6 +1,7 @@
 # Pitest
 
 PIT is a state of the art **mutation testing** system, providing **gold standard test coverage** for Java and the jvm. It's fast, scalable and integrates with modern test and build tooling. Visit https://pitest.org/ and https://pitest.org/quickstart/mutators/ for more information.
+Good details on how to deal with pitest mutations in checkstyle is described at https://github.com/checkstyle/checkstyle/issues/12341
 
 There is way to export mutation in bytecode - https://github.com/pitest/export-plugin ([export hack from our team](https://github.com/hcoles/pitest/compare/master...Vyom-Yadav:pitest:minorMod))
 
