@@ -1,6 +1,6 @@
 Hi contributor!
 
-Thanks for your interest in our project, Checkstyle. We appreciate that you connected us to help in resolving of our GSoC ideas.
+Thanks for your interest in our project, Checkstyle. We appreciate that you connected us to help in resolving of our issues in tracker or GSoC ideas.
 
 Before you send us your proposal and before we start discussion of details on any of tasks, you need to prove your experience in technologies that we use (java, maven, .....).
 We do not trust your CV.
