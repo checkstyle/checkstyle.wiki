@@ -46,6 +46,16 @@ Report will printed in terminal output
 mvn clean compile antrun:run@ant-phase-verify
 ```
 
+### How to generate forbiddenapis report:
+```
+mvn clean compile test-compile forbiddenapis:testCheck@forbiddenapis-test
+```
+
+### How to run one or few tests:
+```
+mvn clean test -Dtest=XdocsPagesTest,XdocsJavaDocsTest
+```
+
 ### How to generate UT coverage report
 Generate HTML report (ATTENTION: "clean" is required to avoid strange reports !!! always do it!):
 ```
