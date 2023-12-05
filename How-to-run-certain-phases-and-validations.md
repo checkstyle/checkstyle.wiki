@@ -54,6 +54,7 @@ mvn clean compile test-compile forbiddenapis:testCheck@forbiddenapis-test
 ### How to run one or few tests:
 ```
 mvn clean test -Dtest=XdocsPagesTest,XdocsJavaDocsTest
+mvn clean test -Dtest=CheckerTest#testDestroy
 ```
 
 ### How to generate UT coverage report
