@@ -1,3 +1,4 @@
+* [Java 21 Language Feature Support](#project-name-java-21-language-feature-support)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
@@ -9,7 +10,6 @@
 * [Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config](#project-name-update-google-style-config-to-most-recent-content-of-style-guide-and-resolve-known-issues-with-modules-that-are-in-such-config)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Resolving violations from CheckerFramework](#todo)
-* [JDK 21 Syntax support](#todo)
 
 Medium size projects:
 
@@ -19,6 +19,22 @@ Medium size projects:
 
 ***
 
+### Project Name: Java 21 Language Feature Support
+
+**Skills required**: intermediate Java, research
+
+**Project type**: new feature implementation
+
+**Project goal**: Support static analysis of Java 21 language features
+
+**Project size**: large
+
+**Mentors**: Nick Mancuso, Roman Ivanov
+
+**Description**:
+Developers are enthusiastic about leveraging Java's latest language features, which offer more powerful, declarative, and expressive code; these features include [unnamed variables](https://openjdk.org/jeps/443), [record patterns](https://openjdk.org/jeps/440), and [string templates](https://openjdk.org/jeps/430). However, Checkstyle currently lacks robust support for these features. This project aims to bridge this gap by updating existing checks and potentially introducing new ones to ensure thorough coverage of Java 21 syntax and conventions proposed by the JEPs associated with these language advancements. The objective is to deliver comprehensive support for the new language features through revising check modules, exhaustive testing, and detailed documentation updates. This effort not only aligns Checkstyle with cutting-edge best practices in the Java community but also contributes to the project's ongoing evolution.
+
+***
 
 ### Project Name: Auto-fix Module
 
