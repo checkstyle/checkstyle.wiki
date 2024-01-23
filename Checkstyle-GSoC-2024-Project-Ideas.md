@@ -1,4 +1,5 @@
 * [Java 21 Language Feature Support](#project-name-java-21-language-feature-support)
+* [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
@@ -7,7 +8,6 @@
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Improvements for Web site.
 ](#todo)
-* [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 
