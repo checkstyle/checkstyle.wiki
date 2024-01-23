@@ -14,7 +14,7 @@
 Medium size projects:
 
 * [Internal Tooling for Regression Testing](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
-* [Pitest Resolution final phase](#project-name-pitest-resolution)
+* [Enhance Mutation Testing Coverage](#project-name-pitest-resolution)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Automated Website Generation](#project-name-automated-website-generation)
 
@@ -291,11 +291,11 @@ automation, including the generation of configurations directly from the check m
 
 ***
 
-### Project Name: Pitest Resolution
+### Project Name: Enhance Mutation Testing Coverage
 
-**Project type**: Resolving outstanding Pitest Issues
+**Project goal**: reduce technical debt and improve code quality
 
-**Project goal**: to enforce quality and reduce technical debt
+**Skills required**: Java, basic understanding of testing principles
 
 **Project size**: medium
 
@@ -303,15 +303,20 @@ automation, including the generation of configurations directly from the check m
 
 **Description**:
 
-Checkstyle recently introduced a number of new [mutators](https://pitest.org/quickstart/mutators/) to our mutation testing suite, powered by  [pitest](https://pitest.org/). PIT is a state of the art mutation testing system, providing gold standard test coverage for Java and the jvm. Mutation testing ensures that we consider all conditions possible in our code (and even the removal of such code), helping to ensure that our code and tests are up to the highest standards. As we add new mutators, we use our own suppression system to help manage pitest violations.
+Checkstyle has recently enriched its mutation testing suite with a set of
+new [mutators](https://pitest.org/quickstart/mutators/) powered by [pitest](https://pitest.org/), a state-of-the-art
+mutation testing system renowned for providing gold standard test coverage in Java and the JVM. This project focuses on
+a meticulous review of suppressions employed within Checkstyle to manage pitest violations, aiming to identify
+opportunities for new tests or adjustments to existing ones that can effectively resolve these suppressions. The
+objective is to ensure the continued functional soundness of the code, potentially involving a deep dive into module
+logic to facilitate test identification and contribute to the resolution of suppression-related issues.
 
-For this project, Checkstyle needs these suppressions reviewed to identify if any new tests or test input can be identified to resolve them and show the code is still functionally sound. This may require diving into the logic of the modules to either assist in identifying with a test or leading to resolution on what to do with the suppression.
+**Deliverables**:
 
-**Helpful Links**:
- - [pitest homepage](https://pitest.org/)
- - [thought process example in working pitest](https://github.com/checkstyle/checkstyle/issues/7797)
- - [example pitest resolved issue](https://github.com/checkstyle/checkstyle/issues/7922)
- - [tool assisting with test case discovery](https://github.com/checkstyle/contribution/tree/master/checkstyle-tester#checkstyle-pitest-regression)
+- Review of existing suppressions of pitest survivals
+- New tests or improvements to existing tests
+- Resolution of 100% of existing suppressions
+- Documentation, including examples
 
 ***
 
