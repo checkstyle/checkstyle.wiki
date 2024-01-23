@@ -9,7 +9,7 @@
 ](#todo)
 * [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
-* [Resolving violations from CheckerFramework](#todo)
+* [Extend Checker Framework Integration](#todo)
 
 Medium size projects:
 
@@ -411,4 +411,29 @@ We need to invest focus on parsing of patch files to get more precise location o
 
 As proof of success for this project, it is required to get some open source project onboard to use checkstyle and this new feature. It would be good to try collaborate one more time with Guava project or we can ask our friends in Eclipse-CS or Spring or Hbase project.
 
+***
+
+### Project Name: Extend Checker Framework Integration
+
+**Skills required**: Java, basic understanding of testing principles, basic understanding of Java type system
+
+**Project goal**: Further usage of Checker Framework and increase internal knowledge base
+
+**Project size**: large or medium
+
+**Mentors**: Nick Mancuso, Roman Ivanov
+
+**Description**:
+
+The goal of this project is to advance the integration of the [Checker Framework](https://checkerframework.org/) into our existing codebase, enhancing
+code quality, correctness, and maintainability. In addition to refining the setup already present in our build, the
+project will focus on incorporating the Checker Framework's type system into key components of our code and creating
+comprehensive documentation and best practices to guide developers in utilizing the framework effectively.
+
+**Deliverables**:
+
+- Integrate Checker type system with codebase
+- Refine existing build
+- Develop internal documentation about our usage of Checker
+- Provides examples, guidelines and best practices for developers to follow
 
