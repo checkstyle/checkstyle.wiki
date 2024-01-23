@@ -227,26 +227,36 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 ***
 
 
-### Project Name: Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
+### Project Name: Automated Website Generation
 
-**Skills required**: intermediate Java 
+**Skills required**: Java, basic understanding of testing principles, technical writing, continuous integration
 
-**Project type**:  creation of new functionality
-
-**Project goal**: organize documentation and automate its maintenance 
+**Project goal**: organize documentation and automate its maintenance
 
 **Project size**: medium
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
 **Description**:
-Checkstyle is an active project. Our user base is always requesting existing functionality to be expanded and adding brand new features. As these features are added to the core Checkstyle project, documentation must be updated to notify users not involved in the request of its existence. Some changes can drastically change the default behavior of a module. Documentation becomes extremely important to help users understand how our modules work and can be configured to fit each unique persons’ needs without looking at the source behind the scenes.
 
-Documentation is mostly a manual process and it is easy to miss updating it during the fix workflow. Missing documentation on functionality can be missed for years as users can only go by documentation to know what exists. Even if it is caught and tried to be added, some contributors are not aware of our best practices when it comes to writing said documentation.
+This project is designed to tackle the persistent challenge of
+maintaining accurate and current documentation in our dynamic development environment. Acknowledging the limitations of
+manual documentation processes, this initiative introduces automation to streamline content creation, with a focus on
+ensuring consistent formats and robust verification checks. The project's goal is to provide users with reliable,
+standardized, and regularly updated information while equipping contributors with templates and automated tools to
+simplify the incorporation of details for new modules. By elevating documentation practices, this project aligns with
+industry best practices, fostering clarity for both users and contributors within the Checkstyle project.
 
-We want to automate most of our documentation creation to help avoid the manual processes in creating it. Automation will ensure all documentation for Checkstyle follows a strict standard that we define. Not only ensuring all configurable options are documented, it will help detect if current examples of usage are enough or if more are needed. It will ensure examples provided are valid, compilable if Java, and that it will or will not produce the violations for the configuration and check being described. For any new modules added, it will print out a template for the contributor to follow and fill in the required information specific to that check, like descriptions.
+**Deliverables**:
 
-As part of this project, students must ensure all documentation verification pass for existing documentation and generation of xdoc/html content done automatically and do not need manual updates.
+- Reusage of xdoc templates model that we already have.
+- Introduction of description macros that would take content from javadoc of module   
+- Resolution of edge cases in documentation generation
+- Extend and make consistent all check usage examples
+- Reduce/eliminate manual documentation updates for examples
+- Introduce checks to ensure that all configuration options are covered in examples
+- Moving website generation logic to separate project to avoid extra classes and dependencies in checkstyle jar artifact.
+- HTML Enhancements for our website to ease navigation and user experience 
 
 
 ### Project Name: Regression Testing Tool and HTML Report Generator for Pull Requests
