@@ -260,7 +260,7 @@ industry best practices, fostering clarity for both users and contributors withi
 - HTML Enhancements for our website to ease navigation and user experience 
 
 
-### Project Name: 
+### Project Name: Internal Tooling for Regression Testing
 
 **Skills required**: Java, Groovy, BASH, continuous integration, basic understanding of testing principles
 
