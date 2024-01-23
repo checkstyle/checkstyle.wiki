@@ -419,7 +419,7 @@ As proof of success for this project, it is required to get some open source pro
 
 **Project goal**: Further usage of Checker Framework and increase internal knowledge base
 
-**Project size**: large or medium
+**Project size**: large
 
 **Mentors**: Nick Mancuso, Roman Ivanov
 
