@@ -9,7 +9,7 @@
 ](#todo)
 * [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
-* [Extend Checker Framework Integration](#todo)
+* [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 
 Medium size projects:
 
