@@ -258,6 +258,7 @@ industry best practices, fostering clarity for both users and contributors withi
 - Moving website generation logic to separate project to avoid extra classes and dependencies in checkstyle jar artifact.
 - HTML Enhancements for our website to ease navigation and user experience 
 
+***
 
 ### Project Name: Internal Tooling for Regression Testing
 
