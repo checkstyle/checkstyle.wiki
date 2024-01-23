@@ -27,7 +27,7 @@ Medium size projects:
 
 **Project size**: large
 
-**Mentors**: Nick Mancuso, Roman Ivanov
+**Mentors**: Nick Mancuso, Roman Ivanov, Vyom Yadav, Andrei Paikin
 
 **Description**:
 
@@ -60,7 +60,7 @@ cutting-edge best practices in the Java community but also contributes to the pr
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler, Vyom Yadav 
+**Mentors**: Roman Ivanov, Baratali Izmailov, Vyom Yadav 
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -93,7 +93,7 @@ Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Baratali Izmailov
+**Mentors**: Roman Ivanov, Baratali Izmailov, Ruslan Diachenko
 
 **Description**:
 
@@ -125,7 +125,7 @@ Results of the project:
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Pavel Bludov
+**Mentors**: Roman Ivanov, Andrei Paikin
 
 **Description**:
 
@@ -158,7 +158,7 @@ Results of the project:
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Pavel Bludov, Vyom Yadav
+**Mentors**: Roman Ivanov, Baratali Izmailov, Vyom Yadav
 
 **Description**:
 
@@ -185,7 +185,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Pavel Bludov
+**Mentors**: Roman Ivanov, Baratali Izmailov
 
 **Description**:
 
@@ -327,7 +327,7 @@ logic to facilitate test identification and contribute to the resolution of supp
 
 **Project size**: medium
 
-**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
+**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav, Richard Veach
 
 **Description**:
 
@@ -364,7 +364,7 @@ facilitate this transition.
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov, Richard Veach
+**Mentors**: Roman Ivanov, Vyom Yadav, Andrei Paikin
 
 **Description**:
 
@@ -401,7 +401,7 @@ google_checks.xml, we can conduct comprehensive validations over input files, pr
 
 **Project size**: large
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Ruslan Diachenko
 
 **Description**:
 Introducing Checkstyle to a project can be a challenging and NOT an easy job, especially when a project has massive amount of code, very active in development, and there are no resources to start a new process of code cleanup. It may require an extensive effort, especially when there is legacy code from previous contributors that becomes a monotonous job, that everyone tries to avoid. It is easy to say how code should look like, but may be hard to actually enforce rules in existing codebase.
