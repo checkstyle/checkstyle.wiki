@@ -21,9 +21,7 @@ Medium size projects:
 
 ### Project Name: Java 21 Language Feature Support
 
-**Skills required**: intermediate Java, research
-
-**Project type**: new feature implementation
+**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
 
 **Project goal**: Support static analysis of Java 21 language features
 
@@ -32,7 +30,23 @@ Medium size projects:
 **Mentors**: Nick Mancuso, Roman Ivanov
 
 **Description**:
-Developers are enthusiastic about leveraging Java's latest language features, which offer more powerful, declarative, and expressive code; these features include [unnamed variables](https://openjdk.org/jeps/443), [record patterns](https://openjdk.org/jeps/440), and [string templates](https://openjdk.org/jeps/430). However, Checkstyle currently lacks robust support for these features. This project aims to bridge this gap by updating existing checks and potentially introducing new ones to ensure thorough coverage of Java 21 syntax and conventions proposed by the JEPs associated with these language advancements. The objective is to deliver comprehensive support for the new language features through revising check modules, exhaustive testing, and detailed documentation updates. This effort not only aligns Checkstyle with cutting-edge best practices in the Java community but also contributes to the project's ongoing evolution.
+
+Developers are enthusiastic about leveraging Java's latest language features, which offer more powerful, declarative,
+and expressive code; these features
+include [unnamed variables](https://openjdk.org/jeps/443), [record patterns](https://openjdk.org/jeps/440),
+and [string templates](https://openjdk.org/jeps/430). However, Checkstyle currently lacks robust support for these
+features. This project aims to bridge this gap by updating existing checks and potentially introducing new ones to
+ensure thorough coverage of Java 21 syntax and conventions proposed by the JEPs associated with these language
+advancements. The objective is to deliver comprehensive support for the new language features through revising check
+modules, exhaustive testing, and detailed documentation updates. This effort not only aligns Checkstyle with
+cutting-edge best practices in the Java community but also contributes to the project's ongoing evolution.
+
+**Deliverables**:
+
+- Analysis of new language features and possible Java parser update to support new features 
+- Analysis of possible static analysis coverage (new Checks) for new language features
+- Updates in existing Checks to ensure no false positives and negatives for new language features
+- Documentation improvements
 
 ***
 
