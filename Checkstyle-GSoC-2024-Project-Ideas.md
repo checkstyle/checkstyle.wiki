@@ -1,3 +1,4 @@
+Large size projects:
 * [Java 21 Language Feature Support](#project-name-java-21-language-feature-support)
 * [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Auto-fix Module](#project-name-auto-fix-module)
