@@ -16,6 +16,7 @@ Medium size projects:
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
 * [Pitest Resolution final phase](#project-name-pitest-resolution)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
+* [Automated Website Generation](#project-name-automated-website-generation)
 
 ***
 
