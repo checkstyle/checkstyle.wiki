@@ -7,7 +7,7 @@
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Improvements for Web site.
 ](#todo)
-* [Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config](#project-name-refine-google-style-guide-implementation)
+* [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Resolving violations from CheckerFramework](#todo)
 
