@@ -322,7 +322,7 @@ logic to facilitate test identification and contribute to the resolution of supp
 
 ### Project Name: Eliminate Maven Plugin Usage
 
-**Skills required**: basic Java, Shell, Groovy
+**Skills required**: Java, Groovy, Maven
 
 **Project goal**: remove all usages of maven-checkstyle-plugin in our tools
 
@@ -332,9 +332,20 @@ logic to facilitate test identification and contribute to the resolution of supp
 
 **Description**:
 
-Checkstyle is a library used by many other tools. We have become too dependent on another tool, [maven-checkstyle-plugin](https://maven.apache.org/plugins/maven-checkstyle-plugin/), that we use in continuous integration testing and regression testing. This reliance continues to prevent Checkstyle to release breaking changes to our project as this also breaks all the usage in our testing. This has constantly requires us to do work arounds to not disturb our connection and reliance on maven-checkstyle-plugin.
+Checkstyle serves as a widely used library across various tools, with a notable dependency on
+the [maven-checkstyle-plugin](https://maven.apache.org/plugins/maven-checkstyle-plugin/) for continuous integration and
+regression testing. However, this reliance on an external tool has restricted our ability to introduce breaking changes
+to the Checkstyle project, given the potential disruptions it causes in testing. Consequently, we've had to implement
+workarounds to maintain the connection and dependence on the maven-checkstyle-plugin. To foster autonomy and minimize
+dependencies, Checkstyle is undertaking efforts to break away from this plugin and shift towards relying solely on tools
+under our maintenance. The list of connected issues below outlines specific areas that require modification to
+facilitate this transition.
 
-Checkstyle needs to break away and really only rely on tools we maintain. Below is a list of connected issues which detail some of the areas that need to change in order to break away from this plugin.
+**Deliverables**:
+
+ - Remove all usages of maven-checkstyle-plugin in our tools
+ - Update documentation to reflect changes
+ - Update build, CI, and regression testing to use internal tools exclusively
 
 **Connected Issues**:
  - [Launch/Diff Groovy should remove use of maven-checkstyle-plugin](https://github.com/checkstyle/contribution/issues/273)
