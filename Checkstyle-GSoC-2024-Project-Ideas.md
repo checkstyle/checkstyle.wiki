@@ -13,7 +13,7 @@
 
 Medium size projects:
 
-* [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
+* [Internal Tooling for Regression Testing](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
 * [Pitest Resolution final phase](#project-name-pitest-resolution)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Automated Website Generation](#project-name-automated-website-generation)
@@ -260,13 +260,11 @@ industry best practices, fostering clarity for both users and contributors withi
 - HTML Enhancements for our website to ease navigation and user experience 
 
 
-### Project Name: Regression Testing Tool and HTML Report Generator for Pull Requests
+### Project Name: 
 
-**Skills required**: basic Java, or Shell, or Groovy, or Scala; basic understanding of testing principles
+**Skills required**: Java, Groovy, BASH, continuous integration, basic understanding of testing principles
 
-**Project type**: creation of testing tools
-
-**Project goal**: to enforce quality and ease new Rule implementation to project
+**Project goal**: 
 
 **Project size**: medium
 
@@ -274,29 +272,22 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Description**:
 
-Checkstyle needs a tool that will handle check regression testing based on the changes in a given pull request. The tool will need to identify which check modules were changed in the pull request in order to test them and ensure that we do not introduce bugs or lose functionality. Based on which check modules have been changed in the pull request, the tool should generate testing configurations (checkstyle configuration files) and regression test the code in the pull request against the master branch of Checkstyle on a list of projects. Then, a check regression report (showing differences of violations, if any) needs to be generated and shared in the pull request.
+Checkstyle requires a dedicated tool for handling check regression testing based on changes in a pull request. This tool
+must intelligently identify which check modules were altered in the pull request to conduct targeted testing, ensuring
+the avoidance of bugs or loss of functionality. It should dynamically generate testing configurations (checkstyle
+configuration files) based on the modified check modules and perform regression tests on the pull request code against
+the master branch of Checkstyle across a specified project list. Subsequently, the tool should generate a comprehensive
+check regression report, highlighting any differences in violations, and seamlessly share it within the pull request.
+While there may be manually prepared configuration chunks for each module, the project emphasizes the need for full
+automation, including the generation of configurations directly from the check modules themselves.
 
-Each module could have set of manually prepared configuration chunks that should be used if that module was changed;
-however, full automation is highly desirable, i.e. generation of configurations from the check module itself.
+**Deliverables**:
 
-**Base Repo**: https://github.com/checkstyle/regression-tool
-
-**Proof of necessity**:
- - [issues on github as request for new validations ](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue+is%3Aopen+%22New+Check%22)
- - [mail-list thread that describes reason of temporal moratorium on new Rules in Checkstyle](https://groups.google.com/forum/#!topic/checkstyle-devel/JbhfiiSqKsQ)
- - [official sandbox project with about 40 additional Rules](https://github.com/sevntu-checkstyle/sevntu.checkstyle)
- - [validation ideas that would be good to borrow from Groovy experience](https://github.com/checkstyle/checkstyle/wiki/CodeNark-vs-Checkstyle-checks)
- - Custom Rules for Checkstyle by users:
-   - [1](https://github.com/sschaef/checkstyle-teaching)
-   - [2](https://github.com/Adobe-Consulting-Services/checkstyle-osgi-checks)
-   - [3](https://github.com/sschaef/checkstyle-teaching)
-   - [4](https://github.com/jboss-soa-qa/checkstyle-extension)
-   - [5](https://github.com/shyiko/checkstyle-nonstandard)
-   - [6](https://github.com/uw-loci/loci-checkstyle)
-   - [7](https://github.com/hornetq/hornetq-checkstyle-checks)
- - [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/)
- - [wiki page with ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-diff-report-genertion-service)
- - [link to issues that are created base on discussions in the team](https://github.com/checkstyle/contribution/issues)
+- Internal tool for determining changed modules
+- Internal tool for generating check configurations
+- Integration testing
+- Integration of new tools with existing report generation system
+- Documentation, including examples
 
 ***
 
