@@ -350,9 +350,9 @@ Checkstyle needs to break away and really only rely on tools we maintain. Below 
 
 ***
 
-### Project Name: Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config
+## Project Name: Refine Google Style Guide Implementation
 
-**Skills required**: basic Java
+**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
 
 **Project goal**: improve quality of google style guide implementation
 
@@ -362,12 +362,25 @@ Checkstyle needs to break away and really only rely on tools we maintain. Below 
 
 **Description**:
 
-Checkstyle already have good implementation of [Google style](https://github.com/google/styleguide/commits/gh-pages/javaguide.html).
-We have [coverage page](https://checkstyle.org/google_style.html) that describe what version of style we support. We need to review all changes like [this](https://github.com/google/styleguide/commit/49488412b2f59843fce2433bd834a3fd9700604e) in Google style guide and update config of Checks to support what is described. Additionally we need to resolve defects and problems that are reported by our users about mismatch of style guide. Conceptually all issues that are reported for Modules/Checks that are present in [Google Style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) need to be reviewed, labeled by be easily searched by filter below and fixed. We need to refactor our integration test for style to have test by chapter from guideline, not a per module. If we map chapter requirements to set of modules, we need to load them from google_checks.xml and run then together over Input file and show final result of validation. 
+Checkstyle boasts a robust implementation of
+the [Google style](https://github.com/google/styleguide/commits/gh-pages/javaguide.html), well-documented on
+our [coverage page](https://checkstyle.org/google_style.html) specifying the supported style version. To maintain
+alignment with updates in the Google style guide, we aim to systematically review changes such
+as [this commit](https://github.com/google/styleguide/commit/49488412b2f59843fce2433bd834a3fd9700604e) and adapt our
+Checks configuration accordingly. Addressing reported defects and user issues regarding style guide mismatches is
+pivotal. All concerns reported for Modules/Checks present in
+the [Google Style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml)
+will be thoroughly reviewed, appropriately labeled for easy filtration, and promptly rectified. Conceptually, a
+refactoring of our integration tests is imperative; transitioning from a per-module approach to a chapter-wise testing
+methodology aligned with the guideline structure. By mapping chapter requirements to sets of modules loaded from
+google_checks.xml, we can conduct comprehensive validations over input files, presenting a consolidated result.
 
+**Deliverables**:
 
-**Connected Issues**:
- - [Label issue for now but there more in issue tracker to be labeled](https://github.com/checkstyle/checkstyle/labels/google%20style)
+- Review and update Google Style config to most recent content of style guide
+- Resolve known issues with modules/checks
+- Refactor integration tests to be chapter-wise
+- Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
 
 
 ***
