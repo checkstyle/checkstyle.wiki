@@ -77,6 +77,14 @@ Ai autofix for checkstyle: https://link.springer.com/article/10.1007/s10664-021-
 
 Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff-13e277cb135ea2a474dad0b4ac46b5cb020f9c03a2eb6676b15de010f8aec369R549 
 
+**Deliverables**:
+- selection of existing library that will do code modification or making our own implementation
+- defining api for triggering code changes
+- selection of Checks that can produce violations that are auto fixable
+- implementation of auto fix for selected Checks
+- find a model to avoid conflicts of auto fixes
+
+
 ***
 
 
@@ -111,6 +119,9 @@ Results of the project:
 
 **Prove of necessity**: we have a number of PRs where contributors put new methods at any possible place in a class but better place is close to first usage. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
 
+**Deliverables**:
+- regular checkstyle Module that does validation of code
+- analytical report that proves reason why default values for Check parameters are selected  
 
 ***
 
