@@ -1,4 +1,4 @@
-Large size projects:
+
 * [Java 21 Language Feature Support](#project-name-java-21-language-feature-support)
 * [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Auto-fix Module](#project-name-auto-fix-module)
@@ -10,7 +10,7 @@ Large size projects:
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 
-Medium size projects:
+
 
 * [Internal Tooling for Regression Testing](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
