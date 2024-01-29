@@ -113,15 +113,12 @@ First step is already done by our team, we created a web service that already ca
 
 As a second step it is required to use a matrix of distances between methods and optimize it by some empiric algorithm to allow user define expected model of class by arguments. This will allow to use this algorithm as a Check to enforce code structure automatically during build time.
 
-Results of the project:
-- article with all details of analysis and algorithm details;
-- new Checkstyle's Check with optimization algorithm to share the algorithm with whole java community.
-
 **Prove of necessity**: we have a number of PRs where contributors put new methods at any possible place in a class but better place is close to first usage. [Example #1](https://github.com/checkstyle/checkstyle/pull/2845#issuecomment-176775813), [Example #2](https://github.com/checkstyle/checkstyle/pull/1518#issuecomment-137070056), [Example #3](https://github.com/checkstyle/checkstyle/pull/1228#issuecomment-113699926), ....
 
 **Deliverables**:
-- regular checkstyle Module that does validation of code
+- new Checkstyle's Check with optimization algorithm to share the algorithm with whole java community.
 - analytical report that proves reason why default values for Check parameters are selected  
+- article with all details of analysis and algorithm details;
 
 ***
 
@@ -147,11 +144,13 @@ This will help team members be independent on IDE choice but at the same time ke
 
 Main focus of this project is the analysis of formatting abilities of IDEs (indentation, imports order, declaration order, separator/operator wrap, .....) . Update existing Checkstyle Rules to be able to work in the similar and non-conflicting way.
 
-Results of the project:
+**Deliverables**:
 - create configuration for IDEs for Checkstyle project to let Checkstyle team use it and auto-format code to conform with checkstyle_check.xml file that is used by Continuous Integration.
 - create Checkstyle config that follows default Eclipse formatting + inspection rules
 - create Checkstyle config that follows default IntelliJ IDEA formatting + inspection rules
 - create Checkstyle config that follows default NetBeans formatting + inspection rules
+- Deep refactoring of Indentation Check to fix its numerous problems. 
+
 
 **Prove of necessity**: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
@@ -182,6 +181,9 @@ During the project it is required to review both documents in detail and prove p
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open); [results of open survey](https://www.surveymonkey.com/results/SM-8MYVFYL7/); [request from users for Openjdk coverage support](https://github.com/checkstyle/checkstyle/issues/6490).
 
+**Deliverables**:
+- embedded config file with all modules that are required for coverage
+- html page that explains how each paragraph in style guide is covered by Checkstyle 
 
 
 ***
@@ -204,6 +206,7 @@ Project will mainly be focusing on automation of [Documentation Comments (javado
 
 Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
 
+**Deliverables**:
 The result of this project will be a configuration file with the maximum possible coverage of Comment style guide. Report should look like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
 If there will be time left we can focus on coverage of guidelines from https://blog.joda.org/2012/11/javadoc-coding-standards.html
 
@@ -234,6 +237,13 @@ Features of existing spell-checkers need to be analyzed -
 [Eclipse Spelling](http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-36.htm). 
 There are numbers of open-source projects that do spell-check. It is ok to reuse them if license is compatible. Examples: https://code.google.com/archive/p/bspell/ , http://www.softcorporation.com/products/spellcheck/, ...
 https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codespell-project/codespell
+
+**Deliverables**:
+- regular Checkstyle module that does validation
+- such module should be applied to all sources of our Code
+- disablement of shell based implemnetation of spellcheck in our project for java sources.
+- documentation on how to use module
+
 
 ***
 
@@ -428,6 +438,11 @@ checkstyle violations are still going beyond changed code that creates avalanche
 We need to invest focus on parsing of patch files to get more precise location of changes and be able skip violation if fix for it goes outside of changed lines. For example: user changing line wrapping of long signature of method and we should not demand decreasing of amount of parameters or fixing names, as this will trigger changes in other part of code.
 
 As proof of success for this project, it is required to get some open source project onboard to use checkstyle and this new feature. It would be good to try collaborate one more time with Guava project or we can ask our friends in Eclipse-CS or Spring or Hbase project.
+
+**Deliverables**:
+- new Filter in Chekstyle that is applied to our code base.
+- documentation on how to use new filter.
+- apply filer to eclpse-cs project to work on each update (address feedback from usage). 
 
 ***
 
