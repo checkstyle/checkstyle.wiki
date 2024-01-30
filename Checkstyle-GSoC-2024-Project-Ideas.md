@@ -1,5 +1,5 @@
 
-* [Java 21 Language Feature Support](#project-name-java-21-language-feature-support)
+* [Java 21 Language Feature Support](#project-name-java-21-language-features-support)
 * [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
@@ -19,7 +19,7 @@
 
 ***
 
-### Project Name: Java 21 Language Feature Support
+### Project Name: Java 21 Language Features Support
 
 **Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
 
