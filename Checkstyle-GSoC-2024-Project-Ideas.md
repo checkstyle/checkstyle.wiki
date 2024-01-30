@@ -12,7 +12,7 @@
 
 
 
-* [Internal Tooling for Regression Testing](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
+* [Internal Tooling for Regression Testing](#project-name-internal-tooling-for-regression-testing)
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Automated Website Generation](#project-name-automated-website-generation)
