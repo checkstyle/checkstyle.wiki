@@ -7,3 +7,5 @@ Welcome to the checkstyle wiki!
 [[Automated release]]
 
 [[How to Generate and Analyze Pitest Reports]]
+
+Web CLI: https://rveach.no-ip.org/checkstyle/checkstyle.php
