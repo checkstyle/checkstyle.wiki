@@ -25,7 +25,9 @@
 
 **Project goal**: Support static analysis of Java 21 language features
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Nick Mancuso, Roman Ivanov, Vyom Yadav, Andrei Paikin
 
@@ -58,7 +60,9 @@ cutting-edge best practices in the Java community but also contributes to the pr
 
 **Project goal**: implement new module, test it on real projects
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Baratali Izmailov, Vyom Yadav 
 
@@ -99,7 +103,9 @@ Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff
 
 **Project goal**: to make quality practices automated and publicly available.
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Baratali Izmailov, Ruslan Diachenko
 
@@ -131,7 +137,9 @@ As a second step it is required to use a matrix of distances between methods and
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Andrei Paikin
 
@@ -166,7 +174,9 @@ Main focus of this project is the analysis of formatting abilities of IDEs (inde
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Baratali Izmailov, Vyom Yadav
 
@@ -196,7 +206,9 @@ During the project it is required to review both documents in detail and prove p
 
 **Project goal**: to make well-known quality practices publicly available.
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Baratali Izmailov
 
@@ -223,7 +235,9 @@ If there will be time left we can focus on coverage of guidelines from https://b
 
 **Project goal**: implement spell checking for java code for all identifiers .
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Andrei Paikin
 
@@ -254,7 +268,9 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Project goal**: organize documentation and automate its maintenance
 
-**Project size**: medium
+**Project size**: medium (175 hours)
+
+**Complexity Rating**: intermediate
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
@@ -287,7 +303,9 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Project goal**: 
 
-**Project size**: medium
+**Project size**: medium (175 hours)
+
+**Complexity Rating**: intermediate
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
@@ -318,7 +336,9 @@ automation, including the generation of configurations directly from the check m
 
 **Skills required**: Java, basic understanding of testing principles
 
-**Project size**: medium
+**Project size**: medium (175 hours)
+
+**Complexity Rating**: intermediate
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
 
@@ -347,7 +367,9 @@ logic to facilitate test identification and contribute to the resolution of supp
 
 **Project goal**: remove all usages of maven-checkstyle-plugin in our tools
 
-**Project size**: medium
+**Project size**: medium (175 hours)
+
+**Complexity Rating**: intermediate
 
 **Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav, Richard Veach
 
@@ -384,7 +406,9 @@ facilitate this transition.
 
 **Project goal**: improve quality of google style guide implementation
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Vyom Yadav, Andrei Paikin
 
@@ -421,7 +445,9 @@ google_checks.xml, we can conduct comprehensive validations over input files, pr
 
 **Project goal**: implement new strategies for existing filter/suppression module or improve existing 
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Roman Ivanov, Ruslan Diachenko
 
@@ -452,7 +478,9 @@ As proof of success for this project, it is required to get some open source pro
 
 **Project goal**: Further usage of Checker Framework and increase internal knowledge base
 
-**Project size**: large
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
 
 **Mentors**: Nick Mancuso, Roman Ivanov
 
