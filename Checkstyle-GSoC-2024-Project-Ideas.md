@@ -436,6 +436,7 @@ google_checks.xml, we can conduct comprehensive validations over input files, pr
 - Refactor integration tests to be chapter-wise
 - Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
 
+**QnA**: https://discord.com/channels/845645228467159061/1214568865019985931
 
 ***
 
