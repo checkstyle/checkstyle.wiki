@@ -266,6 +266,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 - disablement of shell based implemnetation of spellcheck in our project for java sources.
 - documentation on how to use module
 
+**QnA**: https://discord.com/channels/845645228467159061/1214572273038786631
 
 ***
 
@@ -303,6 +304,9 @@ industry best practices, fostering clarity for both users and contributors withi
 - Moving website generation logic to separate project to avoid extra classes and dependencies in checkstyle jar artifact.
 - HTML Enhancements for our website to ease navigation and user experience 
 
+**QnA**: https://discord.com/channels/845645228467159061/1214574452021530686
+
+
 ***
 
 ### Project Name: Internal Tooling for Regression Testing
@@ -336,6 +340,8 @@ automation, including the generation of configurations directly from the check m
 - Integration of new tools with existing report generation system
 - Documentation, including examples
 
+**QnA**: https://discord.com/channels/845645228467159061/1214573452959154186
+
 ***
 
 ### Project Name: Enhance Mutation Testing Coverage
@@ -366,6 +372,8 @@ logic to facilitate test identification and contribute to the resolution of supp
 - New tests or improvements to existing tests
 - Resolution of 100% of existing suppressions
 - Documentation, including examples
+
+**QnA**: https://discord.com/channels/845645228467159061/1214573720056762468
 
 ***
 
@@ -405,6 +413,7 @@ facilitate this transition.
 
 **Example of Plugin Issue**: [Upgrade XML logger to XML 1.1](https://github.com/checkstyle/checkstyle/issues/5168)
 
+**QnA**: https://discord.com/channels/845645228467159061/1214574180591214592
 
 ***
 
@@ -479,6 +488,8 @@ As proof of success for this project, it is required to get some open source pro
 - documentation on how to use new filter.
 - apply filer to eclpse-cs project to work on each update (address feedback from usage). 
 
+**QnA**: https://discord.com/channels/845645228467159061/1214572538043043890
+
 ***
 
 ### Project Name: Extend Checker Framework Integration
@@ -507,3 +518,4 @@ comprehensive documentation and best practices to guide developers in utilizing 
 - Develop internal documentation about our usage of Checker
 - Provides examples, guidelines and best practices for developers to follow
 
+**QnA**: https://discord.com/channels/845645228467159061/1214572824736571472
