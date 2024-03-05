@@ -50,6 +50,8 @@ cutting-edge best practices in the Java community but also contributes to the pr
 - Updates in existing Checks to ensure no false positives and negatives for new language features
 - Documentation improvements
 
+**QnA**: https://discord.com/channels/845645228467159061/1214568284955877386
+
 ***
 
 ### Project Name: Auto-fix Module
