@@ -90,6 +90,7 @@ Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff
 - implementation of auto fix for selected Checks
 - find a model to avoid conflicts of auto fixes
 
+**QnA**: https://discord.com/channels/845645228467159061/1214569225247793282
 
 ***
 
