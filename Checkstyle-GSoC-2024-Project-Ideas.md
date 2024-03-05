@@ -129,6 +129,8 @@ As a second step it is required to use a matrix of distances between methods and
 - analytical report that proves reason why default values for Check parameters are selected  
 - article with all details of analysis and algorithm details;
 
+**QnA**: https://discord.com/channels/845645228467159061/1214569693336182864
+
 ***
 
 
