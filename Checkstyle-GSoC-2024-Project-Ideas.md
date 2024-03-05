@@ -167,6 +167,7 @@ Main focus of this project is the analysis of formatting abilities of IDEs (inde
 
 **Prove of necessity**: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
+**QnA**: https://discord.com/channels/845645228467159061/1214571037451100180
 
 ***
 
@@ -200,6 +201,7 @@ During the project it is required to review both documents in detail and prove p
 - embedded config file with all modules that are required for coverage
 - html page that explains how each paragraph in style guide is covered by Checkstyle 
 
+**QnA**: https://discord.com/channels/845645228467159061/1214571550783840307
 
 ***
 
@@ -229,6 +231,7 @@ If there will be time left we can focus on coverage of guidelines from https://b
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open).
 
+**QnA**: https://discord.com/channels/845645228467159061/1214571282776064130
 
 ***
 
