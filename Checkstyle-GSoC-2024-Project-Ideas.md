@@ -50,7 +50,7 @@ cutting-edge best practices in the Java community but also contributes to the pr
 - Updates in existing Checks to ensure no false positives and negatives for new language features
 - Documentation improvements
 
-**QnA**: https://discord.com/channels/845645228467159061/1214568284955877386
+**QnA**: https://discord.com/channels/845645228467159061/1214568284955877386 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -90,7 +90,7 @@ Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff
 - implementation of auto fix for selected Checks
 - find a model to avoid conflicts of auto fixes
 
-**QnA**: https://discord.com/channels/845645228467159061/1214569225247793282
+**QnA**: https://discord.com/channels/845645228467159061/1214569225247793282 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -129,7 +129,7 @@ As a second step it is required to use a matrix of distances between methods and
 - analytical report that proves reason why default values for Check parameters are selected  
 - article with all details of analysis and algorithm details;
 
-**QnA**: https://discord.com/channels/845645228467159061/1214569693336182864
+**QnA**: https://discord.com/channels/845645228467159061/1214569693336182864 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -167,7 +167,7 @@ Main focus of this project is the analysis of formatting abilities of IDEs (inde
 
 **Prove of necessity**: [mail-list post #1](https://groups.google.com/forum/#!searchin/sevntu-checkstyle/formatter/sevntu-checkstyle/tl7ZKsk-Lss/UK0IAvb-j7oJ), [mail-list post #2](http://checkstyle.2069334.n4.nabble.com/CheckStyle-to-Eclipse-formatter-td2070054.html), [mail-list post #3](https://groups.google.com/forum/#!searchin/checkstyle/Idea/checkstyle/7zJ4drblSd8/fu1kyJHMGpAJ) , [discussion #1](https://github.com/google/styleguide/issues/27#issuecomment-104002872) 
 
-**QnA**: https://discord.com/channels/845645228467159061/1214571037451100180
+**QnA**: https://discord.com/channels/845645228467159061/1214571037451100180 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -201,7 +201,7 @@ During the project it is required to review both documents in detail and prove p
 - embedded config file with all modules that are required for coverage
 - html page that explains how each paragraph in style guide is covered by Checkstyle 
 
-**QnA**: https://discord.com/channels/845645228467159061/1214571550783840307
+**QnA**: https://discord.com/channels/845645228467159061/1214571550783840307 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -231,7 +231,7 @@ If there will be time left we can focus on coverage of guidelines from https://b
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open).
 
-**QnA**: https://discord.com/channels/845645228467159061/1214571282776064130
+**QnA**: https://discord.com/channels/845645228467159061/1214571282776064130 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -266,7 +266,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 - disablement of shell based implemnetation of spellcheck in our project for java sources.
 - documentation on how to use module
 
-**QnA**: https://discord.com/channels/845645228467159061/1214572273038786631
+**QnA**: https://discord.com/channels/845645228467159061/1214572273038786631 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -304,7 +304,7 @@ industry best practices, fostering clarity for both users and contributors withi
 - Moving website generation logic to separate project to avoid extra classes and dependencies in checkstyle jar artifact.
 - HTML Enhancements for our website to ease navigation and user experience 
 
-**QnA**: https://discord.com/channels/845645228467159061/1214574452021530686
+**QnA**: https://discord.com/channels/845645228467159061/1214574452021530686 ([invite](https://discord.gg/F6MkcwvZT8))
 
 
 ***
@@ -340,7 +340,7 @@ automation, including the generation of configurations directly from the check m
 - Integration of new tools with existing report generation system
 - Documentation, including examples
 
-**QnA**: https://discord.com/channels/845645228467159061/1214573452959154186
+**QnA**: https://discord.com/channels/845645228467159061/1214573452959154186 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -373,7 +373,7 @@ logic to facilitate test identification and contribute to the resolution of supp
 - Resolution of 100% of existing suppressions
 - Documentation, including examples
 
-**QnA**: https://discord.com/channels/845645228467159061/1214573720056762468
+**QnA**: https://discord.com/channels/845645228467159061/1214573720056762468 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -413,7 +413,7 @@ facilitate this transition.
 
 **Example of Plugin Issue**: [Upgrade XML logger to XML 1.1](https://github.com/checkstyle/checkstyle/issues/5168)
 
-**QnA**: https://discord.com/channels/845645228467159061/1214574180591214592
+**QnA**: https://discord.com/channels/845645228467159061/1214574180591214592 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -451,7 +451,7 @@ google_checks.xml, we can conduct comprehensive validations over input files, pr
 - Refactor integration tests to be chapter-wise
 - Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
 
-**QnA**: https://discord.com/channels/845645228467159061/1214568865019985931
+**QnA**: https://discord.com/channels/845645228467159061/1214568865019985931 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -488,7 +488,7 @@ As proof of success for this project, it is required to get some open source pro
 - documentation on how to use new filter.
 - apply filer to eclpse-cs project to work on each update (address feedback from usage). 
 
-**QnA**: https://discord.com/channels/845645228467159061/1214572538043043890
+**QnA**: https://discord.com/channels/845645228467159061/1214572538043043890 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
@@ -518,4 +518,4 @@ comprehensive documentation and best practices to guide developers in utilizing 
 - Develop internal documentation about our usage of Checker
 - Provides examples, guidelines and best practices for developers to follow
 
-**QnA**: https://discord.com/channels/845645228467159061/1214572824736571472
+**QnA**: https://discord.com/channels/845645228467159061/1214572824736571472 ([invite](https://discord.gg/F6MkcwvZT8))
