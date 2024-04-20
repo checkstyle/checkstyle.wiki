@@ -1,3 +1,11 @@
+Participated, https://summerofcode.withgoogle.com/archive/2022/organizations/checkstyle
+
+* [Practice what you preach](#project-name-practice-what-you-preach)
+* [Automate release process of checkstyle](#project-name-automate-release-process-of-checkstyle)
+
+-------
+
+
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
@@ -5,8 +13,6 @@
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Automate verification of documentation for all modules and generation of web site content based on javadoc of modules](#project-name-automate-verification-of-documentation-for-all-modules-and-generation-of-web-site-content-based-on-javadoc-of-modules)
-* [Done - Practice what you preach](#project-name-practice-what-you-preach)
-* [Automate release process of checkstyle](#project-name-automate-release-process-of-checkstyle)
 
 
 ***
