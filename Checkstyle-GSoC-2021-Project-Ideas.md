@@ -1,5 +1,11 @@
+participated. 2 project were selected:
+https://summerofcode.withgoogle.com/archive/2021/organizations/4766383010742272#projects-list
+
 * [Adaptation of Behavior Driven Development ideas for testing of source code validation algorithms](#project-name-adaptation-of-behavior-driven-development-ideas-for-testing-of-source-code-validation-algorithms)
 * [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
+
+-------
+
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
