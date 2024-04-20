@@ -1,3 +1,5 @@
+We passed to gsoc 2014. 3 projects participated.
+
 ====================================
 
 ### Project Name: ANTLR grammar for Java 8 features
