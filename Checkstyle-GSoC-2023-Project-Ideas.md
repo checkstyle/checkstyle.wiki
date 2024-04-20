@@ -1,11 +1,19 @@
+participated, https://summerofcode.withgoogle.com/archive/2023/organizations/checkstyle
+
+Selected:
+* [Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
+](#project-name-generate-xdoc-web-site-files-based-on-javadoc-content-of-modules-automate-verification-of-examples-for-all-modules)
+* [Pitest Resolution](#project-name-pitest-resolution)
+
+
+------
+
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
-* [Generate xdoc web site files based on javadoc content of Modules. Automate verification of examples for all modules.
-](#project-name-generate-xdoc-web-site-files-based-on-javadoc-content-of-modules-automate-verification-of-examples-for-all-modules)
 * [Update Google style config to most recent content of style guide and resolve known issues with modules that are in such config](#project-name-update-google-style-config-to-most-recent-content-of-style-guide-and-resolve-known-issues-with-modules-that-are-in-such-config)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 
@@ -14,7 +22,6 @@
 Medium size projects:
 
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-requests)
-* [Pitest Resolution](#project-name-pitest-resolution)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 
 ***
