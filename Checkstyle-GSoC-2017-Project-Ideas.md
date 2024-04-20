@@ -1,9 +1,14 @@
+5 Selected projects to gsoc 2017:
+
 * [Multi-thread mode for Java files processing ](#project-name-multi-thread-mode-for-java-files-processing)
 * [Flexible Suppression model](#project-name-flexible-suppression-model)
 * [Regression Testing Tool and HTML Report Generator](#project-name-regression-testing-tool-and-html-report-generator-for-pull-request)
 * [Practice What You Preach](#project-name-practice-what-you-preach)
-* [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Coverage of Documentation Comments Style Guide and performance optimization of Javadoc parser](#project-name-coverage-of-documentation-comments-style-guide-and-performance-optimization-of-javadoc-parser)
+
+-------
+
+* [Upgrade Java Grammar from ANTLR2 to ANTLR4](#project-name-upgrade-java-grammar-from-antlr2-to-antlr4)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intelijidea-ides-by-checkstyle-config)
 * [Sun and Open JDK Code convention coverage](#project-name-sun-and-open-jdk-code-convention-coverage)
