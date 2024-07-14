@@ -350,7 +350,7 @@ automation, including the generation of configurations directly from the check m
 
 **Skills required**: Java, basic understanding of testing principles
 
-**Project size**: medium (175 hours)
+**Project size**: large (350 hours)
 
 **Complexity Rating**: intermediate
 
@@ -371,6 +371,7 @@ logic to facilitate test identification and contribute to the resolution of supp
 - Review of existing suppressions of pitest survivals
 - New tests or improvements to existing tests
 - Resolution of 100% of existing suppressions
+- usage of new mutators https://docs.arcmutate.com/docs/extended-operators.html
 - Documentation, including examples
 
 **QnA**: https://discord.com/channels/845645228467159061/1214573720056762468 ([invite](https://discord.gg/F6MkcwvZT8))
