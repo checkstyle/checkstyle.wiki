@@ -10,3 +10,5 @@ if changed, run manually to double check your updates. If notes generation faile
 -------
 
 In case of any problem in the middle of execution, use triggering of release steps manually one by one - https://github.com/checkstyle/checkstyle/wiki/Semi-automated-release
+
+In case of authentication problems to sonatype maven central, recheck https://central.sonatype.org/publish/generate-token/ and regenerate tokens and put them to https://github.com/checkstyle/checkstyle/settings/secrets/actions for SONATYPE_* variables
