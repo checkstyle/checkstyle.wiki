@@ -9,4 +9,5 @@ Welcome to the checkstyle wiki!
 [[How to Generate and Analyze Pitest Reports]]
 
 Web CLI: https://github.com/checkstyle/checkstyle/actions/workflows/run-checkstyle.yml
-https://rveach.no-ip.org/checkstyle/checkstyle.php
+
+~https://rveach.no-ip.org/checkstyle/checkstyle.php~
