@@ -43,6 +43,59 @@ generate Xpath by human prompt
 
 **QnA**: TBD
 
+
+***
+
+### Project Name: Upgrade to jdk17 and jdk21
+
+**Skills required**: Java, Groovy, BASH, continuous integration, basic understanding of testing principles
+
+**Project goal**: upgrade our jdk to 17 and 21, bump all other dependencies
+
+**Project size**: medium (175 hours)
+
+**Complexity Rating**: intermediate
+
+**Mentors**: Roman Ivanov, 
+
+**Description**:
+
+we use jdk11, whole world already use jdk21 , we need to bump minimal jdk usage to jdk17 and than to jdk21.
+Bump version of apache doxia, and other dependencies. 
+
+**Deliverables**:
+
+- bumps for jdk dependencies
+- bump for doxia dependencies
+- bump for intelij idea inspection 
+
+**QnA**: TBD
+
+***
+
+## Project Name: Improve Modules used in Google Style
+
+**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
+
+**Project goal**: improve quality of google style guide implementation
+
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
+
+**Mentors**: Roman Ivanov
+
+**Description**:
+
+User reported numeour issues for modules that are in use in Google style.
+We need to fix all of them to improve user experience and have less false positives.
+
+**Deliverables**:
+
+- Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
+
+**QnA**: TBD
+
 ***
 
 ### Project Name: Auto-fix Module
@@ -298,30 +351,6 @@ industry best practices, fostering clarity for both users and contributors withi
 **QnA**: https://discord.com/channels/845645228467159061/1214574452021530686 ([invite](https://discord.gg/F6MkcwvZT8))
 
 
-***
-
-### Project Name: Upgrade to jdk17 and jdk21
-
-**Skills required**: Java, Groovy, BASH, continuous integration, basic understanding of testing principles
-
-**Project goal**: upgrade our jdk to 17 and 21, bump all other dependencies
-
-**Project size**: medium (175 hours)
-
-**Complexity Rating**: intermediate
-
-**Mentors**: Roman Ivanov, 
-
-**Description**:
-
-we use jdk11, whole world already use jdk21 , we need to bump minimal jdk usage to jdk17 and than to jdk21.
-Bump version of apache doxia, and other dependencies. 
-
-**Deliverables**:
-
-- bumps for dependencies
-
-**QnA**: TBD
 
 ***
 
@@ -397,30 +426,6 @@ facilitate this transition.
 
 **QnA**: https://discord.com/channels/845645228467159061/1214574180591214592 ([invite](https://discord.gg/F6MkcwvZT8))
 
-***
-
-## Project Name: Improve Modules used in Google Style
-
-**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
-
-**Project goal**: improve quality of google style guide implementation
-
-**Project size**: large (350 hours)
-
-**Complexity Rating**: hard
-
-**Mentors**: Roman Ivanov
-
-**Description**:
-
-User reported numeour issues for modules that are in use in Google style.
-We need to fix all of them to improve user experience and have less false positives.
-
-**Deliverables**:
-
-- Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
-
-**QnA**: TBD
 
 ***
 
