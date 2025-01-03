@@ -339,6 +339,7 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Deliverables**:
 
+- migration to latest maven site plugin and doxia library.
 - Reusage of xdoc templates model that we already have.
 - Introduction of description macros that would take content from javadoc of module   
 - Resolution of edge cases in documentation generation
