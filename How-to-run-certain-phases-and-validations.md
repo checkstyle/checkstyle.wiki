@@ -16,6 +16,21 @@ mvn clean verify
 ```
 
 
+### How to create commit that skips all CI
+apply in terminal and make separate commit in PR to not mix with functional changes:
+```
+git rm .circleci/config.yml
+git rm .cirrus.yml
+git rm .github/dependabot.yml
+git rm .github/workflows/*
+git rm .semaphore/semaphore.yml
+git rm .travis.yml
+git rm appveyor.yml
+git rm azure-pipelines.yml
+git rm codeship-services.yml
+git rm codeship-steps.yml
+git rm crowdin.yml
+```
 ### How to generate all binaries (and ".......-all.jar"  too):
 ```
 mvn clean package -Passembly
