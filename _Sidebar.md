@@ -1,6 +1,6 @@
 * [To New Contributor](https://github.com/checkstyle/checkstyle/wiki/To-New-Contributor)
 * [Pull Request rules](https://github.com/checkstyle/checkstyle/wiki/PR-rules)
-* [Checkstyle GSoC 2024 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2024-Project-Ideas)
+* [Checkstyle GSoC 2025 Project Ideas](https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2025-Project-Ideas)
 
 
 ***
