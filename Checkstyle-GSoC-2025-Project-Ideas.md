@@ -1,5 +1,5 @@
 * [AI model to generate Xpath](#project-name-ai-model-to-generate-xpath)
-* [Improve Modules used in Google Style](#project-name:-improve-modules-used-in-google-style)
+* [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
