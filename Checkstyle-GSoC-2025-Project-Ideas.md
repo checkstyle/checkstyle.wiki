@@ -67,7 +67,8 @@ Bump version of apache doxia, and other dependencies.
 
 - bumps for jdk dependencies
 - bump for doxia dependencies
-- bump for intelij idea inspection 
+- bump for intelij idea inspection
+- activate Checks UnusedLambdaParameterShouldBeUnnamed, UnusedCatchParameterShouldBeUnnamed, SealedShouldHavePermitsList, WhenShouldBeUsed, MissingNullCaseInSwitch 
 
 **QnA**: TBD
 
