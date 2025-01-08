@@ -1,6 +1,7 @@
 * [AI model to generate Xpath](#project-name-ai-model-to-generate-xpath)
 * [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
 * [Auto-fix Module](#project-name-auto-fix-module)
+* [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
@@ -71,6 +72,35 @@ Bump version of apache doxia, and other dependencies.
 - activate Checks UnusedLambdaParameterShouldBeUnnamed, UnusedCatchParameterShouldBeUnnamed, SealedShouldHavePermitsList, WhenShouldBeUsed, MissingNullCaseInSwitch 
 
 **QnA**: TBD
+
+***
+
+### Project Name: Markdown Javadoc Support
+
+**Skills required:** Java, basic understanding of testing principles, basic understanding of static analysis
+
+**Project type:** new feature implementation.
+
+**Project goal:** Integrate support for Markdown Javadoc comments in Checkstyle.
+
+**Project size:** large (350 hours)
+
+**Complexity Rating:** hard
+
+**Description:**
+
+ With the introduction of [JEP 467](https://openjdk.org/jeps/467), Java supports Markdown-style documentation comments. 
+ This feature modernise Java's documentation capabilities but is not currently supported in Checkstyle.
+ The current Javadoc parsing in Checkstyle is tightly coupled to the traditional `/** ... */` syntax and HTML-based formatting,
+ presenting challenges in extending support for Markdown's structure. 
+ This project aims to enhance Checkstyle by introducing new grammar and update exisiting checks to support Markdown Javadoc comments.
+ 
+**Deliverables**
+
+- New implementation of grammar for Markdown Javadoc Comments
+- New tokens to identify and validate elements specific to Markdown Javadoc syntax.
+- Updated Checkstyle Checks: Modifications to existing Javadoc checks to support both traditional and Markdown Javadoc comments.
+- Creation of new checks (if necessary): Create new checks to enforce Markdown-specific best practices.
 
 ***
 
