@@ -280,7 +280,7 @@ During the project it is required to review both documents in detail and prove p
 
 ***
 
-### Project Name: Coverage of Documentation Comments Style Guide
+### Project Name: Coverage of Documentation Comments Style Guide and performance improvement
 
 **Skills required**: basic Java.
 
@@ -300,8 +300,11 @@ Project will mainly be focusing on automation of [Documentation Comments (javado
 
 Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
 
+Performance improvement of existing javadoc parser are expected, see details at https://github.com/checkstyle/checkstyle/issues/11193 .
+
 **Deliverables**:
 The result of this project will be a configuration file with the maximum possible coverage of Comment style guide. Report should look like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
+Performance improvements of javadoc parsing.
 If there will be time left we can focus on coverage of guidelines from https://blog.joda.org/2012/11/javadoc-coding-standards.html
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open).
