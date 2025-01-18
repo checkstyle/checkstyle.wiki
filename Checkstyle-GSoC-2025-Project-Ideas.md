@@ -4,7 +4,7 @@
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
-* [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
+* [Coverage of Documentation Comments Style Guide and performance improvement](#project-name-coverage-of-documentation-comments-style-guide-and-performance-improvement)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
