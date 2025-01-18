@@ -95,6 +95,8 @@ Bump version of apache doxia, and other dependencies.
 
 **Complexity Rating:** hard
 
+**Mentors**: Roman Ivanov, 
+
 **Description:**
 
  With the introduction of [JEP 467](https://openjdk.org/jeps/467), Java supports Markdown-style documentation comments. 
