@@ -1,4 +1,4 @@
-* [AI model to generate Xpath](#project-name-ai-model-to-generate-xpath)
+* [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
 * [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
@@ -19,11 +19,17 @@
 
 ***
 
-### Project Name: AI model to generate Xpath
+### Project Name: AI-Powered XPath Generator for Checkstyle Suppressions
 
-**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
+**Skills required**:
+- Java (advanced)
+- Knowledge of XPath
+- Experience with machine learning frameworks
+- Basic understanding of Abstract Syntax Trees (AST)
+- Familiarity with Docker
 
-**Project goal**: 
+**Project goal**:
+Develop a local LLM-based solution that generates optimal XPath queries to suppress specific Checkstyle violations based on user prompts, violation details, and code context.
 
 **Project size**: large (350 hours)
 
@@ -32,15 +38,15 @@
 **Mentors**: Ruslan Diachenko, Roman Ivanov
 
 **Description**:
+Creating XPath expressions to suppress Checkstyle violations is a complex task requiring deep understanding of both XPath syntax and AST structure. This leads to either overly broad suppressions hiding important issues or overly specific rules needing frequent updates. This project aims to create an AI-powered system to convert Checkstyle violations and user instructions into precise XPath expressions for violation suppression. The core focus is on developing a containerized LLM-based solution that can understand both the violation context and user intent to generate accurate XPath queries.
 
-generate Xpath by human prompt 
+A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-xpath-llm-poc) demonstrates the basic feasibility of using LLMs for XPath generation. While this PoC serves as an experimental starting point, the GSoC project will require a complete redesign and implementation to create a production-ready solution.
 
 **Deliverables**:
-
-- model 
-- implementation
-- fix for all issues with "xpath" label 
-- Documentation improvements
+- Containerized LLM-based solution for XPath generation
+- Command-line interface for basic interaction
+- Basic documentation for setup and usage
+- Fix for all issues with "xpath" label in the Checkstyle repository
 
 **QnA**: TBD
 
