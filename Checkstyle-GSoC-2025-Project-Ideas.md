@@ -12,7 +12,7 @@
 
 
 
-* [Upgrade to jdk17 and jdk21](#Upgrade-to-jdk17-and-jdk21)
+* [Upgrade dependencies to use latest version of libraries and use their features](#project-name-upgrade-dependencies-to-use-latest-version-of-libraries-and-use-their-features)
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Automated Website Generation](#project-name-automated-website-generation)
@@ -53,7 +53,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 ***
 
-### Project Name: Upgrade dependencies to use latest version of libraries and use their featuresm 
+### Project Name: Upgrade dependencies to use latest version of libraries and use their features 
 
 **Skills required**: Java, Groovy, BASH, continuous integration, basic understanding of testing principles
 
