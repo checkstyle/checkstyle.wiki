@@ -53,7 +53,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 ***
 
-### Project Name: Upgrade to jdk17 and jdk21
+### Project Name: Upgrade dependencies to use latest version of libraries and use their featuresm 
 
 **Skills required**: Java, Groovy, BASH, continuous integration, basic understanding of testing principles
 
@@ -72,10 +72,12 @@ Bump version of apache doxia, and other dependencies.
 
 **Deliverables**:
 
-- bumps for jdk dependencies
+- bump jdk dependency
 - bump for doxia dependencies
 - bump for intelij idea inspection
 - activate Checks UnusedLambdaParameterShouldBeUnnamed, UnusedCatchParameterShouldBeUnnamed, SealedShouldHavePermitsList, WhenShouldBeUsed, MissingNullCaseInSwitch 
+- [use maven wrapper](https://maven.apache.org/wrapper/)
+- create module-info.java, see initial activity https://github.com/checkstyle/checkstyle/pull/14139
 
 **QnA**: TBD
 
