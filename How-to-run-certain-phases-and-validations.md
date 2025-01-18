@@ -27,9 +27,6 @@ git rm .semaphore/semaphore.yml
 git rm .travis.yml
 git rm appveyor.yml
 git rm azure-pipelines.yml
-git rm codeship-services.yml
-git rm codeship-steps.yml
-git rm crowdin.yml
 ```
 ### How to generate all binaries (and ".......-all.jar"  too):
 ```
