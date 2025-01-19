@@ -77,6 +77,7 @@ Bump version of apache doxia, and other dependencies.
 - bump for intelij idea inspection
 - activate Checks UnusedLambdaParameterShouldBeUnnamed, UnusedCatchParameterShouldBeUnnamed, SealedShouldHavePermitsList, WhenShouldBeUsed, MissingNullCaseInSwitch 
 - [use maven wrapper](https://maven.apache.org/wrapper/)
+- migrate our code base to new nio jdk api - https://github.com/checkstyle/checkstyle/issues/16155
 - create module-info.java, see initial activity https://github.com/checkstyle/checkstyle/pull/14139
 
 **QnA**: TBD
