@@ -19,7 +19,8 @@ Pages that are helpful for new contributors:
 
 You can ask us to help you to choose - please do this in one of communication channels:
 - mail-list/google-group (https://groups.google.com/forum/#!forum/checkstyle-devel)
-- gitter (https://gitter.im/checkstyle/checkstyle)
+- join our
+  [Discord Contributors Chat](https://discord.com/channels/845645228467159061/1216455699488313554)
 
 Bug-fixing process will give you an experience in our project to let you write a proposal with details and proper design (code changes plan, testing aspects, .... ). 
 
