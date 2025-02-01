@@ -1,4 +1,4 @@
-Participated: https://summerofcode.withgoogle.com/organizations/checkstyle/programs/2024/projects
+Participated: https://summerofcode.withgoogle.com/programs/2024/organizations/checkstyle
 
 Selected and Done:
 
