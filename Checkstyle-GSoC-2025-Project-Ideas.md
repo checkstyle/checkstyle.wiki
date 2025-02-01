@@ -125,7 +125,7 @@ Bump version of apache doxia, and other dependencies.
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Mauryan Kansara
 
 **Description**:
 
