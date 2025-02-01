@@ -1,6 +1,13 @@
+Participated: https://summerofcode.withgoogle.com/organizations/checkstyle/programs/2024/projects
+
+Selected and Done:
 
 * [Java 21 Language Feature Support](#project-name-java-21-language-features-support)
 * [Refine Google Style Guide Implementation](#project-name-refine-google-style-guide-implementation)
+* [Internal Tooling for Regression Testing](#project-name-internal-tooling-for-regression-testing)
+
+------
+
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
@@ -12,7 +19,6 @@
 
 
 
-* [Internal Tooling for Regression Testing](#project-name-internal-tooling-for-regression-testing)
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Automated Website Generation](#project-name-automated-website-generation)
