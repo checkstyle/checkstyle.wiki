@@ -233,7 +233,7 @@ As a second step it is required to use a matrix of distances between methods and
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Andrei Paikin
+**Mentors**: Roman Ivanov, Andrei Paikin, Mauryan Kansara
 
 **Description**:
 
