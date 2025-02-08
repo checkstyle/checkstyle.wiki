@@ -367,7 +367,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Project goal**: organize documentation and automate its maintenance
 
-**Project size**: medium (175 hours)
+**Project size**: large (350 hours)
 
 **Complexity Rating**: intermediate
 
@@ -393,7 +393,7 @@ industry best practices, fostering clarity for both users and contributors withi
 - Reduce/eliminate manual documentation updates for examples
 - Introduce checks to ensure that all configuration options are covered in examples
 - Moving website generation logic to separate project to avoid extra classes and dependencies in checkstyle jar artifact.
-- HTML Enhancements for our website to ease navigation and user experience 
+- HTML Enhancements for our website to ease navigation and user experience by [search toolbar](https://github.com/checkstyle/checkstyle/discussions/16214) 
 
 **QnA**: https://discord.com/channels/845645228467159061/1214574452021530686 ([invite](https://discord.gg/F6MkcwvZT8))
 
