@@ -48,7 +48,8 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 - Basic documentation for setup and usage
 - Fix for all issues with "xpath" label in the Checkstyle repository
 
-**QnA**: TBD
+
+**QnA**: https://discord.com/channels/845645228467159061/1338507765207007242 ([invite](https://discord.gg/FWBzr9kZZE))
 
 
 ***
@@ -80,7 +81,8 @@ Bump version of apache doxia, and other dependencies.
 - migrate our code base to new nio jdk api - https://github.com/checkstyle/checkstyle/issues/16155
 - create module-info.java, see initial activity https://github.com/checkstyle/checkstyle/pull/14139
 
-**QnA**: TBD
+**QnA**: https://discord.com/channels/845645228467159061/1338509064669495377 ([invite](https://discord.gg/BgSrwjRmtj))
+
 
 ***
 
@@ -113,6 +115,9 @@ Bump version of apache doxia, and other dependencies.
 - Updated Checkstyle Checks: Modifications to existing Javadoc checks to support both traditional and Markdown Javadoc comments.
 - Creation of new checks (if necessary): Create new checks to enforce Markdown-specific best practices.
 
+**QnA**: https://discord.com/channels/845645228467159061/1338509670255562772 ([invite](https://discord.gg/8Pwv8RPKqs))
+
+
 ***
 
 ## Project Name: Improve Modules used in Google Style
@@ -136,7 +141,8 @@ We need to fix all of them to improve user experience and have less false positi
 
 - Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
 
-**QnA**: TBD
+**QnA**: https://discord.com/channels/845645228467159061/1338510140277522442 ([invite](https://discord.gg/EqbuAmZA3q))
+
 
 ***
 
