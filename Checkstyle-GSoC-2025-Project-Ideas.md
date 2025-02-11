@@ -2,7 +2,7 @@
 * [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
-* [Improve Performance of Html formatted Javadoc Check and parsing support of Markdown Javadocs](#project-name-improve-performance-of-html-formatted-javadoc-check-and-parsing-support-of-markdown-javadocs)
+* [Improve Performance of Html-formatted Javadoc parser and create new Markdown Javadocs parser](#project-name-improve-performance-of-html-formatted-javadoc-parser-and-create-new-markdown-javadocs-parser)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Coverage of Documentation Comments Style Guide and performance improvement](#project-name-coverage-of-documentation-comments-style-guide-and-performance-improvement)
@@ -122,7 +122,7 @@ Bump version of apache doxia, and other dependencies.
 
 ***
 
-### Project Name: Improve Performance of Html formatted Javadoc parser and create new Markdown Javadocs parser
+### Project Name: Improve Performance of Html-formatted Javadoc parser and create new Markdown Javadocs parser
 
 **Skills required:** strong Java, deep understanding of testing principles, understanding of how language grammar works 
 
