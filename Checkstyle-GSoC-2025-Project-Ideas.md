@@ -138,6 +138,8 @@ Bump version of apache doxia, and other dependencies.
 
 **Description:**
 
+ Performance improvement of existing javadoc parser are expected, see details at https://github.com/checkstyle/checkstyle/issues/11193 .
+
  With the introduction of [JEP 467](https://openjdk.org/jeps/467), Java supports Markdown-style documentation comments. 
  This feature modernise Java's documentation capabilities but is not currently supported in Checkstyle.
  This project aims to enhance Checkstyle by introducing new grammar, implementation of few basic validations just as prove of concept and example of new parser posibilities.
@@ -171,10 +173,12 @@ Bump version of apache doxia, and other dependencies.
 **Description**:
 
 User reported numeour issues for modules that are in use in Google style.
-We need to fix all of them to improve user experience and have less false positives.
+We need to fix all of them to improve user experience and have less false positives. 
 
 **Deliverables**:
 
+- Investigate whole issue tracker of checkstyle repository for modules/Checks that are in use in [Google style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) , and if configuration is same as in issue, issue should be qualified for project and marked by label https://github.com/checkstyle/checkstyle/labels/google%20style . 
+- We already started process of triaging issues that affects user experience, see list it https://github.com/orgs/checkstyle/projects/10, this work should be continued and finished.
 - Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
 
 **QnA**: https://discord.com/channels/845645228467159061/1338510140277522442 ([invite](https://discord.gg/EqbuAmZA3q))
