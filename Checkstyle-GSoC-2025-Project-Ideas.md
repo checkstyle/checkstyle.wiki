@@ -122,7 +122,7 @@ Bump version of apache doxia, and other dependencies.
 
 ***
 
-### Project Name: Improve Performance of Html formatted Javadoc Check and parsing support of Markdown Javadocs
+### Project Name: Improve Performance of Html formatted Javadoc parser and create new Markdown Javadocs parser
 
 **Skills required:** strong Java, deep understanding of testing principles, understanding of how language grammar works 
 
@@ -147,7 +147,7 @@ Bump version of apache doxia, and other dependencies.
 **Deliverables**
 
 - Improved implementation of html based javadoc Checks, possible breaking changes is fine.
-- Update for all AST based existing Checks to use new html based parser.
+- Update for all AST based existing Checks to use new html based parser (we can update some Checks only if there will be time constraints).
 - New implementation of grammar for Markdown Javadoc Comments
 - New tokens to identify and validate elements specific to Markdown Javadoc syntax.
 - Few Checkstyle Checks for new format of javadoc, ideas on what should be validated should be taken from existing Checks.
