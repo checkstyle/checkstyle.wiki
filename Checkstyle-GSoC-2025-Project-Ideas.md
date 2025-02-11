@@ -153,7 +153,7 @@ Bump version of apache doxia, and other dependencies.
 - Few Checkstyle Checks for new format of javadoc, ideas on what should be validated should be taken from existing Checks.
 - New documentation html page to explain how to write Check for markdown javadoc validation.
 
-**QnA**: https://discord.com/channels/845645228467159061/1338509670255562772 ([invite](https://discord.gg/8Pwv8RPKqs))
+**QnA**: https://discord.com/channels/845645228467159061/1338849908211580969 ([invite](https://discord.gg/FN5mUX2YmH))
 
 
 ***
