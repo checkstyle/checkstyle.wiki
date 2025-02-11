@@ -2,6 +2,7 @@
 * [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
 * [Auto-fix Module](#project-name-auto-fix-module)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
+* [Improve Performance of Html formatted Javadoc Check and parsing support of Markdown Javadocs]()
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Coverage of Documentation Comments Style Guide and performance improvement](#project-name-coverage-of-documentation-comments-style-guide-and-performance-improvement)
@@ -98,7 +99,7 @@ Bump version of apache doxia, and other dependencies.
 
 **Complexity Rating:** hard
 
-**Mentors**: Roman Ivanov, 
+**Mentors**: Roman Ivanov, Nick Mancuso
 
 **Description:**
 
@@ -112,8 +113,43 @@ Bump version of apache doxia, and other dependencies.
 
 - New implementation of grammar for Markdown Javadoc Comments
 - New tokens to identify and validate elements specific to Markdown Javadoc syntax.
-- Updated Checkstyle Checks: Modifications to existing Javadoc checks to support both traditional and Markdown Javadoc comments.
+- New Checkstyle Checks for new format of javadoc, ideas on what should be validated should be taken from existing Checks.
 - Creation of new checks (if necessary): Create new checks to enforce Markdown-specific best practices.
+
+**QnA**: https://discord.com/channels/845645228467159061/1338509670255562772 ([invite](https://discord.gg/8Pwv8RPKqs))
+
+
+
+***
+
+### Project Name: Improve Performance of Html formatted Javadoc Check and parsing support of Markdown Javadocs
+
+**Skills required:** strong Java, deep understanding of testing principles, understanding of how language grammar works 
+
+**Project type:** improvement and new feature implementation.
+
+**Project goal:** improve Performance of Html formatted Javadoc Check and parsing support of Markdown Javadocs.
+
+**Project size:** large (350 hours)
+
+**Complexity Rating:** hard
+
+**Mentors**: Roman Ivanov
+
+**Description:**
+
+ With the introduction of [JEP 467](https://openjdk.org/jeps/467), Java supports Markdown-style documentation comments. 
+ This feature modernise Java's documentation capabilities but is not currently supported in Checkstyle.
+ This project aims to enhance Checkstyle by introducing new grammar, implementation of few basic validations just as prove of concept and example of new parser posibilities.
+ 
+**Deliverables**
+
+- Improved implementation of html based javadoc Checks, possible breaking changes is fine.
+- Update for all AST based existing Checks to use new html based parser.
+- New implementation of grammar for Markdown Javadoc Comments
+- New tokens to identify and validate elements specific to Markdown Javadoc syntax.
+- Few Checkstyle Checks for new format of javadoc, ideas on what should be validated should be taken from existing Checks.
+- New documentation html page to explain how to write Check for markdown javadoc validation.
 
 **QnA**: https://discord.com/channels/845645228467159061/1338509670255562772 ([invite](https://discord.gg/8Pwv8RPKqs))
 
