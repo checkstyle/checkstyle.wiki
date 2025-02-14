@@ -417,7 +417,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
+**Mentors**: Roman Ivanov, Vyom Yadav
 
 **Description**:
 
@@ -457,7 +457,7 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav
+**Mentors**: Roman Ivanov, Vyom Yadav
 
 **Description**:
 
@@ -491,7 +491,7 @@ logic to facilitate test identification and contribute to the resolution of supp
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Nick Mancuso, Vyom Yadav, Richard Veach
+**Mentors**: Roman Ivanov, Vyom Yadav
 
 **Description**:
 
@@ -569,7 +569,7 @@ As proof of success for this project, it is required to get some open source pro
 
 **Complexity Rating**: hard
 
-**Mentors**: Nick Mancuso, Roman Ivanov
+**Mentors**: Roman Ivanov
 
 **Description**:
 
