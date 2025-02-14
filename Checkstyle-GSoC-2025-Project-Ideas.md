@@ -213,7 +213,8 @@ Links to similar tools: https://docs.openrewrite.org/tutorials/automatically-fix
 
 Ai autofix for checkstyle: https://link.springer.com/article/10.1007/s10664-021-10107-0
 
-Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff-13e277cb135ea2a474dad0b4ac46b5cb020f9c03a2eb6676b15de010f8aec369R549 
+Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff-13e277cb135ea2a474dad0b4ac46b5cb020f9c03a2eb6676b15de010f8aec369R549
+
 OpenRewrite project - example of enabling at eclipse-cs https://github.com/checkstyle/eclipse-cs/pull/805
 
 **Deliverables**:
