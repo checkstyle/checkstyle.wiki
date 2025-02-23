@@ -1,3 +1,6 @@
+Good list is at: https://github.com/analysis-tools-dev/static-analysis?tab=readme-ov-file#java
+
+
 SpotBugs: https://spotbugs.github.io/ (old FindBug: http://findbugs.sourceforge.net/)
 
 PMD: http://pmd.sourceforge.net/
