@@ -168,7 +168,7 @@ Bump version of apache doxia, and other dependencies.
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Mauryan Kansara
+**Mentors**: Roman Ivanov, Mauryan Kansara, Daniel Mühlbachler,
 
 **Description**:
 
@@ -318,7 +318,7 @@ Main focus of this project is the analysis of formatting abilities of IDEs (inde
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Vyom Yadav
+**Mentors**: Roman Ivanov, Baratali Izmailov, Daniel Mühlbachler,
 
 **Description**:
 
@@ -418,7 +418,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Vyom Yadav
+**Mentors**: Roman Ivanov, Daniel Mühlbachler,
 
 **Description**:
 
@@ -458,7 +458,7 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Vyom Yadav
+**Mentors**: Roman Ivanov, Daniel Mühlbachler
 
 **Description**:
 
@@ -492,7 +492,7 @@ logic to facilitate test identification and contribute to the resolution of supp
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Vyom Yadav
+**Mentors**: Roman Ivanov, Daniel Mühlbachler,
 
 **Description**:
 
