@@ -458,7 +458,7 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler
+**Mentors**: Roman Ivanov, Daniel Mühlbachler, 
 
 **Description**:
 
