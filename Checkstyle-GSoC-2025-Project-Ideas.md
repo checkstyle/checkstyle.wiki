@@ -198,7 +198,7 @@ We need to fix all of them to improve user experience and have less false positi
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Vyom Yadav 
+**Mentors**: Roman Ivanov, Baratali Izmailov
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -318,7 +318,7 @@ Main focus of this project is the analysis of formatting abilities of IDEs (inde
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Daniel Mühlbachler,
+**Mentors**: Roman Ivanov, Baratali Izmailov, Daniel Mühlbachler, Mauryan Kansara
 
 **Description**:
 
@@ -351,7 +351,7 @@ During the project it is required to review both documents in detail and prove p
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov
+**Mentors**: Roman Ivanov, Baratali Izmailov, Mauryan Kansara
 
 **Description**:
 
@@ -418,7 +418,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler,
+**Mentors**: Roman Ivanov, Daniel Mühlbachler,Mauryan Kansara
 
 **Description**:
 
@@ -458,7 +458,7 @@ industry best practices, fostering clarity for both users and contributors withi
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler, 
+**Mentors**: Roman Ivanov, Daniel Mühlbachler, Mauryan Kansara
 
 **Description**:
 
