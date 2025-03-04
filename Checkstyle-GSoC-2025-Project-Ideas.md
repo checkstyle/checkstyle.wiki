@@ -170,16 +170,22 @@ Bump version of apache doxia, and other dependencies.
 
 **Mentors**: Roman Ivanov, Mauryan Kansara, Daniel Mühlbachler,
 
-**Description**:
+**Description:**
 
-User reported numeour issues for modules that are in use in Google style.
-We need to fix all of them to improve user experience and have less false positives. 
+During [GSoC'24](https://summerofcode.withgoogle.com/archive/2024/projects/PXCAPK07), we successfully updated our implementation of google style guide to the latest version ( [03 Feb 20222](https://github.com/google/styleguide/commit/49488412b2f59843fce2433bd834a3fd9700604e) ).
+[google_checks.xml](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) is the configuration file where our google java style guide is implemented.
+Though we have covered almost all rules of the google style guide, users have reported bunch of issues pointing out flaws in our implementation, these issues are labeled as [google style](https://github.com/checkstyle/checkstyle/labels/google%20style) issues, we need to solve them.
+On top of this, we have few rules which we are not able to completely follow/implement, they are marked with "Blue Tick" in our [coverage page](https://checkstyle.org/google_style.html#Coverage_table),
+we need to find a way to reduce such blue ticks rules and improve our coverage.
 
-**Deliverables**:
+**Deliverables:**
 
-- Investigate whole issue tracker of checkstyle repository for modules/Checks that are in use in [Google style config](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) , and if configuration is same as in issue, issue should be qualified for project and marked by label https://github.com/checkstyle/checkstyle/labels/google%20style . 
-- We already started process of triaging issues that affects user experience, see list it https://github.com/orgs/checkstyle/projects/10, this work should be continued and finished.
-- Resolve all reported [issues with Google Style config](https://github.com/checkstyle/checkstyle/labels/google%20style)
+- Resolve all issues labeled as [google style](https://github.com/checkstyle/checkstyle/labels/google%20style)
+- Reduce "Blue Tick" rules by analyzing the rule and our coverage for that rule and provide solutions for them.
+- Investigate the issues related to Modules/Checks in issue tracker of Checkstyle repository which are used in [google_checks.xml](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml),
+if the Module/Check configuration found in the issue is same as present in [google_checks.xml](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) then that issue is qualified for the project,
+it should be reported to us and marked by [google style](https://github.com/checkstyle/checkstyle/labels/google%20style) label.
+- We already have started process of triaging issues which affects user experience, they're listed at: https://github.com/orgs/checkstyle/projects/10, this work should be continued and finished.
 
 **QnA**: https://discord.com/channels/845645228467159061/1338510140277522442 ([invite](https://discord.gg/EqbuAmZA3q))
 
