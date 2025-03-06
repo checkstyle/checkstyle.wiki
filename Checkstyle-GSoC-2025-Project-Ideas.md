@@ -77,6 +77,7 @@ Bump version of apache doxia, and other dependencies.
 - bump jdk dependency
 - bump for doxia dependencies
 - bump for intelij idea inspection
+- check if we can use BOMs for dependency management 
 - activate Checks UnusedLambdaParameterShouldBeUnnamed, UnusedCatchParameterShouldBeUnnamed, SealedShouldHavePermitsList, WhenShouldBeUsed, MissingNullCaseInSwitch 
 - [use maven wrapper](https://maven.apache.org/wrapper/)
 - migrate our code base to new nio jdk api - https://github.com/checkstyle/checkstyle/issues/16155
