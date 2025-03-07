@@ -10,7 +10,7 @@
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
-
+* [New ANTLR Grammar for Javadoc Comments](#project-name-new-antlr-grammar-for-javadoc-comments)
 
 
 * [Upgrade dependencies to use latest version of libraries and use their features](#project-name-upgrade-dependencies-to-use-latest-version-of-libraries-and-use-their-features)
@@ -594,3 +594,41 @@ comprehensive documentation and best practices to guide developers in utilizing 
 - Provides examples, guidelines and best practices for developers to follow
 
 **QnA**: https://discord.com/channels/845645228467159061/1214572824736571472 ([invite](https://discord.gg/F6MkcwvZT8))
+
+
+***
+
+### Project Name: New ANTLR Grammar for Javadoc Comments
+
+**Skills Required**: Java, understanding of testing principles, static analysis, and language grammar.
+
+**Project Type**: New feature implementation.
+
+**Project Goal**: Develop a new ANTLR-based parser for Javadoc comments to improve performance and maintainability.
+
+**Project Size**: Large (350 hours)
+
+**Complexity Rating**: Hard
+
+**Mentors**: Roman Ivanov, Nick Mancuso
+
+**Description**:
+
+The need for a new parser has been discussed multiple times due to growing issues with the old implementation(e.g., [Performance Issue 1](https://github.com/checkstyle/checkstyle/issues/11193), [Performance Issue 2](https://github.com/checkstyle/checkstyle/issues/1064)).
+This project introduces a new ANTLR-based grammar for parsing Javadoc comments in Checkstyle. 
+The existing Javadoc parser becomes inefficient and hard to maintain.
+making Javadoc validation a bottleneck. By replacing it, we aim to improve performance, accuracy, and maintainability while ensuring compatibility with existing Javadoc checks.
+The existing AST-based Javadoc checks will be incrementally migrated to the new parser, ensuring a seamless transition. Additionally, the old parser will be deprecated, allowing Checkstyle in the future to fully rely on the new parser for better maintainability. 
+
+Speeding up Javadoc parsing will enable users to run Checkstyle more frequently without performance concerns, making Javadoc checks easier to integrate into code reviews and build cycles. Currently, enabling any Javadoc check significantly increases validation time, making it frustrating to use. The new parser aims to resolve this issue.
+
+
+**Deliverables**:
+
+- A maintainable and effiecent ANTLR grammar for Javadoc comments.
+- Update for all AST-based existing Checks to use the new parser (we can update some Checks only if there will be time constraints), possible breaking changes is fine.
+- Update for all non-AST checks to use the new paresr (we can update some Checks only if there will be time constraints).
+- Deprecation Plan: Transition strategy for phasing out the old parser.
+- New documentation to help the community understand new parser and contribute to the migration process.
+
+**QnA**: https://discord.com/channels/845645228467159061/1338849908211580969 ([invite](https://discord.gg/FN5mUX2YmH))
