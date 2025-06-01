@@ -65,7 +65,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, 
+**Mentors**: Roman Ivanov, Andrei Paikin, kkoutsilis 
 
 **Description**:
 
@@ -169,7 +169,7 @@ Bump version of apache doxia, and other dependencies.
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Mauryan Kansara, Daniel Mühlbachler,
+**Mentors**: Roman Ivanov, Mauryan Kansara
 
 **Description:**
 
@@ -425,7 +425,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler,Mauryan Kansara
+**Mentors**: Roman Ivanov, Baratali Izmailov, Mauryan Kansara
 
 **Description**:
 
