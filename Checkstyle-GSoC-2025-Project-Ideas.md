@@ -224,6 +224,8 @@ Auto fix in Eclipse https://github.com/checkstyle/eclipse-cs/pull/566/files#diff
 
 OpenRewrite project - example of enabling at eclipse-cs https://github.com/checkstyle/eclipse-cs/pull/805
 
+Refaster from erro-prone - https://errorprone.info/docs/refaster
+
 **Deliverables**:
 - selection of existing library that will do code modification or making our own implementation
 - defining api for triggering code changes
