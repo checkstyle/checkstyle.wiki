@@ -1,6 +1,17 @@
-* [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
-* [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
+Participated: https://summerofcode.withgoogle.com/programs/2025/organizations/checkstyle
+
+Selected and Done:
+* [New ANTLR Grammar for Javadoc Comments](#project-name-new-antlr-grammar-for-javadoc-comments)
 * [Auto-fix Module](#project-name-auto-fix-module)
+* [Improve Modules used in Google Style](#project-name-improve-modules-used-in-google-style)
+* [Upgrade dependencies to use latest version of libraries and use their features](#project-name-upgrade-dependencies-to-use-latest-version-of-libraries-and-use-their-features)
+* [Automated Website Generation](#project-name-automated-website-generation)
+
+
+------
+
+
+* [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
 * [Improve Performance of Html-formatted Javadoc parser and create new Markdown Javadocs parser](#project-name-improve-performance-of-html-formatted-javadoc-parser-and-create-new-markdown-javadocs-parser)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
@@ -10,13 +21,10 @@
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
-* [New ANTLR Grammar for Javadoc Comments](#project-name-new-antlr-grammar-for-javadoc-comments)
 
 
-* [Upgrade dependencies to use latest version of libraries and use their features](#project-name-upgrade-dependencies-to-use-latest-version-of-libraries-and-use-their-features)
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
-* [Automated Website Generation](#project-name-automated-website-generation)
 
 ***
 
