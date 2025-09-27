@@ -347,6 +347,7 @@ During the project it is required to review both documents in detail and prove p
 
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open);  [request from users for Openjdk coverage support](https://github.com/checkstyle/checkstyle/issues/6490).
+Big projects (Apache Spark) use this style guide , search for "Code style guide" in https://spark.apache.org/contributing.html
 
 **Deliverables**:
 - embedded config file with all modules that are required for coverage
