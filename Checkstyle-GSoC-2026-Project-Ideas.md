@@ -2,7 +2,7 @@
 
 Improve coverage of Google style on false-negatives
 
-Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes
+Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes, there are 92 modules that can be automated. 
 
 Support of Jdk25 features and update build process to support compilation on jdk25, update Idea inspection to latest.   
 
