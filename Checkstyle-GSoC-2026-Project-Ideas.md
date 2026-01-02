@@ -1,3 +1,11 @@
+**New projects to writer description:**
+
+Improve coverage of Google style on false-negatives
+
+Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes
+
+Support of Jdk25 features and update build process to support compilation on jdk25, update Idea inspection to latest.   
+
 
 
 ------
@@ -16,14 +24,6 @@
 
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
-
-**New projects to writer description:**
-
-Improve coverage of Google style on false-negatives
-
-Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes
-
-Support of Jdk25 features and update build process to support compilation on jdk25, update Idea inspection to latest.   
 
 ***
 
