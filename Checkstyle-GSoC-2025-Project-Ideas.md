@@ -596,6 +596,8 @@ The goal of this project is to advance the integration of the [Checker Framework
 code quality, correctness, and maintainability. In addition to refining the setup already present in our build, the
 project will focus on incorporating the Checker Framework's type system into key components of our code and creating
 comprehensive documentation and best practices to guide developers in utilizing the framework effectively.
+We identified https://github.com/checkstyle/checkstyle/issues/18482 as additional challenge to address only concerns
+that practical.
 
 **Deliverables**:
 
