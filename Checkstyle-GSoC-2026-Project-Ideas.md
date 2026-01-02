@@ -19,7 +19,7 @@
 
 **New projects to writer description:**
 
-Improve coverage of Google style on false negative
+Improve coverage of Google style on false-negatives
 
 Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes
 
