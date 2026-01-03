@@ -6,7 +6,7 @@ Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-
 
 Support of Jdk25 features and update build process to support compilation on jdk25, update Idea inspection to latest.   
 
-
+Website improvement.
 
 ------
 
