@@ -8,6 +8,7 @@ Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-
 * [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
 * [Enhancement For Website](#project-name-automated-website-generation)
+* [Implementation of auto-fix Recipes](#project-name-auto-fix-module)
 
 
 * [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
@@ -20,6 +21,33 @@ Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
+
+
+***
+
+### Project Name: Implementation of auto-fix Recipes
+
+**Skills required**: intermediate Java 
+
+**Project type**: new feature implementation.
+
+**Project goal**: implement new modules, test it on real projects
+
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
+
+**Mentors**: Ruslan Diachenko, Timur Tibeyev
+
+**Description**:
+Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
+
+Last year we made decision to use OpenRewrite to implement auto-fix features. Base foundation is done and now [project](https://github.com/checkstyle/checkstyle-openrewrite-recipes) is ready to scale with implementations for each specific Checkstyle's Check. 
+
+**Deliverables**:
+- Implementation of auto fix recipes for Checks that are marked as TBD at [page](https://github.com/checkstyle/checkstyle-openrewrite-recipes?tab=readme-ov-file#openrewrite-recipe-coverage-for-checkstyle-checks).
+
+**QnA**: https://discord.com/channels/845645228467159061/1214569225247793282 ([invite](https://discord.gg/F6MkcwvZT8))
 
 
 ***
