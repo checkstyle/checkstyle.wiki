@@ -7,7 +7,7 @@ Selected and Done:
 * [Upgrade dependencies to use latest version of libraries and use their features](#project-name-upgrade-dependencies-to-use-latest-version-of-libraries-and-use-their-features)
 * [Automated Website Generation](#project-name-automated-website-generation)
 
-Done outside of gsoc activities:
+Done outside of GSoC activities:
 
 * [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage) 
 
