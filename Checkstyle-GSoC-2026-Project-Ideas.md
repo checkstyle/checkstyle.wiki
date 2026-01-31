@@ -8,7 +8,7 @@ Support of Jdk25 features and update build process to support compilation on jdk
 
 
 ------
-
+* [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
 * [Enhancement For Website](#project-name-automated-website-generation)
 
@@ -23,6 +23,42 @@ Support of Jdk25 features and update build process to support compilation on jdk
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
+
+
+***
+
+### Project Name: Java 25 Language Features Support
+
+**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
+
+**Project goal**: Support static analysis of Java 25 language features
+
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
+
+**Mentors**: Roman Ivanov, Andrei Paikin
+
+**Description**:
+
+Developers are enthusiastic about leveraging Java's latest language features, which offer more powerful, declarative,
+and expressive code; these features
+include [unnamed variables](https://openjdk.org/jeps/443), [record patterns](https://openjdk.org/jeps/440),
+and [string templates](https://openjdk.org/jeps/430). However, Checkstyle currently lacks robust support for these
+features. This project aims to bridge this gap by updating existing checks and potentially introducing new ones to
+ensure thorough coverage of Java 25 syntax and conventions proposed by the JEPs associated with these language
+advancements. The objective is to deliver comprehensive support for the new language features through revising check
+modules, exhaustive testing, and detailed documentation updates. This effort not only aligns Checkstyle with
+cutting-edge best practices in the Java community but also contributes to the project's ongoing evolution.
+
+**Deliverables**:
+
+- Analysis of new language features and possible Java parser update to support new features 
+- Analysis of possible static analysis coverage (new Checks) for new language features
+- Updates in existing Checks to ensure no false positives and negatives for new language features
+- Documentation improvements
+
+**QnA**: https://discord.com/channels/845645228467159061/1214568284955877386 ([invite](https://discord.gg/F6MkcwvZT8))
 
 
 ***
