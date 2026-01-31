@@ -40,8 +40,7 @@ Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-
 
 Developers are enthusiastic about leveraging Java's latest language features, which offer more powerful, declarative,
 and expressive code; these features
-include [unnamed variables](https://openjdk.org/jeps/443), [record patterns](https://openjdk.org/jeps/440),
-and [string templates](https://openjdk.org/jeps/430). However, Checkstyle currently lacks robust support for these
+include [Flexible constructor bodies (JEP 513)](https://openjdk.org/jeps/513) , [JEP 512: Compact Source Files and Instance Main Methods](https://openjdk.org/jeps/512). However, Checkstyle currently lacks robust support for these
 features. This project aims to bridge this gap by updating existing checks and potentially introducing new ones to
 ensure thorough coverage of Java 25 syntax and conventions proposed by the JEPs associated with these language
 advancements. The objective is to deliver comprehensive support for the new language features through revising check
