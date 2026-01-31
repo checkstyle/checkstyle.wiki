@@ -4,9 +4,6 @@
 
 Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes, there are 92 modules that can be automated. 
 
-Support of Jdk25 features and update build process to support compilation on jdk25, update Idea inspection to latest.   
-
-
 ------
 * [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
@@ -56,7 +53,7 @@ cutting-edge best practices in the Java community but also contributes to the pr
 - Analysis of new language features and possible Java parser update to support new features 
 - Analysis of possible static analysis coverage (new Checks) for new language features
 - Updates in existing Checks to ensure no false positives and negatives for new language features
-- Documentation improvements
+- Update build process to support compilation and all Continuous Integration jobs on jdk25 
 
 **QnA**: https://discord.com/channels/845645228467159061/1214568284955877386 ([invite](https://discord.gg/F6MkcwvZT8))
 
