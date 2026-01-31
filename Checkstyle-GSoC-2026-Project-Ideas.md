@@ -1,6 +1,7 @@
 **New projects to writer description:**
 
-Improve coverage of Google style on false-negatives
+* [Improve Google Style coverage on false negatives](#project-name-improve-modules-used-in-google-style)
+
 
 Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes, there are 92 modules that can be automated. 
 
@@ -20,9 +21,42 @@ Website improvement.
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
-
-
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
+
+
+
+***
+
+## Project Name: Improve Google Style coverage on false negatives
+
+**Skills required**: Java, basic understanding of testing principles, basic understanding of static analysis
+
+**Project goal**: improve quality of google style guide implementation
+
+**Project size**: large (350 hours)
+
+**Complexity Rating**: hard
+
+**Mentors**: Roman Ivanov, Mauryan Kansara
+
+**Description:**
+
+During GSoC'25, we successfully updated our implementation of google style guide to the latest version of Apr 25, 2025.
+[google_checks.xml](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) is the configuration file where our google java style guide is implemented.
+Though we have covered almost all rules of the google style guide, users have reported bunch of issues pointing out flaws in our implementation, these issues are labeled as [google style](https://github.com/checkstyle/checkstyle/labels/google%20style) issues, we need to solve them, majority of such issues are "false-negatives" (supposed to be violation, but not happening).
+On top of this, Google Style Guide is [updated in September 2025](https://github.com/google/styleguide/commits/gh-pages/javaguide.html), we need to update our [coverage page](https://checkstyle.org/google_style.html#Coverage_table) to match latest requirements.
+
+**Deliverables:**
+
+- Resolve all issues labeled as [google style](https://github.com/checkstyle/checkstyle/labels/google%20style)
+- Reduce "Blue Tick" rules by analyzing the rule and our coverage for that rule and provide solutions for them.
+- Investigate the issues related to Modules/Checks in issue tracker of Checkstyle repository which are used in [google_checks.xml](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml),
+if the Module/Check configuration found in the issue is same as present in [google_checks.xml](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml) then that issue is qualified for the project,
+it should be reported to us and marked by [google style](https://github.com/checkstyle/checkstyle/labels/google%20style) label.
+
+**QnA**: https://discord.com/channels/845645228467159061/1338510140277522442 ([invite](https://discord.gg/EqbuAmZA3q))
+
+
 
 ***
 
