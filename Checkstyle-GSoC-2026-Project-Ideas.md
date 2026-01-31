@@ -53,7 +53,8 @@ cutting-edge best practices in the Java community but also contributes to the pr
 - Analysis of new language features and possible Java parser update to support new features 
 - Analysis of possible static analysis coverage (new Checks) for new language features
 - Updates in existing Checks to ensure no false positives and negatives for new language features
-- Update build process to support compilation and all Continuous Integration jobs on jdk25 
+- Update build process to support compilation and all Continuous Integration jobs on jdk25
+- Cleanup our parsing [issues](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue%20state%3Aopen%20label%3Aantlr).
 
 **QnA**: https://discord.com/channels/845645228467159061/1214568284955877386 ([invite](https://discord.gg/F6MkcwvZT8))
 
