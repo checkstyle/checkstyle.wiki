@@ -6,11 +6,12 @@ Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-
 
 Support of Jdk25 features and update build process to support compilation on jdk25, update Idea inspection to latest.   
 
-Website improvement.
 
 ------
 
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
+* [Enhancement For Website](#project-name-automated-website-generation)
+
 
 * [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
@@ -23,6 +24,43 @@ Website improvement.
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 
+
+***
+
+
+### Project Name: Enhancement For Website
+
+**Skills required**: Java, basic understanding of testing principles, technical writing, continuous integration
+
+**Project goal**: organize documentation and automate its maintenance
+
+**Project size**: medium (175 hours)
+
+**Complexity Rating**: intermediate
+
+**Mentors**: Roman Ivanov, Baratali Izmailov, Mauryan Kansara
+
+**Description**:
+
+During GSoC 2025 we automated a lot and now web content is taken from java sources (javadoc of classes, tests). 
+This year project is designed to tackle the persistent challenge of
+maintaining accurate and current documentation in our dynamic development environment. Acknowledging the limitations of
+manual documentation processes, this initiative introduces automation to streamline content creation, with a focus on
+ensuring consistent formats and robust verification checks. In the previous year we improved experience of contributors
+who write new Checks/Modules. This year's goal is to provide Checkstyle users with reliable,
+standardized, and fully updated documentation with Examples on how to use and benefit each settings of Check/Module.
+By elevating documentation practices, this project aligns with
+industry best practices, fostering clarity for both users and contributors within the Checkstyle project.
+We see a rise of Checkstyle usage in the education process, so having all documentation to be up-to-date and all examples 
+
+**Deliverables**:
+
+- Add missed examples for all Check/Modules, [issue](https://github.com/checkstyle/checkstyle/issues/17449).
+- Make consistent all examples of Check/Modules, [issue](https://github.com/checkstyle/checkstyle/issues/18435).
+- HTML Enhancements for our website to ease navigation and user experience by [search toolbar](https://github.com/checkstyle/checkstyle/discussions/16214)
+- Fix users' complaints about our web-site, [issues](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue%20state%3Aopen%20label%3Awebsite).  
+
+**QnA**: https://discord.com/channels/845645228467159061/1214574452021530686 ([invite](https://discord.gg/F6MkcwvZT8))
 
 
 ***
