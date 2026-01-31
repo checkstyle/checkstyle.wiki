@@ -7,6 +7,9 @@ Selected and Done:
 * [Upgrade dependencies to use latest version of libraries and use their features](#project-name-upgrade-dependencies-to-use-latest-version-of-libraries-and-use-their-features)
 * [Automated Website Generation](#project-name-automated-website-generation)
 
+Done outside of gsoc activities:
+
+* [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage) 
 
 ------
 
@@ -23,7 +26,7 @@ Selected and Done:
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 
 
-* [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
+
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 
 ***
