@@ -40,7 +40,7 @@ Checkstyle is known as tool that raises numerous minor issues. There are so many
 Last year we made decision to use OpenRewrite to implement auto-fix features. Base foundation is done and now [project](https://github.com/checkstyle/checkstyle-openrewrite-recipes) is ready to scale with implementations for each specific Checkstyle's Check. 
 
 **Deliverables**:
-- Implementation of 92 auto fix recipes for Checks that are marked as TBD at [page](https://github.com/checkstyle/checkstyle-openrewrite-recipes?tab=readme-ov-file#openrewrite-recipe-coverage-for-checkstyle-checks).
+- Implementation of 87 auto fix recipes for Checks that are marked as TBD at [page](https://github.com/checkstyle/checkstyle-openrewrite-recipes?tab=readme-ov-file#openrewrite-recipe-coverage-for-checkstyle-checks).
 
 **QnA**: https://discord.com/channels/845645228467159061/1214569225247793282 ([invite](https://discord.gg/F6MkcwvZT8))
 
