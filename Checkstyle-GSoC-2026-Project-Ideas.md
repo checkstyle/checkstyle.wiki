@@ -1,8 +1,3 @@
-**New projects to writer description:**
-
-
-
-Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes,  
 
 ------
 * [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
