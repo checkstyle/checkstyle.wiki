@@ -1,6 +1,5 @@
 **New projects to writer description:**
 
-* [Improve Google Style coverage on false negatives](#project-name-improve-modules-used-in-google-style)
 
 
 Automate more recipies for https://github.com/checkstyle/checkstyle-openrewrite-recipes, there are 92 modules that can be automated. 
@@ -11,6 +10,7 @@ Website improvement.
 
 ------
 
+* [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
 
 * [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
