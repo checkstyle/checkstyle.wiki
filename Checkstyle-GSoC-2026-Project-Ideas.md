@@ -22,7 +22,6 @@ Website improvement.
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 
 
-* [Enhance Mutation Testing Coverage](#project-name-enhance-mutation-testing-coverage)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 
 ***
@@ -272,40 +271,6 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **QnA**: https://discord.com/channels/845645228467159061/1214572273038786631 ([invite](https://discord.gg/F6MkcwvZT8))
 
-
-***
-
-### Project Name: Enhance Mutation Testing Coverage
-
-**Project goal**: reduce technical debt and improve code quality
-
-**Skills required**: Java, basic understanding of testing principles
-
-**Project size**: large (350 hours)
-
-**Complexity Rating**: intermediate
-
-**Mentors**: Roman Ivanov, Daniel Mühlbachler, Mauryan Kansara
-
-**Description**:
-
-Checkstyle has recently enriched its mutation testing suite with a set of
-new [mutators](https://pitest.org/quickstart/mutators/) powered by [pitest](https://pitest.org/), a state-of-the-art
-mutation testing system renowned for providing gold standard test coverage in Java and the JVM. This project focuses on
-a meticulous review of suppressions employed within Checkstyle to manage pitest violations, aiming to identify
-opportunities for new tests or adjustments to existing ones that can effectively resolve these suppressions. The
-objective is to ensure the continued functional soundness of the code, potentially involving a deep dive into module
-logic to facilitate test identification and contribute to the resolution of suppression-related issues.
-
-**Deliverables**:
-
-- Review of existing suppressions of pitest survivals
-- New tests or improvements to existing tests
-- Resolution of 100% of existing suppressions
-- usage of new mutators https://docs.arcmutate.com/docs/extended-operators.html
-- Documentation, including examples
-
-**QnA**: https://discord.com/channels/845645228467159061/1214573720056762468 ([invite](https://discord.gg/F6MkcwvZT8))
 
 ***
 
