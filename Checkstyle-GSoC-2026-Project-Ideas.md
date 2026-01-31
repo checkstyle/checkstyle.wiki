@@ -63,12 +63,14 @@ Last year we made decision to use OpenRewrite to implement auto-fix features. Ba
 
 Developers are enthusiastic about leveraging Java's latest language features, which offer more powerful, declarative,
 and expressive code; these features
-include [Flexible constructor bodies (JEP 513)](https://openjdk.org/jeps/513) , [JEP 512: Compact Source Files and Instance Main Methods](https://openjdk.org/jeps/512). However, Checkstyle currently lacks robust support for these
+include [Flexible constructor bodies (JEP 513)](https://openjdk.org/jeps/513), [JEP 512: Compact Source Files and Instance Main Methods](https://openjdk.org/jeps/512). However, Checkstyle currently lacks robust support for these
 features. This project aims to bridge this gap by updating existing checks and potentially introducing new ones to
 ensure thorough coverage of Java 25 syntax and conventions proposed by the JEPs associated with these language
 advancements. The objective is to deliver comprehensive support for the new language features through revising check
 modules, exhaustive testing, and detailed documentation updates. This effort not only aligns Checkstyle with
 cutting-edge best practices in the Java community but also contributes to the project's ongoing evolution.
+Users sharing big interest in [module-info.java support](https://github.com/checkstyle/checkstyle/issues/8240) that was introduced long time ago in Java but Checkstyle never had chance to add support of it.
+
 
 **Deliverables**:
 
