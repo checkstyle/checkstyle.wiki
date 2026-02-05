@@ -203,7 +203,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 **Complexity Rating:** hard
 
-**Mentors**: Roman Ivanov, Nick Mancuso
+**Mentors**: Roman Ivanov
 
 **Description:**
 
