@@ -79,7 +79,7 @@ Users sharing big interest in [module-info.java support](https://github.com/chec
 - Update build process to support compilation and all Continuous Integration jobs on jdk25
 - Cleanup our parsing [issues](https://github.com/checkstyle/checkstyle/issues?q=is%3Aissue%20state%3Aopen%20label%3Aantlr).
 
-**QnA**: https://discord.com/channels/845645228467159061/1214568284955877386 ([invite](https://discord.gg/F6MkcwvZT8))
+**QnA**: https://discord.com/channels/845645228467159061/1469487812226056354 ([invite](https://discord.gg/ZsJhmBGy8e))
 
 
 ***
