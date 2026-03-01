@@ -9,7 +9,7 @@
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
-* [Coverage of Documentation Comments Style Guide and performance improvement](#project-name-coverage-of-documentation-comments-style-guide-and-performance-improvement)
+* [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
@@ -334,7 +334,7 @@ Big projects (Apache Spark) use this style guide , search for "Code style guide"
 
 ***
 
-### Project Name: Coverage of Documentation Comments Style Guide and performance improvement
+### Project Name: Coverage of Documentation Comments Style Guide
 
 **Skills required**: basic Java.
 
@@ -354,11 +354,9 @@ Project will mainly be focusing on automation of [Documentation Comments (javado
 
 Separate configuration file with newly created Checks need to be created. Best practices in documentation make sense not for all projects. Javadoc validation matters only for library projects that need to expose online documentation in web publicly.
 
-Performance improvement of existing javadoc parser are expected, see details at https://github.com/checkstyle/checkstyle/issues/11193 .
 
 **Deliverables**:
 The result of this project will be a configuration file with the maximum possible coverage of Comment style guide. Report should look like [Google's Java Style Checkstyle Coverage](http://checkstyle.sourceforge.net/google_style.html).
-Performance improvements of javadoc parsing.
 If there will be time left we can focus on coverage of guidelines from https://blog.joda.org/2012/11/javadoc-coding-standards.html
 
 **Prove of necessity**: [javadoc issues on github](https://github.com/checkstyle/checkstyle/issues?labels=javadoc&page=1&state=open).
