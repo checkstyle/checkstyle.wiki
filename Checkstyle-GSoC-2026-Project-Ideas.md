@@ -346,7 +346,7 @@ Big projects (Apache Spark) use this style guide , search for "Code style guide"
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Mauryan Kansara, Baratali Izmailov, 
+**Mentors**: Roman Ivanov, Mohamed Mahfouz, Mauryan Kansara 
 
 **Description**:
 
