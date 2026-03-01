@@ -95,7 +95,7 @@ Users sharing big interest in [module-info.java support](https://github.com/chec
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Mauryan Kansara, Baratali Izmailov 
+**Mentors**: Roman Ivanov, Mauryan Kansara, kkoutsilis, Baratali Izmailov 
 
 **Description**:
 
@@ -171,7 +171,7 @@ Develop a local LLM-based solution that generates optimal XPath queries to suppr
 
 **Complexity Rating**: hard
 
-**Mentors**: Ruslan Diachenko, Roman Ivanov
+**Mentors**: Ruslan Diachenko, kkoutsilis, Roman Ivanov
 
 **Description**:
 Creating XPath expressions to suppress Checkstyle violations is a complex task requiring deep understanding of both XPath syntax and AST structure. This leads to either overly broad suppressions hiding important issues or overly specific rules needing frequent updates. This project aims to create an AI-powered system to convert Checkstyle violations and user instructions into precise XPath expressions for violation suppression. The core focus is on developing a containerized LLM-based solution that can understand both the violation context and user intent to generate accurate XPath queries.
@@ -203,7 +203,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 **Complexity Rating:** hard
 
-**Mentors**: Roman Ivanov, Mohamed Mahfouz
+**Mentors**: Roman Ivanov, Mohamed Mahfouz, kkoutsilis
 
 **Description:**
 
@@ -238,7 +238,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Ruslan Diachenko
+**Mentors**: Roman Ivanov, kkoutsilis, Baratali Izmailov, Ruslan Diachenko
 
 **Description**:
 
