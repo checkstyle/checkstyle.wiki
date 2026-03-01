@@ -31,7 +31,7 @@
 
 **Complexity Rating**: hard
 
-**Mentors**: Ruslan Diachenko, Timur Tibeyev
+**Mentors**: Ruslan Diachenko, Anmol202005, Roman Ivanov
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -56,7 +56,7 @@ Last year we made decision to use OpenRewrite to implement auto-fix features. Ba
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Andrei Paikin
+**Mentors**: Mohamed Mahfouz, Roman Ivanov
 
 **Description**:
 
@@ -95,7 +95,7 @@ Users sharing big interest in [module-info.java support](https://github.com/chec
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Mauryan Kansara
+**Mentors**: Roman Ivanov, Mauryan Kansara, Baratali Izmailov 
 
 **Description**:
 
@@ -132,7 +132,7 @@ We see a rise of Checkstyle usage in the education process, so having all docume
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Mauryan Kansara
+**Mentors**: Mauryan Kansara, Roman Ivanov
 
 **Description:**
 
@@ -171,7 +171,7 @@ Develop a local LLM-based solution that generates optimal XPath queries to suppr
 
 **Complexity Rating**: hard
 
-**Mentors**: Ruslan Diachenko, Roman Ivanov, Andrei Paikin, Timur Tibeyev
+**Mentors**: Ruslan Diachenko, Roman Ivanov
 
 **Description**:
 Creating XPath expressions to suppress Checkstyle violations is a complex task requiring deep understanding of both XPath syntax and AST structure. This leads to either overly broad suppressions hiding important issues or overly specific rules needing frequent updates. This project aims to create an AI-powered system to convert Checkstyle violations and user instructions into precise XPath expressions for violation suppression. The core focus is on developing a containerized LLM-based solution that can understand both the violation context and user intent to generate accurate XPath queries.
@@ -203,7 +203,7 @@ A preliminary [proof of concept (PoC)](https://github.com/rdiachenko/checkstyle-
 
 **Complexity Rating:** hard
 
-**Mentors**: Roman Ivanov
+**Mentors**: Roman Ivanov, Mohamed Mahfouz
 
 **Description:**
 
@@ -274,7 +274,7 @@ As a second step it is required to use a matrix of distances between methods and
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Andrei Paikin, Mauryan Kansara
+**Mentors**: Roman Ivanov, Mauryan Kansara, Andrei Paikin 
 
 **Description**:
 
@@ -312,7 +312,7 @@ Main focus of this project is the analysis of formatting abilities of IDEs (inde
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Daniel Mühlbachler, Mauryan Kansara
+**Mentors**: Roman Ivanov, Mauryan Kansara, Baratali Izmailov, Daniel Mühlbachler, 
 
 **Description**:
 
@@ -346,7 +346,7 @@ Big projects (Apache Spark) use this style guide , search for "Code style guide"
 
 **Complexity Rating**: hard
 
-**Mentors**: Roman Ivanov, Baratali Izmailov, Mauryan Kansara
+**Mentors**: Roman Ivanov, Mauryan Kansara, Baratali Izmailov, 
 
 **Description**:
 
