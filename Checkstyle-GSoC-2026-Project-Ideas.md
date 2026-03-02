@@ -171,7 +171,7 @@ Develop a local LLM-based solution that generates optimal XPath queries to suppr
 
 **Complexity Rating**: hard
 
-**Mentors**: Ruslan Diachenko, kkoutsilis, Roman Ivanov
+**Mentors**: Ruslan Diachenko, stoyan, kkoutsilis, Roman Ivanov
 
 **Description**:
 Creating XPath expressions to suppress Checkstyle violations is a complex task requiring deep understanding of both XPath syntax and AST structure. This leads to either overly broad suppressions hiding important issues or overly specific rules needing frequent updates. This project aims to create an AI-powered system to convert Checkstyle violations and user instructions into precise XPath expressions for violation suppression. The core focus is on developing a containerized LLM-based solution that can understand both the violation context and user intent to generate accurate XPath queries.
