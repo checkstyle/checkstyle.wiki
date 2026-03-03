@@ -31,7 +31,7 @@
 
 **Complexity Rating**: hard
 
-**Mentors**: Ruslan Diachenko, Anmol202005, stoyan, Roman Ivanov
+**Mentors**: Ruslan Diachenko, Anmol202005, stoyan, Roman Ivanov, Mohit 
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -132,7 +132,7 @@ We see a rise of Checkstyle usage in the education process, so having all docume
 
 **Complexity Rating**: hard
 
-**Mentors**: Mauryan Kansara, Roman Ivanov
+**Mentors**: Mauryan Kansara, Mohit, Roman Ivanov
 
 **Description:**
 
