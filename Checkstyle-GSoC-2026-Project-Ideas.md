@@ -31,7 +31,7 @@
 
 **Complexity Rating**: hard
 
-**Mentors**: Ruslan Diachenko, Anmol202005, Roman Ivanov
+**Mentors**: Ruslan Diachenko, Anmol202005, stoyan, Roman Ivanov
 
 **Description**:
 Checkstyle is known as tool that raises numerous minor issues. There are so many of these and they are so minor that it is hard to find time and engineer to fix them. Most of the issues are so easy to fix but navigation to certain part of the code and making the fix takes time. Engineers could spend this time doing something more valuable. Implementation of an auto-fix functionality could significantly simplify introduction of checkstyle to project as it will do most tedious work automatically.
@@ -95,7 +95,7 @@ Users sharing big interest in [module-info.java support](https://github.com/chec
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Mauryan Kansara, kkoutsilis, Baratali Izmailov 
+**Mentors**: Roman Ivanov, Mauryan Kansara, kkoutsilis, stoyan, Baratali Izmailov 
 
 **Description**:
 
@@ -411,7 +411,7 @@ https://github.com/giraciopide/shellcheck-maven-plugin, https://github.com/codes
 
 **Complexity Rating**: intermediate
 
-**Mentors**: Roman Ivanov, Daniel Mühlbachler,
+**Mentors**: Roman Ivanov, stoyan, Daniel Mühlbachler,
 
 **Description**:
 
