@@ -1,16 +1,17 @@
-
+Selected: 
 * [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
 * [Enhancement For Website](#project-name-automated-website-generation)
 * [Implementation of auto-fix Recipes](#project-name-implementation-of-auto-fix-recipes)
+* [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
+* [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 
+Others:
 
 * [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
-* [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
-* [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
