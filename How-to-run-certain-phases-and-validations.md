@@ -20,7 +20,6 @@ export LC_ALL=en_US.utf8
 apply in terminal and make separate commit in PR to not mix with functional changes:
 ```
 git rm .circleci/config.yml
-git rm .cirrus.yml
 git rm .github/dependabot.yml
 git rm .github/workflows/*
 git rm .semaphore/semaphore.yml
