@@ -29,7 +29,7 @@ git rm azure-pipelines.yml
 ```
 ### How to generate all binaries (and ".......-all.jar"  too):
 ```
-./mvnw clean package -Passembly
+./mvnw clean package -Pno-validations -Passembly
 ```
 
 ### How to generate website only:
