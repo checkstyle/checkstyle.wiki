@@ -19,6 +19,7 @@ export LC_ALL=en_US.utf8
 ### How to create commit that skips all CI
 apply in terminal and make separate commit in PR to not mix with functional changes:
 ```
+git rm .buildkite/pipeline.yml
 git rm .circleci/config.yml
 git rm .github/dependabot.yml
 git rm .github/workflows/*
