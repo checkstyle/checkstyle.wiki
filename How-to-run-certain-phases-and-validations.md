@@ -27,6 +27,9 @@ git rm .travis.yml
 git rm appveyor.yml
 git rm azure-pipelines.yml
 ```
+
+to restore some `git checkout HEAD -- .github/workflows/your-file-here`
+
 ### How to generate all binaries (and ".......-all.jar"  too):
 ```
 ./mvnw clean package -Pno-validations -Passembly
