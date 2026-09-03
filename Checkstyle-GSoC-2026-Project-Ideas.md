@@ -1,7 +1,7 @@
 Selected: 
 * [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
-* [Enhancement For Website](#project-name-automated-website-generation)
+* [Enhancement For Website](#project-name-enhancement-for-website)
 * [Implementation of auto-fix Recipes](#project-name-implementation-of-auto-fix-recipes)
 * [Coverage of Documentation Comments Style Guide](#project-name-coverage-of-documentation-comments-style-guide)
 * [Open JDK Code convention coverage](#project-name-open-jdk-code-convention-coverage)
