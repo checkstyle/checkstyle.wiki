@@ -1,4 +1,4 @@
-Selected: 
+Selected and Done: 
 * [Java 25 Language Feature Support](#project-name-java-25-language-features-support)
 * [Improve Google Style coverage on false negatives](#project-name-improve-google-style-coverage-on-false-negatives)
 * [Enhancement For Website](#project-name-enhancement-for-website)
