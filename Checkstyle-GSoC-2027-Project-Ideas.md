@@ -1,16 +1,16 @@
 Projects:
 
-* [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
+* [Update Java grammar to support all syntax features of Java 28](#TODO)
+* [Upgrade checkstyle minimal required java version to be jdk25; and other infra improvements](#TODO)
 * [Markdown Javadoc Support](#project-name-markdown-javadoc-support)
+* [Extend coverage of auto-fix Recipes](#TODO)
 * [Optimization of distance between methods in single Java class](#project-name-optimization-of-distance-between-methods-in-single-java-class)
 * [Reconcile formatters of Eclipse , NetBeans and IntelijIdea IDEs by Checkstyle config](#project-name-reconcile-formatters-of-eclipse--netbeans-and-intellij-idea-ides-by-checkstyle-config)
 * [Spellcheck of Identifiers by English dictionary](#project-name-spellcheck-of-identifiers-by-english-dictionary)
 * [Patch Suppression improvement](#project-name-patch-suppression-improvement)
 * [Extend Checker Framework Integration](#project-name-extend-checker-framework-integration)
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
-* [Update Java grammar to support all syntax features of Java 28](#TODO)
-* [Upgrade checkstyle minimal required java version to be jdk25; and other infra improvements](#TODO)
-* [Extend coverage of auto-fix Recipes](#TODO)
+* [AI-Powered XPath Generator for Checkstyle Suppressions](#project-name-ai-powered-xpath-generator-for-checkstyle-suppressions)
 
 
 ***
