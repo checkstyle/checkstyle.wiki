@@ -10,6 +10,7 @@ Projects:
 * [Eliminate Maven Plugin Usage](#project-name-eliminate-maven-plugin-usage)
 * [Update Java grammar to support all syntax features of Java 28](#TODO)
 * [Upgrade checkstyle minimal required java version to be jdk25; and other infra improvements](#TODO)
+* [Extend coverage of auto-fix Recipes](#TODO)
 
 
 ***
